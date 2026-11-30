@@ -1,16 +1,16 @@
 {
- "atualizadoEm": "2026-11-30T12:31:24.312Z",
+ "atualizadoEm": "2026-11-30T22:30:31.106Z",
  "precos": [
   {
    "fonteId": "agrolink",
    "produto": "Feijão Carioca",
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
-   "valor": 360,
+   "valor": 340,
    "data": "30/11",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "30/11",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "30/11",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,20 @@
    "data": "30/11",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Clima no Sul e concorrência com a Argentina devem ditar preços do milho no Brasil",
+   "url": "https://www.canalrural.com.br/agricultura/clima-no-sul-e-concorrencia-com-a-argentina-devem-ditar-precos-do-milho-no-brasil/",
+   "resumo": "Relatórios do USDA e desenvolvimento da soja também devem ser fundamentais para as cotações do cereal O post Clima no Sul e concorrência com a Argentina devem ditar preços do milho no Brasil apareceu primeiro em Canal Ru",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Dólar e exportações favorecem alta do preço do milho, aponta Cepea",
@@ -55,77 +65,77 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Óleo de soja atinge maior preço em 2 anos e amplia margem das indústrias",
-   "url": "https://www.canalrural.com.br/agricultura/soja/oleo-de-soja-atinge-maior-preco-em-2-anos-e-amplia-margem-das-industrias/",
-   "resumo": "Valorização dos derivados da soja favorece a rentabilidade do esmagamento em São Paulo, O post Óleo de soja atinge maior preço em 2 anos e amplia margem das indústrias apareceu primeiro em Canal Rural .",
+   "titulo": "Como ficou o mercado da soja no último dia de novembro?",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/como-ficou-o-mercado-da-soja-no-ultimo-dia-de-novembro/",
+   "resumo": "Físico registra queda nas principais praças brasileiras, enquanto soja fecha em baixa na Bolsa de Chicago; dólar sobe 0,98% O post Como ficou o mercado da soja no último dia de novembro? apareceu primeiro em Canal Rural ",
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Dólar impulsiona soja brasileira em novembro; saiba como ficaram os últimos dias do mês para a oleaginosa",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/dolar-impulsiona-soja-brasileira-em-novembro-saiba-como-ficaram-os-ultimos-dias-do-mes-para-a-oleaginosa/",
-   "resumo": "Valorização cambial favoreceu a comercialização da safra nova e elevou as cotações em praças brasileiras; em Chicago, demanda dos EUA sustentou os contratos O post Dólar impulsiona soja brasileira em novembro; saiba como",
+   "titulo": "Plantio de soja no Brasil alcança 89,43% da área prevista, aponta consultoria",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/plantio-de-soja-no-brasil-alcanca-8943-da-area-prevista-aponta-consultoria/",
+   "resumo": "Trabalhos estão próximos da conclusão no país, com avanço concentrado nas regiões Norte e Sul; clima no Nordeste exige atenção O post Plantio de soja no Brasil alcança 89,43% da área prevista, aponta consultoria apareceu",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "29/11",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Dólar cai na semana e derruba preços da soja no Brasil",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/dolar-cai-na-semana-e-derruba-precos-da-soja-no-brasil/",
-   "resumo": "Desvalorização da moeda norte-americana pressionou as cotações internas, enquanto alta em Chicago não foi suficiente para estimular os negócios O post Dólar cai na semana e derruba preços da soja no Brasil apareceu prime",
+   "titulo": "Quase quatro vezes maior em um ano: ferrugem-asiática dispara na safra 26/27 e casos passam de 30, aponta Embrapa Soja",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/quase-quatro-vezes-maior-ferrugem-asiatica-dispara-na-safra-2026-27-e-casos-passam-de-30-aponta-embrapa-soja/",
+   "resumo": "Excesso de chuvas associado ao El Niño dificulta o controle da doença; saiba mais O post Quase quatro vezes maior em um ano: ferrugem-asiática dispara na safra 26/27 e casos passam de 30, aponta Embrapa Soja apareceu pri",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "27/11",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Posto de empresário investigado por ligação com PCC vende gasolina com 57% de etanol",
-   "url": "https://www.novacana.com/noticias/posto-de-empresario-investigado-por-ligacao-com-pcc-vende-gasolina-com-57-de-etanol",
-   "resumo": "Estabelecimento pertencente a Mohamad Hussein Mourad em Franca (SP) já tinha sido alvo de uma fiscalização anterior, mas havia voltado a operar sem autorização, segundo ANP",
+   "titulo": "Liminar obriga Raízen a abrir comportas da Barragem Leopoldina durante chuvas intensas",
+   "url": "https://www.novacana.com/noticias/liminar-obriga-raizen-a-abrir-comportas-da-barragem-leopoldina-durante-chuvas-intensas",
+   "resumo": "Decisão fixa multa de R$ 100 mil em caso de descumprimento; Rio Capivari transbordou após acumulado de 230 milímetros de chuva",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Itaú BBA reduz moagem de cana no Centro-Sul e vê menor estoque de etanol em dez anos",
-   "url": "https://www.novacana.com/noticias/itau-bba-reduz-moagem-de-cana-no-centro-sul-e-ve-menor-estoque-de-etanol-em-dez-anos",
+   "titulo": "StoneX projeta déficit global de 2,4 milhões de toneladas de açúcar em 2026/27",
+   "url": "https://www.novacana.com/noticias/stonex-projeta-deficit-global-de-2-4-milhoes-de-toneladas-de-acucar-em-2026-27",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Green Pool eleva previsão do déficit global de açúcar para 2026/27",
-   "url": "https://www.novacana.com/noticias/green-pool-eleva-previsao-do-deficit-global-de-acucar-para-2026-27",
-   "resumo": "",
+   "titulo": "Brasil deve importar 704 milhões de litros de etanol nesta safra, diz StoneX",
+   "url": "https://www.novacana.com/noticias/brasil-deve-importar-704-milhoes-de-litros-de-etanol-nesta-safra-diz-stonex",
+   "resumo": "Consultoria eleva estimativa de déficit de açúcar em 2026/27 a 2,4 milhões de toneladas",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Fretes agrícolas sobem em mais de 93% das rotas do Centro-Oeste",
-   "url": "https://www.novacana.com/noticias/fretes-agricolas-sobem-em-mais-de-93-das-rotas-do-centro-oeste",
-   "resumo": "Levantamento da Conab aponta alta nas tarifas entre outubro de 2025 e outubro de 2026, em meio ao avanço das exportações e à variação dos custos operacionais",
+   "titulo": "Usinas do Centro-Sul devem deixar 40 milhões de toneladas de cana para a safra que vem",
+   "url": "https://www.novacana.com/noticias/usinas-do-centro-sul-devem-deixar-40-milhoes-de-toneladas-de-cana-para-a-safra-que-vem",
+   "resumo": "StoneX estima aumento de 13,8% na produção de açúcar em 2027/28",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T12:31:24.311Z"
+   "coletadoEm": "2026-11-30T22:30:31.105Z"
   }
  ],
  "erros": [
