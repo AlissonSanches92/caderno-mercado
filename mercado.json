@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-29T22:14:59.597Z",
+ "atualizadoEm": "2026-11-30T12:31:24.312Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "30/11",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "30/11",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "30/11",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,40 @@
    "data": "30/11",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Dólar e exportações favorecem alta do preço do milho, aponta Cepea",
+   "url": "https://www.canalrural.com.br/agricultura/milho/dolar-e-exportacoes-favorecem-alta-do-preco-do-milho-aponta-cepea/",
+   "resumo": "Retração dos produtores nas negociações também tem impulsionado a valorização do cereal no país O post Dólar e exportações favorecem alta do preço do milho, aponta Cepea apareceu primeiro em Canal Rural .",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Óleo de soja atinge maior preço em 2 anos e amplia margem das indústrias",
+   "url": "https://www.canalrural.com.br/agricultura/soja/oleo-de-soja-atinge-maior-preco-em-2-anos-e-amplia-margem-das-industrias/",
+   "resumo": "Valorização dos derivados da soja favorece a rentabilidade do esmagamento em São Paulo, O post Óleo de soja atinge maior preço em 2 anos e amplia margem das indústrias apareceu primeiro em Canal Rural .",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Dólar impulsiona soja brasileira em novembro; saiba como ficaram os últimos dias do mês para a oleaginosa",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/dolar-impulsiona-soja-brasileira-em-novembro-saiba-como-ficaram-os-ultimos-dias-do-mes-para-a-oleaginosa/",
+   "resumo": "Valorização cambial favoreceu a comercialização da safra nova e elevou as cotações em praças brasileiras; em Chicago, demanda dos EUA sustentou os contratos O post Dólar impulsiona soja brasileira em novembro; saiba como",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "29/11",
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
+  },
   {
    "fonteId": "cr-soja",
    "titulo": "Dólar cai na semana e derruba preços da soja no Brasil",
@@ -55,81 +85,50 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "27/11",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Temporais e chuvas de até 200 mm em dez dias: o que esperar do tempo no começo de dezembro",
-   "url": "https://www.canalrural.com.br/agricultura/temporais-e-chuvas-de-ate-200-mm-em-dez-dias-o-que-esperar-do-tempo-no-comeco-de-dezembro/",
-   "resumo": "SP, MG e MS estão entre as áreas de atenção para volumes elevados de chuva. No Norte, calor de até 38°C e tempo seco devem continuar O post Temporais e chuvas de até 200 mm em dez dias: o que esperar do tempo no começo d",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "27/11",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Queda do farelo de soja melhora poder de compra de produtores de ovos e frangos",
-   "url": "https://www.canalrural.com.br/agricultura/soja/queda-do-farelo-de-soja-melhora-poder-de-compra-de-produtores-de-ovos-e-frangos/",
-   "resumo": "Em contrapartida, a valorização do milho, outro importante insumo utilizado na alimentação das aves, tem limitado os ganhos dos avicultores O post Queda do farelo de soja melhora poder de compra de produtores de ovos e f",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "27/11",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Roraima deve receber usina de etanol de R$ 2 bilhões, afirma secretário",
-   "url": "https://www.novacana.com/noticias/roraima-deve-receber-usina-de-etanol-de-r-2-bilhoes-afirma-secretario",
-   "resumo": "Segundo reportagem do AgFeed, planta terá capacidade para processar não apenas milho, mas também cana-de-açúcar, arroz e sorgo",
+   "titulo": "Posto de empresário investigado por ligação com PCC vende gasolina com 57% de etanol",
+   "url": "https://www.novacana.com/noticias/posto-de-empresario-investigado-por-ligacao-com-pcc-vende-gasolina-com-57-de-etanol",
+   "resumo": "Estabelecimento pertencente a Mohamad Hussein Mourad em Franca (SP) já tinha sido alvo de uma fiscalização anterior, mas havia voltado a operar sem autorização, segundo ANP",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "27/11",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Usina Caeté conquista certificação Bonsucro em São Miguel dos Campos (AL)",
-   "url": "https://www.novacana.com/noticias/usina-caete-conquista-certificacao-bonsucro-em-sao-miguel-dos-campos-al",
-   "resumo": "Para a companhia, reconhecimento internacional reforça o compromisso da usina com a produção responsável de cana-de-açúcar e valoriza a participação dos colaboradores",
+   "titulo": "Itaú BBA reduz moagem de cana no Centro-Sul e vê menor estoque de etanol em dez anos",
+   "url": "https://www.novacana.com/noticias/itau-bba-reduz-moagem-de-cana-no-centro-sul-e-ve-menor-estoque-de-etanol-em-dez-anos",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "27/11",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Entidades defendem renovação da mistura de 32% de etanol anidro à gasolina",
-   "url": "https://www.novacana.com/noticias/entidades-defendem-renovacao-da-mistura-de-32-de-etanol-anidro-a-gasolina",
-   "resumo": "Nota conjunta de Unica, Unem e Bioenergia Brasil foi divulgada após Ministério de Minas e Energia afirmar que não há risco de desabastecimento durante a entressafra de cana-de-açúcar",
+   "titulo": "Green Pool eleva previsão do déficit global de açúcar para 2026/27",
+   "url": "https://www.novacana.com/noticias/green-pool-eleva-previsao-do-deficit-global-de-acucar-para-2026-27",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "27/11",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Apesar de bonificação, CBios não “pagam” investimentos em captura de CO2",
-   "url": "https://www.novacana.com/noticias/apesar-de-bonificacao-cbios-nao-pagam-investimentos-em-captura-de-co2",
-   "resumo": "Pesquisadora da Embrapa relata que benefício previsto em lei precisaria ser “empilhado” a outros instrumentos, como venda de créditos no mercado voluntário",
+   "titulo": "Fretes agrícolas sobem em mais de 93% das rotas do Centro-Oeste",
+   "url": "https://www.novacana.com/noticias/fretes-agricolas-sobem-em-mais-de-93-das-rotas-do-centro-oeste",
+   "resumo": "Levantamento da Conab aponta alta nas tarifas entre outubro de 2025 e outubro de 2026, em meio ao avanço das exportações e à variação dos custos operacionais",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "27/11",
-   "coletadoEm": "2026-11-29T22:14:59.596Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Milho: dólar valoriza e produtores restringem oferta no mercado",
-   "url": "https://www.canalrural.com.br/agricultura/milho/milho-dolar-valoriza-e-produtores-restringem-oferta-no-mercado/",
-   "resumo": "Valorização da moeda norte-americana leva produtores a segurar as vendas do cereal, sustentando os preços mesmo com o avanço do plantio da safra 2026/27 O post Milho: dólar valoriza e produtores restringem oferta no merc",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "23/11",
-   "coletadoEm": "2026-11-27T02:59:36.900Z"
+   "data": "30/11",
+   "coletadoEm": "2026-11-30T12:31:24.311Z"
   }
  ],
  "erros": [
-  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403",
-  "Canal Rural milho: Canal Rural (Milho): nada recente no RSS"
+  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403"
  ]
 }
