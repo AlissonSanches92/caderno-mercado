@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-01T13:29:10.384Z",
+ "atualizadoEm": "2026-12-01T23:05:59.930Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "01/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,18 +21,18 @@
    "data": "01/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
-   "valor": 55,
+   "valor": 56,
    "data": "01/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,20 @@
    "data": "01/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Dólar beneficia soja, mas pressiona custos de produção do milho",
+   "url": "https://www.canalrural.com.br/agricultura/dolar-beneficia-soja-mas-pressiona-custos-de-producao-do-milho/",
+   "resumo": "Contudo, efeitos da alta anterior ainda pesam sobre os fertilizantes e as margens da safra 2026/27 O post Dólar beneficia soja, mas pressiona custos de produção do milho apareceu primeiro em Canal Rural .",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Clima no Sul e concorrência com a Argentina devem ditar preços do milho no Brasil",
@@ -55,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,57 +75,67 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "EUDR: falta de rastreabilidade pode comprometer exportações brasileiras de soja à Europa",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/eudr-falta-de-rastreabilidade-pode-comprometer-exportacoes-brasileiras-de-soja-a-europa/",
-   "resumo": "Exigências ambientais elevam custos logísticos e acendem alerta para a competitividade do Brasil diante de concorrentes como a Argentina O post EUDR: falta de rastreabilidade pode comprometer exportações brasileiras de s",
+   "titulo": "Demanda chinesa movimenta soja no início de dezembro; confira o fechamento de mercado",
+   "url": "https://www.canalrural.com.br/agricultura/demanda-chinesa-movimenta-soja-no-inicio-de-dezembro-confira-o-fechamento-de-mercado/",
+   "resumo": "Alta na Bolsa de Chicago dá sustentação às cotações domésticas, mas produtores seguem afastados das negociações; dólar também registra valorização O post Demanda chinesa movimenta soja no início de dezembro; confira o fe",
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Soja recua em Chicago mesmo com forte demanda da China",
-   "url": "https://www.canalrural.com.br/agricultura/soja/soja-recua-em-chicago-mesmo-com-forte-demanda-da-china/",
-   "resumo": "Cotações chegaram a subir com a compra de 1 milhão de toneladas de soja dos EUA pela China, mas perderam força ao longo da sessão O post Soja recua em Chicago mesmo com forte demanda da China apareceu primeiro em Canal R",
+   "titulo": "Dólar beneficia soja, mas pressiona custos de produção do milho",
+   "url": "https://www.canalrural.com.br/agricultura/dolar-beneficia-soja-mas-pressiona-custos-de-producao-do-milho/",
+   "resumo": "Contudo, efeitos da alta anterior ainda pesam sobre os fertilizantes e as margens da safra 2026/27 O post Dólar beneficia soja, mas pressiona custos de produção do milho apareceu primeiro em Canal Rural .",
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Como ficou o mercado da soja no último dia de novembro?",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/como-ficou-o-mercado-da-soja-no-ultimo-dia-de-novembro/",
-   "resumo": "Físico registra queda nas principais praças brasileiras, enquanto soja fecha em baixa na Bolsa de Chicago; dólar sobe 0,98% O post Como ficou o mercado da soja no último dia de novembro? apareceu primeiro em Canal Rural ",
+   "titulo": "Outro estado conclui semeadura de soja no Brasil; Conab aponta plantio a quase 90%",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/outro-estado-conclui-semeadura-de-soja-no-brasil-conab-aponta-plantio-a-quase-90/",
+   "resumo": "Plantio da safra 2026/27 alcança 89,5% da área prevista, avanço de 8% em uma semana O post Outro estado conclui semeadura de soja no Brasil; Conab aponta plantio a quase 90% apareceu primeiro em Canal Rural .",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "30/11",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "[Cepea] Oferta limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista",
+   "titulo": "Há um mês para prazo do RenovaBio, distribuidoras atingem 59,7% da meta",
+   "url": "https://www.novacana.com/noticias/ha-um-mes-para-prazo-do-renovabio-distribuidoras-atingiram-59-7-da-meta",
+   "resumo": "Em novembro, preço médio dos CBios subiu 7,6% ante outubro, para R$ 21,70",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "[Cepea] Produção limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista",
    "url": "https://www.novacana.com/noticias/cepea-oferta-limitada-pelas-chuvas-sustenta-precos-do-acucar-cristal-no-mercado-paulista",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "[Cepea] Com oferta limitada, preços de anidro e hidratado avançam em novembro",
+   "titulo": "[Cepea] Com oferta restrita, preços de anidro e hidratado avançam em novembro",
    "url": "https://www.novacana.com/noticias/etanol-hidratado-cai-0-21-e-anidro-sobe-0-97-na-semana-nas-usinas-paulistas",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   },
   {
    "fonteId": "novacana",
@@ -125,17 +145,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Agro terá aumento de custos com fim da 6 por 1 e a reforma tributária, afirma Bortolozzo",
-   "url": "https://www.novacana.com/noticias/agro-tera-aumento-de-custos-com-fim-da-6-por-1-e-a-reforma-tributaria-afirma-bortolozzo",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "01/12",
-   "coletadoEm": "2026-12-01T13:29:10.383Z"
+   "coletadoEm": "2026-12-01T23:05:59.929Z"
   }
  ],
  "erros": [
