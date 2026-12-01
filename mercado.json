@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-11-30T22:30:31.106Z",
+ "atualizadoEm": "2026-12-01T13:29:10.384Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 340,
-   "data": "30/11",
+   "data": "01/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.94,
-   "data": "30/11",
+   "data": "01/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,21 +29,21 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 55,
-   "data": "30/11",
+   "data": "01/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 162,
-   "data": "30/11",
+   "valor": 156.5,
+   "data": "01/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,27 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "EUDR: falta de rastreabilidade pode comprometer exportações brasileiras de soja à Europa",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/eudr-falta-de-rastreabilidade-pode-comprometer-exportacoes-brasileiras-de-soja-a-europa/",
+   "resumo": "Exigências ambientais elevam custos logísticos e acendem alerta para a competitividade do Brasil diante de concorrentes como a Argentina O post EUDR: falta de rastreabilidade pode comprometer exportações brasileiras de s",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Soja recua em Chicago mesmo com forte demanda da China",
+   "url": "https://www.canalrural.com.br/agricultura/soja/soja-recua-em-chicago-mesmo-com-forte-demanda-da-china/",
+   "resumo": "Cotações chegaram a subir com a compra de 1 milhão de toneladas de soja dos EUA pela China, mas perderam força ao longo da sessão O post Soja recua em Chicago mesmo com forte demanda da China apareceu primeiro em Canal R",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,67 +95,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Plantio de soja no Brasil alcança 89,43% da área prevista, aponta consultoria",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/plantio-de-soja-no-brasil-alcanca-8943-da-area-prevista-aponta-consultoria/",
-   "resumo": "Trabalhos estão próximos da conclusão no país, com avanço concentrado nas regiões Norte e Sul; clima no Nordeste exige atenção O post Plantio de soja no Brasil alcança 89,43% da área prevista, aponta consultoria apareceu",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Quase quatro vezes maior em um ano: ferrugem-asiática dispara na safra 26/27 e casos passam de 30, aponta Embrapa Soja",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/quase-quatro-vezes-maior-ferrugem-asiatica-dispara-na-safra-2026-27-e-casos-passam-de-30-aponta-embrapa-soja/",
-   "resumo": "Excesso de chuvas associado ao El Niño dificulta o controle da doença; saiba mais O post Quase quatro vezes maior em um ano: ferrugem-asiática dispara na safra 26/27 e casos passam de 30, aponta Embrapa Soja apareceu pri",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Liminar obriga Raízen a abrir comportas da Barragem Leopoldina durante chuvas intensas",
-   "url": "https://www.novacana.com/noticias/liminar-obriga-raizen-a-abrir-comportas-da-barragem-leopoldina-durante-chuvas-intensas",
-   "resumo": "Decisão fixa multa de R$ 100 mil em caso de descumprimento; Rio Capivari transbordou após acumulado de 230 milímetros de chuva",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "StoneX projeta déficit global de 2,4 milhões de toneladas de açúcar em 2026/27",
-   "url": "https://www.novacana.com/noticias/stonex-projeta-deficit-global-de-2-4-milhoes-de-toneladas-de-acucar-em-2026-27",
+   "titulo": "[Cepea] Oferta limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista",
+   "url": "https://www.novacana.com/noticias/cepea-oferta-limitada-pelas-chuvas-sustenta-precos-do-acucar-cristal-no-mercado-paulista",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Brasil deve importar 704 milhões de litros de etanol nesta safra, diz StoneX",
-   "url": "https://www.novacana.com/noticias/brasil-deve-importar-704-milhoes-de-litros-de-etanol-nesta-safra-diz-stonex",
-   "resumo": "Consultoria eleva estimativa de déficit de açúcar em 2026/27 a 2,4 milhões de toneladas",
+   "titulo": "[Cepea] Com oferta limitada, preços de anidro e hidratado avançam em novembro",
+   "url": "https://www.novacana.com/noticias/etanol-hidratado-cai-0-21-e-anidro-sobe-0-97-na-semana-nas-usinas-paulistas",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Usinas do Centro-Sul devem deixar 40 milhões de toneladas de cana para a safra que vem",
-   "url": "https://www.novacana.com/noticias/usinas-do-centro-sul-devem-deixar-40-milhoes-de-toneladas-de-cana-para-a-safra-que-vem",
-   "resumo": "StoneX estima aumento de 13,8% na produção de açúcar em 2027/28",
+   "titulo": "Datagro prevê aumento na produção de etanol de cana do Centro-Sul em 2026/27",
+   "url": "https://www.novacana.com/noticias/datagro-preve-aumento-na-producao-de-etanol-de-cana-do-centro-sul-em-2026-27",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "30/11",
-   "coletadoEm": "2026-11-30T22:30:31.105Z"
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Agro terá aumento de custos com fim da 6 por 1 e a reforma tributária, afirma Bortolozzo",
+   "url": "https://www.novacana.com/noticias/agro-tera-aumento-de-custos-com-fim-da-6-por-1-e-a-reforma-tributaria-afirma-bortolozzo",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "01/12",
+   "coletadoEm": "2026-12-01T13:29:10.383Z"
   }
  ],
  "erros": [
