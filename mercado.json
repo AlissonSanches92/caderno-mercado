@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-01T23:05:59.930Z",
+ "atualizadoEm": "2026-12-02T13:28:10.249Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 340,
-   "data": "01/12",
+   "data": "02/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.94,
-   "data": "01/12",
+   "data": "02/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 56,
-   "data": "01/12",
+   "data": "02/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 156.5,
-   "data": "01/12",
+   "data": "02/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,17 +75,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Demanda chinesa movimenta soja no início de dezembro; confira o fechamento de mercado",
+   "titulo": "Demanda chinesa movimenta soja no início de dezembro; confira as cotações",
    "url": "https://www.canalrural.com.br/agricultura/demanda-chinesa-movimenta-soja-no-inicio-de-dezembro-confira-o-fechamento-de-mercado/",
-   "resumo": "Alta na Bolsa de Chicago dá sustentação às cotações domésticas, mas produtores seguem afastados das negociações; dólar também registra valorização O post Demanda chinesa movimenta soja no início de dezembro; confira o fe",
+   "resumo": "Alta na Bolsa de Chicago dá sustentação às cotações domésticas, mas produtores seguem afastados das negociações; dólar também registra valorização O post Demanda chinesa movimenta soja no início de dezembro; confira as c",
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "cr-soja",
@@ -105,47 +105,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "01/12",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Há um mês para prazo do RenovaBio, distribuidoras atingem 59,7% da meta",
-   "url": "https://www.novacana.com/noticias/ha-um-mes-para-prazo-do-renovabio-distribuidoras-atingiram-59-7-da-meta",
-   "resumo": "Em novembro, preço médio dos CBios subiu 7,6% ante outubro, para R$ 21,70",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "01/12",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "[Cepea] Produção limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista",
-   "url": "https://www.novacana.com/noticias/cepea-oferta-limitada-pelas-chuvas-sustenta-precos-do-acucar-cristal-no-mercado-paulista",
+   "titulo": "Datagro prevê avanço de 13% na produção de açúcar do Centro-Sul em 2027/28",
+   "url": "https://www.novacana.com/noticias/datagro-preve-avanco-de-13-na-producao-de-acucar-do-centro-sul-em-2027-28",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "01/12",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "[Cepea] Com oferta restrita, preços de anidro e hidratado avançam em novembro",
-   "url": "https://www.novacana.com/noticias/etanol-hidratado-cai-0-21-e-anidro-sobe-0-97-na-semana-nas-usinas-paulistas",
-   "resumo": "",
+   "titulo": "3tentos adia construção de usina de etanol de milho no Pará para 2028",
+   "url": "https://www.novacana.com/noticias/3tentos-adia-construcao-de-usina-de-etanol-de-milho-no-para-para-2028",
+   "resumo": "Companhia atribui revisão do cronograma ao cenário de juros elevados e à maior cautela com endividamento; projeto em Redenção prevê investimento de R$ 1,15 bilhão e capacidade para processar 2,1 mil toneladas de milho po",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "01/12",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Datagro prevê aumento na produção de etanol de cana do Centro-Sul em 2026/27",
-   "url": "https://www.novacana.com/noticias/datagro-preve-aumento-na-producao-de-etanol-de-cana-do-centro-sul-em-2026-27",
+   "titulo": "Produção de açúcar do Centro-Sul mais que dobra na 1ª quinzena de novembro, diz Mapa",
+   "url": "https://www.novacana.com/noticias/producao-de-acucar-do-centro-sul-mais-que-dobra-na-1-quinzena-de-novembro-diz-mapa",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "01/12",
-   "coletadoEm": "2026-12-01T23:05:59.929Z"
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Medida Provisória abre crédito de R$ 11 bilhões para subsidiar diesel e etanol",
+   "url": "https://www.novacana.com/noticias/medida-provisoria-abre-credito-de-r-11-bilhoes-para-subsidiar-diesel-e-etanol",
+   "resumo": "Os recursos vão custear medidas de apoio a produtores e importadores e reduzir os efeitos da alta dos preços",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T13:28:10.248Z"
   }
  ],
  "erros": [
