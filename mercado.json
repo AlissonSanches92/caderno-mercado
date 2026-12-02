@@ -1,16 +1,16 @@
 {
- "atualizadoEm": "2026-12-02T13:28:10.249Z",
+ "atualizadoEm": "2026-12-02T23:15:50.407Z",
  "precos": [
   {
    "fonteId": "agrolink",
    "produto": "Feijão Carioca",
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
-   "valor": 340,
+   "valor": 320,
    "data": "02/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,18 +21,18 @@
    "data": "02/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
-   "valor": 56,
+   "valor": 55,
    "data": "02/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "02/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "01/12",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,77 +75,77 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Demanda chinesa movimenta soja no início de dezembro; confira as cotações",
-   "url": "https://www.canalrural.com.br/agricultura/demanda-chinesa-movimenta-soja-no-inicio-de-dezembro-confira-o-fechamento-de-mercado/",
-   "resumo": "Alta na Bolsa de Chicago dá sustentação às cotações domésticas, mas produtores seguem afastados das negociações; dólar também registra valorização O post Demanda chinesa movimenta soja no início de dezembro; confira as c",
+   "titulo": "Entre oscilações de preços, produtor de soja segue tímido e não negocia; confira o fechamento de mercado",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/entre-oscilacoes-de-precos-produtor-de-soja-segue-timido-e-nao-negocia-confira-o-fechamento-de-mercado/",
+   "resumo": "Mercado físico registra altas pontuais, enquanto soja fecha em alta em Chicago, impulsionada pela demanda chinesa e pela valorização do petróleo O post Entre oscilações de preços, produtor de soja segue tímido e não nego",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "01/12",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Dólar beneficia soja, mas pressiona custos de produção do milho",
-   "url": "https://www.canalrural.com.br/agricultura/dolar-beneficia-soja-mas-pressiona-custos-de-producao-do-milho/",
-   "resumo": "Contudo, efeitos da alta anterior ainda pesam sobre os fertilizantes e as margens da safra 2026/27 O post Dólar beneficia soja, mas pressiona custos de produção do milho apareceu primeiro em Canal Rural .",
+   "titulo": "Qualidade da semente além da germinação: presidente da Abrasem destaca importância do vigor e aponta barreiras à expansão do mercado",
+   "url": "https://www.canalrural.com.br/agricultura/qualidade-da-semente-alem-da-germinacao-presidente-da-abrasem-destaca-importancia-do-vigor-e-aponta-barreiras-a-expansao-do-mercado/",
+   "resumo": "Vigor, procedência e conservação são pontos de atenção na compra de sementes; especialistas alertam que a busca pelo menor preço pode comprometer o potencial produtivo O post Qualidade da semente além da germinação: pres",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "01/12",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Outro estado conclui semeadura de soja no Brasil; Conab aponta plantio a quase 90%",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/outro-estado-conclui-semeadura-de-soja-no-brasil-conab-aponta-plantio-a-quase-90/",
-   "resumo": "Plantio da safra 2026/27 alcança 89,5% da área prevista, avanço de 8% em uma semana O post Outro estado conclui semeadura de soja no Brasil; Conab aponta plantio a quase 90% apareceu primeiro em Canal Rural .",
+   "titulo": "Reforma tributária pode reduzir margem da indústria brasileira de soja em até US$ 10 por t",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reforma-tributaria-pode-reduzir-margem-da-industria-brasileira-de-soja-em-ate-us-10-por-t/",
+   "resumo": "Fim do crédito presumido e demora na recuperação de créditos tributários pressionam o esmagamento; exigências ambientais europeias também elevam os custos do setor O post Reforma tributária pode reduzir margem da indústr",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "01/12",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Datagro prevê avanço de 13% na produção de açúcar do Centro-Sul em 2027/28",
-   "url": "https://www.novacana.com/noticias/datagro-preve-avanco-de-13-na-producao-de-acucar-do-centro-sul-em-2027-28",
+   "titulo": "Comissão da Câmara aprova uso obrigatório de etanol e outros renováveis na frota federal",
+   "url": "https://www.novacana.com/noticias/comissao-da-camara-aprova-uso-obrigatorio-de-etanol-e-outros-renovaveis-na-frota-federal",
+   "resumo": "Projeto de lei segue em análise na Câmara dos Deputados",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Rabobank vê alta do DDGS em mix das rações, com oferta estimada de 8 mi t em 2031",
+   "url": "https://www.novacana.com/noticias/rabobank-ve-alta-do-ddgs-em-mix-das-racoes-com-oferta-estimada-de-8-mi-t-em-2031",
+   "resumo": "Banco visualiza que os setores de biocombustíveis e alimentação animal estarão cada vez mais interligados, considerando também o processamento da soja para biodiesel",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "02/12",
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Uso de milho para etanol nos EUA aumenta 2% em outubro, para 12,25 milhões de toneladas",
+   "url": "https://www.novacana.com/noticias/uso-de-milho-para-etanol-nos-eua-aumenta-2-em-outubro-para-12-25-milhoes-de-toneladas",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "02/12",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "3tentos adia construção de usina de etanol de milho no Pará para 2028",
-   "url": "https://www.novacana.com/noticias/3tentos-adia-construcao-de-usina-de-etanol-de-milho-no-para-para-2028",
-   "resumo": "Companhia atribui revisão do cronograma ao cenário de juros elevados e à maior cautela com endividamento; projeto em Redenção prevê investimento de R$ 1,15 bilhão e capacidade para processar 2,1 mil toneladas de milho po",
+   "titulo": "Gigante do açúcar, Tereos enxuga trading na Europa e transfere atividades ao Brasil",
+   "url": "https://www.novacana.com/noticias/gigante-do-acucar-tereos-enxuga-trading-na-europa-e-transfere-atividades-ao-brasil",
+   "resumo": "Em entrevista à Bloomberg News, o CEO Olivier Leducq disse que a empresa francesa do setor sucroenergético vai reduzir sua equipe de comercialização de açúcar europeia",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "02/12",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Produção de açúcar do Centro-Sul mais que dobra na 1ª quinzena de novembro, diz Mapa",
-   "url": "https://www.novacana.com/noticias/producao-de-acucar-do-centro-sul-mais-que-dobra-na-1-quinzena-de-novembro-diz-mapa",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "02/12",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Medida Provisória abre crédito de R$ 11 bilhões para subsidiar diesel e etanol",
-   "url": "https://www.novacana.com/noticias/medida-provisoria-abre-credito-de-r-11-bilhoes-para-subsidiar-diesel-e-etanol",
-   "resumo": "Os recursos vão custear medidas de apoio a produtores e importadores e reduzir os efeitos da alta dos preços",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "02/12",
-   "coletadoEm": "2026-12-02T13:28:10.248Z"
+   "coletadoEm": "2026-12-02T23:15:50.406Z"
   }
  ],
  "erros": [
