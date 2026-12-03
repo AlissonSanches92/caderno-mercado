@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-02T23:15:50.407Z",
+ "atualizadoEm": "2026-12-03T13:33:36.545Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "02/12",
+   "data": "03/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.94,
-   "data": "02/12",
+   "data": "03/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 55,
-   "data": "02/12",
+   "data": "03/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 156.5,
-   "data": "02/12",
+   "data": "03/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "01/12",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "02/12",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,57 +95,57 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "02/12",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Reforma tributária pode reduzir margem da indústria brasileira de soja em até US$ 10 por t",
+   "titulo": "Reforma tributária pode reduzir margem da indústria de soja em até US$ 10 por t",
    "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reforma-tributaria-pode-reduzir-margem-da-industria-brasileira-de-soja-em-ate-us-10-por-t/",
    "resumo": "Fim do crédito presumido e demora na recuperação de créditos tributários pressionam o esmagamento; exigências ambientais europeias também elevam os custos do setor O post Reforma tributária pode reduzir margem da indústr",
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "02/12",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Comissão da Câmara aprova uso obrigatório de etanol e outros renováveis na frota federal",
-   "url": "https://www.novacana.com/noticias/comissao-da-camara-aprova-uso-obrigatorio-de-etanol-e-outros-renovaveis-na-frota-federal",
-   "resumo": "Projeto de lei segue em análise na Câmara dos Deputados",
+   "titulo": "Estoques de etanol do Centro-Sul voltam a subir na primeira quinzena de novembro",
+   "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-voltam-a-subir-na-primeira-quinzena-de-novembro",
+   "resumo": "Volume chegou a 7,89 bilhões de litros, alta de 2,8% em relação à posição de 15 dias antes, mas queda de 10,4% frente ao mesmo período de 2025",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "02/12",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "data": "03/12",
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Rabobank vê alta do DDGS em mix das rações, com oferta estimada de 8 mi t em 2031",
-   "url": "https://www.novacana.com/noticias/rabobank-ve-alta-do-ddgs-em-mix-das-racoes-com-oferta-estimada-de-8-mi-t-em-2031",
-   "resumo": "Banco visualiza que os setores de biocombustíveis e alimentação animal estarão cada vez mais interligados, considerando também o processamento da soja para biodiesel",
+   "titulo": "Be8 pretende iniciar produção de etanol em Passo Fundo (RS) até março de 2027",
+   "url": "https://www.novacana.com/noticias/be8-pretende-iniciar-producao-de-etanol-em-passo-fundo-rs-ate-marco-de-2027",
+   "resumo": "De acordo com o vice-presidente de operações da Be8, Leandro Zat, investimentos devem somar R$ 1,7 bilhão",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "02/12",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "data": "03/12",
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Uso de milho para etanol nos EUA aumenta 2% em outubro, para 12,25 milhões de toneladas",
-   "url": "https://www.novacana.com/noticias/uso-de-milho-para-etanol-nos-eua-aumenta-2-em-outubro-para-12-25-milhoes-de-toneladas",
+   "titulo": "Mercado brasileiro de nutrição animal deve crescer 3% em 2027, projeta ADM",
+   "url": "https://www.novacana.com/noticias/mercado-brasileiro-de-nutricao-animal-deve-crescer-3-em-2027-projeta-adm",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "02/12",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "data": "03/12",
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Gigante do açúcar, Tereos enxuga trading na Europa e transfere atividades ao Brasil",
-   "url": "https://www.novacana.com/noticias/gigante-do-acucar-tereos-enxuga-trading-na-europa-e-transfere-atividades-ao-brasil",
-   "resumo": "Em entrevista à Bloomberg News, o CEO Olivier Leducq disse que a empresa francesa do setor sucroenergético vai reduzir sua equipe de comercialização de açúcar europeia",
+   "titulo": "Preço do açúcar cai na ICE após divulgação de dados de produção do Centro-Sul",
+   "url": "https://www.novacana.com/noticias/preco-do-acucar-cai-na-ice-apos-divulgacao-de-dados-de-producao-do-centro-sul",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "02/12",
-   "coletadoEm": "2026-12-02T23:15:50.406Z"
+   "data": "03/12",
+   "coletadoEm": "2026-12-03T13:33:36.544Z"
   }
  ],
  "erros": [
