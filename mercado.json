@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-03T13:33:36.545Z",
+ "atualizadoEm": "2026-12-03T23:05:29.248Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "03/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "03/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,18 +32,18 @@
    "data": "03/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 156.5,
+   "valor": 154,
    "data": "03/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "01/12",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +75,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "30/11",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Plantio de soja ultrapassa 70% da área no Rio Grande do Sul, mas falta de chuva preocupa no estado",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/plantio-de-soja-ultrapassa-70-da-area-no-rio-grande-do-sul-mas-falta-de-chuva-preocupa-no-estado/",
+   "resumo": "Emater/RS-Ascar estima cultivo em 6,6 milhões de hectares e produtividade de 3.183 quilos por hectare O post Plantio de soja ultrapassa 70% da área no Rio Grande do Sul, mas falta de chuva preocupa no estado apareceu pri",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "03/12",
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "02/12",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,17 +105,17 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "02/12",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
-   "fonteId": "cr-soja",
-   "titulo": "Reforma tributária pode reduzir margem da indústria de soja em até US$ 10 por t",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/reforma-tributaria-pode-reduzir-margem-da-industria-brasileira-de-soja-em-ate-us-10-por-t/",
-   "resumo": "Fim do crédito presumido e demora na recuperação de créditos tributários pressionam o esmagamento; exigências ambientais europeias também elevam os custos do setor O post Reforma tributária pode reduzir margem da indústr",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "02/12",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "fonteId": "novacana",
+   "titulo": "Região de Piracicaba (SP) tem os canaviais com maior ATR médio, segundo estudo do IAC",
+   "url": "https://www.novacana.com/noticias/regiao-de-piracicaba-sp-tem-os-canaviais-com-maior-atr-medio-segundo-estudo-do-iac",
+   "resumo": "Levantamento compila dados de 226 usinas, correspondendo a uma moagem de 391,11 milhões de toneladas",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "03/12",
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "novacana",
@@ -115,7 +125,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "03/12",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "novacana",
@@ -125,7 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "03/12",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   },
   {
    "fonteId": "novacana",
@@ -135,17 +145,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "03/12",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Preço do açúcar cai na ICE após divulgação de dados de produção do Centro-Sul",
-   "url": "https://www.novacana.com/noticias/preco-do-acucar-cai-na-ice-apos-divulgacao-de-dados-de-producao-do-centro-sul",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "03/12",
-   "coletadoEm": "2026-12-03T13:33:36.544Z"
+   "coletadoEm": "2026-12-03T23:05:29.247Z"
   }
  ],
  "erros": [
