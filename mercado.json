@@ -1,16 +1,16 @@
 {
- "atualizadoEm": "2026-12-04T12:29:07.219Z",
+ "atualizadoEm": "2026-12-04T22:17:38.998Z",
  "precos": [
   {
    "fonteId": "agrolink",
    "produto": "Feijão Carioca",
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
-   "valor": 320,
+   "valor": 390,
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,18 +21,18 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
-   "valor": 55,
+   "valor": 58,
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   }
  ],
  "noticias": [
@@ -55,87 +55,77 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "01/12",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Clima no Sul e concorrência com a Argentina devem ditar preços do milho no Brasil",
-   "url": "https://www.canalrural.com.br/agricultura/clima-no-sul-e-concorrencia-com-a-argentina-devem-ditar-precos-do-milho-no-brasil/",
-   "resumo": "Relatórios do USDA e desenvolvimento da soja também devem ser fundamentais para as cotações do cereal O post Clima no Sul e concorrência com a Argentina devem ditar preços do milho no Brasil apareceu primeiro em Canal Ru",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "30/11",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Soja: produtores aguardam melhores preços e negócios seguem pontuais no Brasil",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-produtores-aguardam-melhores-precos-e-negocios-seguem-pontuais-no-brasil/",
-   "resumo": "Mercado brasileiro registra negociações restritas e preços mistos, enquanto dólar em alta e perdas em Chicago influenciam as cotações O post Soja: produtores aguardam melhores preços e negócios seguem pontuais no Brasil ",
+   "titulo": "Soja: escassez de ofertas trava negociações e limita oscilações nos preços",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-escassez-de-ofertas-trava-negociacoes-e-limita-oscilacoes-nos-precos/",
+   "resumo": "Mercado brasileiro encerra a semana com poucos negócios e cotações estáveis a mais baixas. Em Chicago, contratos futuros fecham em queda, ampliando as perdas semanal O post Soja: escassez de ofertas trava negociações e l",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "03/12",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "data": "04/12",
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Plantio de soja ultrapassa 70% da área no Rio Grande do Sul, mas falta de chuva preocupa no estado",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/plantio-de-soja-ultrapassa-70-da-area-no-rio-grande-do-sul-mas-falta-de-chuva-preocupa-no-estado/",
-   "resumo": "Emater/RS-Ascar estima cultivo em 6,6 milhões de hectares e produtividade de 3.183 quilos por hectare O post Plantio de soja ultrapassa 70% da área no Rio Grande do Sul, mas falta de chuva preocupa no estado apareceu pri",
+   "titulo": "‘El Niño favorece ferrugem na soja, que precisa de até 10 h de molhamento para se desenvolver’, aponta pesquisador",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/el-nino-favorece-ferrugem-na-soja-que-precisa-de-ate-10-h-de-molhamento-para-se-desenvolver-aponta-pesquisador/",
+   "resumo": "Plantio antecipado, soja voluntária e El Niño aumentam a preocupação com a doença na safra 2026/27, segundo pesquisador da RTC/CCGL O post ‘El Niño favorece ferrugem na soja, que precisa de até 10 h de molhamento para se",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "03/12",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "data": "04/12",
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Entre oscilações de preços, produtor de soja segue tímido e não negocia; confira o fechamento de mercado",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/entre-oscilacoes-de-precos-produtor-de-soja-segue-timido-e-nao-negocia-confira-o-fechamento-de-mercado/",
-   "resumo": "Mercado físico registra altas pontuais, enquanto soja fecha em alta em Chicago, impulsionada pela demanda chinesa e pela valorização do petróleo O post Entre oscilações de preços, produtor de soja segue tímido e não nego",
+   "titulo": "Chuvas abaixo da média ameaçam lavouras de soja em Mato Grosso e no Matopiba, aponta EarthDaily",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/chuvas-abaixo-da-media-ameacam-lavouras-de-soja-em-mato-grosso-e-no-matopiba-aponta-earthdaily/",
+   "resumo": "Apesar do desenvolvimento recorde da soja mato-grossense, falta de umidade preocupa na fase de floração e enchimento de grãos; Sulregistra excesso de água no solo O post Chuvas abaixo da média ameaçam lavouras de soja em",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "02/12",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "data": "04/12",
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Petróleo amplia queda com aumento da oferta dos EUA e interrupções no Oriente Médio",
-   "url": "https://www.novacana.com/noticias/petroleo-amplia-queda-com-aumento-da-oferta-dos-eua-compensando-interrupcoes-no-oriente-medio",
-   "resumo": "Ampliação dos estoques dos Estados Unidos amenizou temores de um novo aperto na oferta de petróleo",
+   "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
+   "url": "https://www.novacana.com/noticias/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana",
+   "resumo": "Para a Copersucar, reconhecimento consolida o etanol brasileiro de cana-de-açúcar como opção para a transição energética do setor marítimo e amplia seu uso na navegação global",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "El Niño pode causar quebra de 17,5% na safra de cana pernambucana, diz AFCP",
-   "url": "https://www.novacana.com/noticias/el-nino-pode-causar-quebra-de-17-5-na-safra-de-cana-pernambucana-diz-afcp",
-   "resumo": "Impacto será maior na Zona da Mata Norte, aponta meteorologista",
+   "titulo": "Desvio de metanol é tema de workshop na ANP",
+   "url": "https://www.novacana.com/noticias/desvio-de-metanol-e-tema-de-workshop-da-anp",
+   "resumo": "Encontro reuniu agentes regulados para troca de experiências e estudos de caso",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Turquia e Brasil aparecem como principais importadores de diesel russo em novembro",
-   "url": "https://www.novacana.com/noticias/turquia-e-brasil-aparecem-como-principais-importadores-de-diesel-russo-em-novembro",
-   "resumo": "",
+   "titulo": "ANP pretende regulamentar uso marítimo do etanol até março de 2027",
+   "url": "https://www.novacana.com/noticias/anp-pretende-regulamentar-uso-maritimo-do-etanol-ate-marco-de-2027",
+   "resumo": "Uma consulta pública sobre o tema deve começar ainda em dezembro; objetivo é elaborar as especificações para o biocombustível a ser utilizado em barcos e navios",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Preço do açúcar bruto se estabiliza na ICE após três sessões de retração",
-   "url": "https://www.novacana.com/noticias/preco-do-acucar-bruto-se-estabiliza-na-ice-apos-tres-sessoes-de-retracao",
-   "resumo": "",
+   "titulo": "Hedgepoint projeta moagem de 660 mi t de cana-de-açúcar no Centro-Sul em 2027/28",
+   "url": "https://www.novacana.com/noticias/hedgepoint-projeta-moagem-de-660-mi-t-de-cana-de-acucar-no-centro-sul-em-2027-28",
+   "resumo": "Consultoria prevê alta de 15% na produção de açúcar, recuperação do ATR e expansão da oferta de etanol, impulsionada pelo milho",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-04T12:29:07.218Z"
+   "coletadoEm": "2026-12-04T22:17:38.997Z"
   }
  ],
  "erros": [
