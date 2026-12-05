@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-05T12:18:08.744Z",
+ "atualizadoEm": "2026-12-05T22:12:37.292Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,20 +43,10 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   }
  ],
  "noticias": [
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Dólar beneficia soja, mas pressiona custos de produção do milho",
-   "url": "https://www.canalrural.com.br/agricultura/dolar-beneficia-soja-mas-pressiona-custos-de-producao-do-milho/",
-   "resumo": "Contudo, efeitos da alta anterior ainda pesam sobre os fertilizantes e as margens da safra 2026/27 O post Dólar beneficia soja, mas pressiona custos de produção do milho apareceu primeiro em Canal Rural .",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "01/12",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
-  },
   {
    "fonteId": "cr-soja",
    "titulo": "Soja: escassez de ofertas trava negociações e limita oscilações nos preços",
@@ -65,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "novacana",
@@ -95,7 +85,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "novacana",
@@ -105,7 +95,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "novacana",
@@ -115,7 +105,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
   },
   {
    "fonteId": "novacana",
@@ -125,10 +115,21 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
+   "coletadoEm": "2026-12-05T22:12:37.291Z"
+  },
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Dólar beneficia soja, mas pressiona custos de produção do milho",
+   "url": "https://www.canalrural.com.br/agricultura/dolar-beneficia-soja-mas-pressiona-custos-de-producao-do-milho/",
+   "resumo": "Contudo, efeitos da alta anterior ainda pesam sobre os fertilizantes e as margens da safra 2026/27 O post Dólar beneficia soja, mas pressiona custos de produção do milho apareceu primeiro em Canal Rural .",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "01/12",
    "coletadoEm": "2026-12-05T12:18:08.743Z"
   }
  ],
  "erros": [
-  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403"
+  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403",
+  "Canal Rural milho: Canal Rural (Milho): nada recente no RSS"
  ]
 }
