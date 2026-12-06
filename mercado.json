@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-05T22:12:37.292Z",
+ "atualizadoEm": "2026-12-06T12:11:58.040Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,20 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Volatilidade nos preços reduz ritmo de comercialização da soja no Brasil; como ficou o mercado no início de dezembro?",
+   "url": "https://www.canalrural.com.br/diversos/volatilidade-nos-precos-reduz-ritmo-de-comercializacao-da-soja-no-brasil-como-ficou-o-mercado-no-inicio-de-dezembro/",
+   "resumo": "Divergências entre Chicago e câmbio afastam compradores e vendedores do mercado; negócios seguem pontuais, enquanto produtores aguardam melhores oportunidades de preços O post Volatilidade nos preços reduz ritmo de comer",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "05/12",
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
+  },
   {
    "fonteId": "cr-soja",
    "titulo": "Soja: escassez de ofertas trava negociações e limita oscilações nos preços",
@@ -55,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,17 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Chuvas abaixo da média ameaçam lavouras de soja em Mato Grosso e no Matopiba, aponta EarthDaily",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/chuvas-abaixo-da-media-ameacam-lavouras-de-soja-em-mato-grosso-e-no-matopiba-aponta-earthdaily/",
-   "resumo": "Apesar do desenvolvimento recorde da soja mato-grossense, falta de umidade preocupa na fase de floração e enchimento de grãos; Sulregistra excesso de água no solo O post Chuvas abaixo da média ameaçam lavouras de soja em",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "04/12",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "novacana",
@@ -85,7 +85,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "novacana",
@@ -95,7 +95,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "novacana",
@@ -105,7 +105,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "novacana",
@@ -115,7 +115,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-05T22:12:37.291Z"
+   "coletadoEm": "2026-12-06T12:11:58.039Z"
   },
   {
    "fonteId": "cr-milho",
