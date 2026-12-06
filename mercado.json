@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-06T12:11:58.040Z",
+ "atualizadoEm": "2026-12-06T22:14:51.363Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "04/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "05/12",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "04/12",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "04/12",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "novacana",
@@ -85,7 +85,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "novacana",
@@ -95,7 +95,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "novacana",
@@ -105,7 +105,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "novacana",
@@ -115,7 +115,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "04/12",
-   "coletadoEm": "2026-12-06T12:11:58.039Z"
+   "coletadoEm": "2026-12-06T22:14:51.363Z"
   },
   {
    "fonteId": "cr-milho",
