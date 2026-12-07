@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-06T22:14:51.363Z",
+ "atualizadoEm": "2026-12-07T12:29:05.930Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,21 +7,21 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 390,
-   "data": "04/12",
+   "data": "07/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
-   "valor": 62.33,
-   "data": "04/12",
+   "valor": 57.93,
+   "data": "07/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "04/12",
+   "data": "07/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,13 +40,33 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 157,
-   "data": "04/12",
+   "data": "07/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Preço do milho volta a cair no Brasil diante da demanda enfraquecida",
+   "url": "https://www.canalrural.com.br/agricultura/milho/preco-do-milho-volta-a-cair-no-brasil-diante-da-demanda-enfraquecida/",
+   "resumo": "Compradores permanecem afastados das negociações à espera de novas quedas nas cotações, enquanto vendedores buscam fazer caixa no curto prazo O post Preço do milho volta a cair no Brasil diante da demanda enfraquecida ap",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Preço da soja recua no Brasil pressionado pela queda do dólar",
+   "url": "https://www.canalrural.com.br/agricultura/soja/preco-da-soja-recua-no-brasil-pressionado-pela-queda-do-dolar/",
+   "resumo": "Com o plantio da safra 2026/27 na reta final, produtores concentram atenções nas condições climáticas e no desenvolvimento das lavouras O post Preço da soja recua no Brasil pressionado pela queda do dólar apareceu primei",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
+  },
   {
    "fonteId": "cr-soja",
    "titulo": "Volatilidade nos preços reduz ritmo de comercialização da soja no Brasil; como ficou o mercado no início de dezembro?",
@@ -55,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "05/12",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,71 +85,50 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "04/12",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "‘El Niño favorece ferrugem na soja, que precisa de até 10 h de molhamento para se desenvolver’, aponta pesquisador",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/el-nino-favorece-ferrugem-na-soja-que-precisa-de-ate-10-h-de-molhamento-para-se-desenvolver-aponta-pesquisador/",
-   "resumo": "Plantio antecipado, soja voluntária e El Niño aumentam a preocupação com a doença na safra 2026/27, segundo pesquisador da RTC/CCGL O post ‘El Niño favorece ferrugem na soja, que precisa de até 10 h de molhamento para se",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "04/12",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
-   "url": "https://www.novacana.com/noticias/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana",
-   "resumo": "Para a Copersucar, reconhecimento consolida o etanol brasileiro de cana-de-açúcar como opção para a transição energética do setor marítimo e amplia seu uso na navegação global",
+   "titulo": "Preços nos postos: Etanol segue subindo, enquanto gasolina se estabiliza na média nacional",
+   "url": "https://www.novacana.com/noticias/precos-nos-postos-etanol-segue-subindo-enquanto-gasolina-se-estabiliza-na-media-nacional",
+   "resumo": "A relação entre os preços dos combustíveis subiu de 66,8% para 67,2% na última semana",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "04/12",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Desvio de metanol é tema de workshop na ANP",
-   "url": "https://www.novacana.com/noticias/desvio-de-metanol-e-tema-de-workshop-da-anp",
-   "resumo": "Encontro reuniu agentes regulados para troca de experiências e estudos de caso",
+   "titulo": "Bunge vai encerrar trading de açúcar após vender usinas no Brasil",
+   "url": "https://www.novacana.com/noticias/bunge-vai-encerrar-trading-de-acucar-apos-vender-usinas-no-brasil",
+   "resumo": "Gigante americana do agronegócio fecha operações nos próximos meses, segundo fontes, em meio a preços fracos e demanda lenta; empresa vendeu duas usinas no Brasil em novembro e quer focar em grãos e óleos vegetais",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "04/12",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "ANP pretende regulamentar uso marítimo do etanol até março de 2027",
-   "url": "https://www.novacana.com/noticias/anp-pretende-regulamentar-uso-maritimo-do-etanol-ate-marco-de-2027",
-   "resumo": "Uma consulta pública sobre o tema deve começar ainda em dezembro; objetivo é elaborar as especificações para o biocombustível a ser utilizado em barcos e navios",
+   "titulo": "Brasil recebe primeira carga de etanol importado para lidar com estoques baixos, diz Argus",
+   "url": "https://www.novacana.com/noticias/brasil-recebe-primeira-carga-de-etanol-importado-para-lidar-com-estoques-baixos-diz-argus",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "04/12",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Hedgepoint projeta moagem de 660 mi t de cana-de-açúcar no Centro-Sul em 2027/28",
-   "url": "https://www.novacana.com/noticias/hedgepoint-projeta-moagem-de-660-mi-t-de-cana-de-acucar-no-centro-sul-em-2027-28",
-   "resumo": "Consultoria prevê alta de 15% na produção de açúcar, recuperação do ATR e expansão da oferta de etanol, impulsionada pelo milho",
+   "titulo": "Exportação de açúcar recua 8,89% em volume e 5,43% em receita em novembro",
+   "url": "https://www.novacana.com/noticias/exportacao-de-acucar-recua-8-89-em-volume-e-5-43-em-receita-em-novembro",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "04/12",
-   "coletadoEm": "2026-12-06T22:14:51.363Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Dólar beneficia soja, mas pressiona custos de produção do milho",
-   "url": "https://www.canalrural.com.br/agricultura/dolar-beneficia-soja-mas-pressiona-custos-de-producao-do-milho/",
-   "resumo": "Contudo, efeitos da alta anterior ainda pesam sobre os fertilizantes e as margens da safra 2026/27 O post Dólar beneficia soja, mas pressiona custos de produção do milho apareceu primeiro em Canal Rural .",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "01/12",
-   "coletadoEm": "2026-12-05T12:18:08.743Z"
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T12:29:05.928Z"
   }
  ],
  "erros": [
-  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403",
-  "Canal Rural milho: Canal Rural (Milho): nada recente no RSS"
+  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403"
  ]
 }
