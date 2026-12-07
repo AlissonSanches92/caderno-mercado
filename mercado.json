@@ -1,16 +1,16 @@
 {
- "atualizadoEm": "2026-12-07T12:29:05.930Z",
+ "atualizadoEm": "2026-12-07T22:28:16.921Z",
  "precos": [
   {
    "fonteId": "agrolink",
    "produto": "Feijão Carioca",
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
-   "valor": 390,
+   "valor": 340,
    "data": "07/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "07/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "07/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,30 @@
    "data": "07/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Kynetec vê potencial de crescimento no mercado de biodefensivos",
+   "url": "https://www.canalrural.com.br/sustentabilidade/kynetec-ve-potencial-de-crescimento-no-mercado-de-biodefensivos/",
+   "resumo": "Em entrevista ao Mercado & Cia, gerente de contas Lucas Alves detalhou os motores do crescimento de 30% ao ano dos biológicos e explicou o salto no uso na safrinha O post Kynetec vê potencial de crescimento no mercado de",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
+  },
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Indústrias de etanol e ração abastecidas com milho reduzem chances de alta do cereal em dezembro",
+   "url": "https://www.canalrural.com.br/agricultura/industrias-de-etanol-e-racao-abastecidas-com-milho-reduzem-chances-de-alta-do-cereal-em-dezembro/",
+   "resumo": "Análise da Grão Direto mostra que demanda continua firme, mas compradores domésticos contam com bons estoques do grão O post Indústrias de etanol e ração abastecidas com milho reduzem chances de alta do cereal em dezembr",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Preço do milho volta a cair no Brasil diante da demanda enfraquecida",
@@ -55,7 +75,27 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Quedas do dólar e de Chicago pressionam preços da soja no início da semana; confira os números",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/quedas-do-dolar-e-de-chicago-pressionam-precos-da-soja-no-inicio-da-semana-confira-os-numeros/",
+   "resumo": "Mercado brasileiro registra negócios travados e produtores afastados das negociações. Na Bolsa de Chicago, avanço das lavouras na América do Sul pressiona as cotações O post Quedas do dólar e de Chicago pressionam preços",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Soja opera em baixa em Chicago, mas demanda chinesa e dólar fraco limitam perdas",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-opera-em-baixa-em-chicago-mas-demanda-chinesa-e-dolar-fraco-limitam-perdas/",
+   "resumo": "Exportadores dos Estados Unidos reportaram a venda de 141 mil toneladas da oleaginosa para destinos não revelados O post Soja opera em baixa em Chicago, mas demanda chinesa e dólar fraco limitam perdas apareceu primeiro ",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,27 +105,27 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   },
   {
-   "fonteId": "cr-soja",
-   "titulo": "Volatilidade nos preços reduz ritmo de comercialização da soja no Brasil; como ficou o mercado no início de dezembro?",
-   "url": "https://www.canalrural.com.br/diversos/volatilidade-nos-precos-reduz-ritmo-de-comercializacao-da-soja-no-brasil-como-ficou-o-mercado-no-inicio-de-dezembro/",
-   "resumo": "Divergências entre Chicago e câmbio afastam compradores e vendedores do mercado; negócios seguem pontuais, enquanto produtores aguardam melhores oportunidades de preços O post Volatilidade nos preços reduz ritmo de comer",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "05/12",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "fonteId": "novacana",
+   "titulo": "Exportação de etanol dispara para 251,71 mi L em novembro, alta anual de 295,5%",
+   "url": "https://www.novacana.com/noticias/exportacao-de-etanol-dispara-para-251-71-mi-l-em-novembro-alta-anual-de-295-5",
+   "resumo": "Com forte demanda da Coreia do Sul, receita cresceu 218,5% ante novembro de 2025 e atingiu US$ 136,36 milhões",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   },
   {
-   "fonteId": "cr-soja",
-   "titulo": "Soja: escassez de ofertas trava negociações e limita oscilações nos preços",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-escassez-de-ofertas-trava-negociacoes-e-limita-oscilacoes-nos-precos/",
-   "resumo": "Mercado brasileiro encerra a semana com poucos negócios e cotações estáveis a mais baixas. Em Chicago, contratos futuros fecham em queda, ampliando as perdas semanal O post Soja: escassez de ofertas trava negociações e l",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "04/12",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "fonteId": "novacana",
+   "titulo": "Preço médio de exportação do açúcar em novembro é o maior em mais de um ano",
+   "url": "https://www.novacana.com/noticias/exportacao-de-acucar-recua-8-89-em-volume-e-5-43-em-receita-em-novembro",
+   "resumo": "No mês, as usinas exportaram 3 milhões de toneladas do produto, 8,9% abaixo do mesmo período de 2025",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "07/12",
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   },
   {
    "fonteId": "novacana",
@@ -95,7 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   },
   {
    "fonteId": "novacana",
@@ -105,27 +145,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Brasil recebe primeira carga de etanol importado para lidar com estoques baixos, diz Argus",
-   "url": "https://www.novacana.com/noticias/brasil-recebe-primeira-carga-de-etanol-importado-para-lidar-com-estoques-baixos-diz-argus",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "07/12",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Exportação de açúcar recua 8,89% em volume e 5,43% em receita em novembro",
-   "url": "https://www.novacana.com/noticias/exportacao-de-acucar-recua-8-89-em-volume-e-5-43-em-receita-em-novembro",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "07/12",
-   "coletadoEm": "2026-12-07T12:29:05.928Z"
+   "coletadoEm": "2026-12-07T22:28:16.920Z"
   }
  ],
  "erros": [
