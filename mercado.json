@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-08T12:27:54.976Z",
+ "atualizadoEm": "2026-12-08T22:23:46.932Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "08/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,18 +21,18 @@
    "data": "08/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
-   "valor": 58,
+   "valor": 56,
    "data": "08/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "08/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,37 +75,37 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Imea eleva projeção de demanda por soja em MT; estimativa de exportações impulsiona o ajuste",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/imea-eleva-projecao-de-demanda-por-soja-em-mt-estimativa-de-exportacoes-impulsiona-o-ajuste/",
-   "resumo": "Estimativa para a safra 26/27 subiu em relação a novembro, mas volume ainda deve ser 3,13% menor que o registrado no ciclo anterior O post Imea eleva projeção de demanda por soja em MT; estimativa de exportações impulsio",
+   "titulo": "Ferrugem-asiática: Inmet alerta para risco elevado em lavouras de soja e aponta avanço da doença no Sul",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/ferrugem-asiatica-inmet-alerta-para-risco-elevado-em-lavouras-de-soja-e-aponta-avanco-da-doenca-no-sul/",
+   "resumo": "Previsão indica favorabilidade alta a muito alta em estados produtores até 14 de dezembro; estado já soma 55 ocorrências confirmadas na safra 26/27 O post Ferrugem-asiática: Inmet alerta para risco elevado em lavouras de",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "07/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "data": "08/12",
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Quedas do dólar e de Chicago pressionam preços da soja no início da semana; confira os números",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/quedas-do-dolar-e-de-chicago-pressionam-precos-da-soja-no-inicio-da-semana-confira-os-numeros/",
-   "resumo": "Mercado brasileiro registra negócios travados e produtores afastados das negociações. Na Bolsa de Chicago, avanço das lavouras na América do Sul pressiona as cotações O post Quedas do dólar e de Chicago pressionam preços",
+   "titulo": "Aumento do frete e do arrendamento ‘estrangulam’ margens da soja em dezembro",
+   "url": "https://www.canalrural.com.br/agricultura/aumento-do-frete-e-do-arrendamento-estrangulam-margens-da-soja-em-dezembro/",
+   "resumo": "Deslocamento entre Sorriso e Paranaguá teve alta de 19% em 12 meses; pagamento por terra arrendada já corresponde a 15 sacas/ha em MS O post Aumento do frete e do arrendamento ‘estrangulam’ margens da soja em dezembro ap",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "07/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "data": "08/12",
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Soja opera em baixa em Chicago, mas demanda chinesa e dólar fraco limitam perdas",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-opera-em-baixa-em-chicago-mas-demanda-chinesa-e-dolar-fraco-limitam-perdas/",
-   "resumo": "Exportadores dos Estados Unidos reportaram a venda de 141 mil toneladas da oleaginosa para destinos não revelados O post Soja opera em baixa em Chicago, mas demanda chinesa e dólar fraco limitam perdas apareceu primeiro ",
+   "titulo": "Plantio de soja ultrapassa 90% no Brasil; três estados concluem a semeadura da safra 26/27, aponta Conab",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/plantio-de-soja-ultrapassa-90-no-brasil-tres-estados-concluem-semeadura-da-safra-2026-27-aponta-conab/",
+   "resumo": "Avanço foi de 2,8% em relação à semana anterior; ritmo também supera o registrado no mesmo período de 2025 O post Plantio de soja ultrapassa 90% no Brasil; três estados concluem a semeadura da safra 26/27, aponta Conab a",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "07/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "data": "08/12",
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "novacana",
@@ -115,7 +115,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "08/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "novacana",
@@ -125,7 +125,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "08/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "novacana",
@@ -135,7 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "08/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   },
   {
    "fonteId": "novacana",
@@ -145,7 +145,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "08/12",
-   "coletadoEm": "2026-12-08T12:27:54.975Z"
+   "coletadoEm": "2026-12-08T22:23:46.931Z"
   }
  ],
  "erros": [
