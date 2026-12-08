@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-07T22:28:16.921Z",
+ "atualizadoEm": "2026-12-08T12:27:54.976Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 340,
-   "data": "07/12",
+   "data": "08/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "07/12",
+   "data": "08/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,21 +29,21 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "07/12",
+   "data": "08/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 157,
-   "data": "07/12",
+   "valor": 157.5,
+   "data": "08/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +75,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Imea eleva projeção de demanda por soja em MT; estimativa de exportações impulsiona o ajuste",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/imea-eleva-projecao-de-demanda-por-soja-em-mt-estimativa-de-exportacoes-impulsiona-o-ajuste/",
+   "resumo": "Estimativa para a safra 26/27 subiu em relação a novembro, mas volume ainda deve ser 3,13% menor que o registrado no ciclo anterior O post Imea eleva projeção de demanda por soja em MT; estimativa de exportações impulsio",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "07/12",
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,57 +105,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Preço da soja recua no Brasil pressionado pela queda do dólar",
-   "url": "https://www.canalrural.com.br/agricultura/soja/preco-da-soja-recua-no-brasil-pressionado-pela-queda-do-dolar/",
-   "resumo": "Com o plantio da safra 2026/27 na reta final, produtores concentram atenções nas condições climáticas e no desenvolvimento das lavouras O post Preço da soja recua no Brasil pressionado pela queda do dólar apareceu primei",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Exportação de etanol dispara para 251,71 mi L em novembro, alta anual de 295,5%",
-   "url": "https://www.novacana.com/noticias/exportacao-de-etanol-dispara-para-251-71-mi-l-em-novembro-alta-anual-de-295-5",
-   "resumo": "Com forte demanda da Coreia do Sul, receita cresceu 218,5% ante novembro de 2025 e atingiu US$ 136,36 milhões",
+   "titulo": "Primeiros olhares para 2027/28: 13 empresas estimam 654,37 milhões de toneladas de cana",
+   "url": "https://www.novacana.com/noticias/primeiros-olhares-para-2027-28-13-empresas-estimam-654-37-milhoes-de-toneladas-de-cana",
+   "resumo": "Se alcançado, volume encosta no recorde histórico de 2023/24; produção de açúcar também deve crescer e é estimada em 42,4 milhões de toneladas",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "data": "08/12",
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Preço médio de exportação do açúcar em novembro é o maior em mais de um ano",
-   "url": "https://www.novacana.com/noticias/exportacao-de-acucar-recua-8-89-em-volume-e-5-43-em-receita-em-novembro",
-   "resumo": "No mês, as usinas exportaram 3 milhões de toneladas do produto, 8,9% abaixo do mesmo período de 2025",
+   "titulo": "[Cepea] Oferta restrita sustenta alta dos preços do açúcar no mercado paulista",
+   "url": "https://www.novacana.com/noticias/cepea-oferta-restrita-sustenta-alta-dos-precos-do-acucar-no-mercado-paulista",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "data": "08/12",
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Preços nos postos: Etanol segue subindo, enquanto gasolina se estabiliza na média nacional",
-   "url": "https://www.novacana.com/noticias/precos-nos-postos-etanol-segue-subindo-enquanto-gasolina-se-estabiliza-na-media-nacional",
-   "resumo": "A relação entre os preços dos combustíveis subiu de 66,8% para 67,2% na última semana",
+   "titulo": "[Cepea] Início de dezembro é marcado por baixa liquidez no mercado de etanol",
+   "url": "https://www.novacana.com/noticias/cepea-inicio-de-dezembro-e-marcado-por-baixa-liquidez-no-mercado-de-etanol",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "data": "08/12",
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Bunge vai encerrar trading de açúcar após vender usinas no Brasil",
-   "url": "https://www.novacana.com/noticias/bunge-vai-encerrar-trading-de-acucar-apos-vender-usinas-no-brasil",
-   "resumo": "Gigante americana do agronegócio fecha operações nos próximos meses, segundo fontes, em meio a preços fracos e demanda lenta; empresa vendeu duas usinas no Brasil em novembro e quer focar em grãos e óleos vegetais",
+   "titulo": "Avanço do etanol de milho e clima desafiam liderança da cana brasileira",
+   "url": "https://www.novacana.com/noticias/avanco-do-etanol-de-milho-e-clima-desafiam-lideranca-da-cana-brasileira",
+   "resumo": "Estudo da Embrapa traça cenários para o setor sucroenergético até 2050 e aponta oportunidades de diversificação das receitas das usinas",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "07/12",
-   "coletadoEm": "2026-12-07T22:28:16.920Z"
+   "data": "08/12",
+   "coletadoEm": "2026-12-08T12:27:54.975Z"
   }
  ],
  "erros": [
