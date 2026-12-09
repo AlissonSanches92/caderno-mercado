@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-08T22:23:46.932Z",
+ "atualizadoEm": "2026-12-09T12:57:56.602Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 340,
-   "data": "08/12",
+   "data": "09/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "08/12",
+   "data": "09/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,21 +29,21 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 56,
-   "data": "08/12",
+   "data": "09/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 157.5,
-   "data": "08/12",
+   "valor": 156.5,
+   "data": "09/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "08/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "08/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "cr-soja",
@@ -105,47 +105,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "08/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Primeiros olhares para 2027/28: 13 empresas estimam 654,37 milhões de toneladas de cana",
-   "url": "https://www.novacana.com/noticias/primeiros-olhares-para-2027-28-13-empresas-estimam-654-37-milhoes-de-toneladas-de-cana",
-   "resumo": "Se alcançado, volume encosta no recorde histórico de 2023/24; produção de açúcar também deve crescer e é estimada em 42,4 milhões de toneladas",
+   "titulo": "Banco aponta medidas que expandem o ROIC – e as que não – das sucroenergéticas",
+   "url": "https://www.novacana.com/noticias/banco-aponta-medidas-que-expandem-o-roic-e-as-que-nao-das-sucroenergeticas",
+   "resumo": "Etanol de milho integrado à usina é exemplo de ação favorável no curto prazo; Atvos relata objetivos com investimento nesta área",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "08/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "data": "09/12",
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "[Cepea] Oferta restrita sustenta alta dos preços do açúcar no mercado paulista",
-   "url": "https://www.novacana.com/noticias/cepea-oferta-restrita-sustenta-alta-dos-precos-do-acucar-no-mercado-paulista",
-   "resumo": "",
+   "titulo": "Raízen inicia processo para atrair investidores para negócio de distribuição da Shell",
+   "url": "https://www.novacana.com/noticias/raizen-inicia-processo-para-atrair-investidores-para-negocio-de-distribuicao-da-shell",
+   "resumo": "Uma das alternativas em análise é a realização de uma oferta pública secundária de ações",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "08/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "data": "09/12",
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "[Cepea] Início de dezembro é marcado por baixa liquidez no mercado de etanol",
-   "url": "https://www.novacana.com/noticias/cepea-inicio-de-dezembro-e-marcado-por-baixa-liquidez-no-mercado-de-etanol",
-   "resumo": "",
+   "titulo": "Negociações do tarifaço buscam reverter taxas sobre aeronaves e açúcar",
+   "url": "https://www.novacana.com/noticias/negociacoes-do-tarifaco-buscam-reverter-taxas-sobre-aeronaves-e-acucar",
+   "resumo": "Márcio Elias Rosa diz que diálogos continuam para mudar tarifas adicionais que ele considera “injusta” e “arbitrária”; medida alterou a lista de exceções divulgada pelo governo americano no início das taxações",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "08/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "data": "09/12",
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Avanço do etanol de milho e clima desafiam liderança da cana brasileira",
-   "url": "https://www.novacana.com/noticias/avanco-do-etanol-de-milho-e-clima-desafiam-lideranca-da-cana-brasileira",
-   "resumo": "Estudo da Embrapa traça cenários para o setor sucroenergético até 2050 e aponta oportunidades de diversificação das receitas das usinas",
+   "titulo": "Citi prevê alta de 38% no preço médio do açúcar em 2027; milho também deve subir",
+   "url": "https://www.novacana.com/noticias/citi-preve-alta-de-38-no-preco-medio-do-acucar-em-2027-milho-tambem-deve-subir",
+   "resumo": "Demanda global resiliente e real mais fraco favorecem as exportações agrícolas, mas o impacto sobre o PIB dependerá do volume da safra",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "08/12",
-   "coletadoEm": "2026-12-08T22:23:46.931Z"
+   "data": "09/12",
+   "coletadoEm": "2026-12-09T12:57:56.601Z"
   }
  ],
  "erros": [
