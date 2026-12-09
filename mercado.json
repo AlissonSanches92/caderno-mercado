@@ -1,16 +1,16 @@
 {
- "atualizadoEm": "2026-12-09T12:57:56.602Z",
+ "atualizadoEm": "2026-12-09T22:34:14.613Z",
  "precos": [
   {
    "fonteId": "agrolink",
    "produto": "Feijão Carioca",
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
-   "valor": 340,
+   "valor": 320,
    "data": "09/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,18 +21,18 @@
    "data": "09/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
-   "valor": 56,
+   "valor": 55,
    "data": "09/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "09/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,77 +75,77 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Ferrugem-asiática: Inmet alerta para risco elevado em lavouras de soja e aponta avanço da doença no Sul",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/ferrugem-asiatica-inmet-alerta-para-risco-elevado-em-lavouras-de-soja-e-aponta-avanco-da-doenca-no-sul/",
-   "resumo": "Previsão indica favorabilidade alta a muito alta em estados produtores até 14 de dezembro; estado já soma 55 ocorrências confirmadas na safra 26/27 O post Ferrugem-asiática: Inmet alerta para risco elevado em lavouras de",
+   "titulo": "Mercado de soja registra alta nos preços no Brasil e negócios seguem limitados à espera do USDA",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/mercado-de-soja-registra-alta-nos-precos-no-brasil-e-negocios-seguem-limitados-a-espera-do-usda/",
+   "resumo": "Cotações avançaram na maioria das praças brasileiras, enquanto dólar recuou 0,69% O post Mercado de soja registra alta nos preços no Brasil e negócios seguem limitados à espera do USDA apareceu primeiro em Canal Rural .",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "08/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "data": "09/12",
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Aumento do frete e do arrendamento ‘estrangulam’ margens da soja em dezembro",
-   "url": "https://www.canalrural.com.br/agricultura/aumento-do-frete-e-do-arrendamento-estrangulam-margens-da-soja-em-dezembro/",
-   "resumo": "Deslocamento entre Sorriso e Paranaguá teve alta de 19% em 12 meses; pagamento por terra arrendada já corresponde a 15 sacas/ha em MS O post Aumento do frete e do arrendamento ‘estrangulam’ margens da soja em dezembro ap",
+   "titulo": "Excesso de chuva e temperaturas baixas desafiam lavouras de soja no Paraná, mas produtividade é mantida",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/excesso-de-chuva-e-temperaturas-baixas-desafiam-lavouras-de-soja-no-parana-mas-produtividade-e-mantida/",
+   "resumo": "Rendimento médio esperado é de 4.100 quilos por hectare; milho verão também apresenta bom desenvolvimento O post Excesso de chuva e temperaturas baixas desafiam lavouras de soja no Paraná, mas produtividade é mantida apa",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "08/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "data": "09/12",
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Plantio de soja ultrapassa 90% no Brasil; três estados concluem a semeadura da safra 26/27, aponta Conab",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/plantio-de-soja-ultrapassa-90-no-brasil-tres-estados-concluem-semeadura-da-safra-2026-27-aponta-conab/",
-   "resumo": "Avanço foi de 2,8% em relação à semana anterior; ritmo também supera o registrado no mesmo período de 2025 O post Plantio de soja ultrapassa 90% no Brasil; três estados concluem a semeadura da safra 26/27, aponta Conab a",
+   "titulo": "A própria fazenda como garantia: custeio da soja em MT chega a R$ 56 bilhões e crédito fica mais caro",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/a-propria-fazenda-como-garantia-custeio-da-soja-em-mt-chega-a-r-56-bilhoes-e-credito-fica-mais-caro/",
+   "resumo": "Com despesas 3,4% maiores na safra 26/27, produtores recorrem a multinacionais para financiar a lavoura O post A própria fazenda como garantia: custeio da soja em MT chega a R$ 56 bilhões e crédito fica mais caro aparece",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "08/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "data": "09/12",
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Banco aponta medidas que expandem o ROIC – e as que não – das sucroenergéticas",
-   "url": "https://www.novacana.com/noticias/banco-aponta-medidas-que-expandem-o-roic-e-as-que-nao-das-sucroenergeticas",
-   "resumo": "Etanol de milho integrado à usina é exemplo de ação favorável no curto prazo; Atvos relata objetivos com investimento nesta área",
+   "titulo": "Zilor lucra R$ 59,8 milhões no 2º trimestre, mas segue com prejuízo no acumulado da safra",
+   "url": "https://www.novacana.com/noticias/zilor-lucra-r-59-8-milhoes-no-2-trimestre-mas-segue-com-prejuizo-no-acumulado-da-safra",
+   "resumo": "Ebitda ajustado recuou 28,1% no trimestre e 31,8% no semestre em meio à menor produção de açúcar, etanol e bioeletricidade",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "09/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Raízen inicia processo para atrair investidores para negócio de distribuição da Shell",
-   "url": "https://www.novacana.com/noticias/raizen-inicia-processo-para-atrair-investidores-para-negocio-de-distribuicao-da-shell",
-   "resumo": "Uma das alternativas em análise é a realização de uma oferta pública secundária de ações",
+   "titulo": "Tereos capta US$ 139 milhões em financiamento atrelado a metas de sustentabilidade",
+   "url": "https://www.novacana.com/noticias/tereos-capta-us-139-milhoes-em-financiamento-atrelado-a-metas-de-sustentabilidade",
+   "resumo": "Transação marca a oitava captação verde da companhia e a quinta vinculada a indicadores ESG",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "09/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Negociações do tarifaço buscam reverter taxas sobre aeronaves e açúcar",
-   "url": "https://www.novacana.com/noticias/negociacoes-do-tarifaco-buscam-reverter-taxas-sobre-aeronaves-e-acucar",
-   "resumo": "Márcio Elias Rosa diz que diálogos continuam para mudar tarifas adicionais que ele considera “injusta” e “arbitrária”; medida alterou a lista de exceções divulgada pelo governo americano no início das taxações",
+   "titulo": "Governo da Índia espera produção de açúcar superior à prevista pela indústria, dizem fontes",
+   "url": "https://www.novacana.com/noticias/governo-da-india-espera-producao-de-acucar-superior-a-prevista-pela-industria-dizem-fontes",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "09/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Citi prevê alta de 38% no preço médio do açúcar em 2027; milho também deve subir",
-   "url": "https://www.novacana.com/noticias/citi-preve-alta-de-38-no-preco-medio-do-acucar-em-2027-milho-tambem-deve-subir",
-   "resumo": "Demanda global resiliente e real mais fraco favorecem as exportações agrícolas, mas o impacto sobre o PIB dependerá do volume da safra",
+   "titulo": "3tentos obtém certificações para óleo de milho e amplia oportunidades de exportação",
+   "url": "https://www.novacana.com/noticias/3tentos-obtem-certificacoes-para-oleo-de-milho-e-amplia-oportunidades-de-exportacao",
+   "resumo": "Segundo a companhia, certificações a habilitam a atender produtores de biocombustíveis na Europa e na cadeia de combustível sustentável de aviação; expectativa é destinar até 70% da produção ao mercado externo",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "09/12",
-   "coletadoEm": "2026-12-09T12:57:56.601Z"
+   "coletadoEm": "2026-12-09T22:34:14.612Z"
   }
  ],
  "erros": [
