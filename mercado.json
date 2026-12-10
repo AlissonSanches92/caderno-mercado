@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-10T12:59:22.336Z",
+ "atualizadoEm": "2026-12-10T22:43:11.515Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "10/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "10/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,18 +32,18 @@
    "data": "10/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 156.5,
+   "valor": 159,
    "data": "10/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,77 +75,77 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Soja registra alta nos preços no Brasil e negócios seguem limitados à espera do USDA",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/mercado-de-soja-registra-alta-nos-precos-no-brasil-e-negocios-seguem-limitados-a-espera-do-usda/",
-   "resumo": "Cotações avançaram na maioria das praças brasileiras, enquanto dólar recuou 0,69% O post Soja registra alta nos preços no Brasil e negócios seguem limitados à espera do USDA apareceu primeiro em Canal Rural .",
+   "titulo": "Dólar e Chicago sobem e impulsionam negócios da soja; confira os dados de mercado",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/dolar-e-chicago-sobem-e-impulsionam-negocios-da-soja-confira-os-dados-de-mercado/",
+   "resumo": "Valorização da moeda norte-americana e alta dos contratos futuros favoreceram as cotações no mercado brasileiro, enquanto relatório do USDA trouxe ajustes nos EUA O post Dólar e Chicago sobem e impulsionam negócios da so",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "09/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "data": "10/12",
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Excesso de chuva e temperaturas baixas desafiam lavouras de soja no Paraná, mas produtividade é mantida",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/excesso-de-chuva-e-temperaturas-baixas-desafiam-lavouras-de-soja-no-parana-mas-produtividade-e-mantida/",
-   "resumo": "Rendimento médio esperado é de 4.100 quilos por hectare; milho verão também apresenta bom desenvolvimento O post Excesso de chuva e temperaturas baixas desafiam lavouras de soja no Paraná, mas produtividade é mantida apa",
+   "titulo": "USDA mantém projeção para safra brasileira de soja 2026/27; confira os números do relatório de dezembro",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/usda-mantem-projecao-para-safra-brasileira-de-soja-2026-27-confira-os-numeros-do-relatorio-de-dezembro/",
+   "resumo": "Estimativas para produção e estoques mundiais também foram ajustadas, com possíveis reflexos no mercado brasileiro de soja O post USDA mantém projeção para safra brasileira de soja 2026/27; confira os números do relatóri",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "09/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "data": "10/12",
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "A própria fazenda como garantia: custeio da soja em MT chega a R$ 56 bilhões e crédito fica mais caro",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/a-propria-fazenda-como-garantia-custeio-da-soja-em-mt-chega-a-r-56-bilhoes-e-credito-fica-mais-caro/",
-   "resumo": "Com despesas 3,4% maiores na safra 26/27, produtores recorrem a multinacionais para financiar a lavoura O post A própria fazenda como garantia: custeio da soja em MT chega a R$ 56 bilhões e crédito fica mais caro aparece",
+   "titulo": "Vai chover no Natal? Previsão alerta para calorão de ‘torrar’ com máximas de 40°C, temporais e granizo no Brasil; saiba onde",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/vai-chover-no-natal-previsao-alerta-para-calorao-de-torrar-com-maximas-de-40c-temporais-e-granizo-no-brasil-saiba-onde/",
+   "resumo": "Ondas de calor devem agravar a deficiência hídrica no Nordeste, enquanto ciclone extratropical favorece tempestades no Sul e em outras regiões do país O post Vai chover no Natal? Previsão alerta para calorão de ‘torrar’ ",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "09/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "data": "10/12",
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Milho em Mato Grosso deve ocupar 7,56 milhões de hectares com avanço das usinas de etanol",
-   "url": "https://www.novacana.com/noticias/milho-em-mato-grosso-deve-ocupar-7-56-milhoes-de-hectares-com-avanco-das-usinas-de-etanol",
-   "resumo": "Imea elevou em 1,12% a estimativa de área para a safra 2026/27 e projetou produção de 54,28 milhões de toneladas",
+   "titulo": "Pesquisa identifica estratégias para tornar o etanol de cana menos intensivo em carbono",
+   "url": "https://www.novacana.com/noticias/pesquisa-identifica-estrategias-para-tornar-o-etanol-de-cana-menos-intensivo-em-carbono",
+   "resumo": "Pesquisa da Embrapa Meio Ambiente e da Unicamp avalia o uso de captura e armazenamento de carbono (BECCS) e de biochar, mas destaca a necessidade de incentivos financeiros para viabilizar as tecnologias",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "10/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "[Gráficos] Quatro levantamentos mostram evolução da safra de cana-de-açúcar 2026/27",
-   "url": "https://www.novacana.com/noticias/graficos-quatro-levantamentos-mostram-evolucao-da-safra-de-cana-de-acucar-2026-27",
-   "resumo": "Oito empresas especializadas estimam 630,84 milhões de toneladas ao final do ciclo; de setembro para cá, a expectativa de moagem aumentou, enquanto as previsões para a produção de açúcar e o teor de ATR reduziram",
+   "titulo": "Copersucar passa a usar biometano em caminhões que levam etanol a navios",
+   "url": "https://www.novacana.com/noticias/copersucar-passa-a-usar-biometano-em-caminhoes-que-levam-etanol-a-navios",
+   "resumo": "Companhia amplia a atuação da BioRota, com redução de 80% nas emissões",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "10/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
-   "url": "https://www.novacana.com/noticias/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
-   "resumo": "",
+   "titulo": "Pitangueiras prevê moagem recorde de 4,1 milhões de toneladas em 2026/27",
+   "url": "https://www.novacana.com/noticias/pitangueiras-preve-moagem-recorde-de-4-1-milhoes-de-toneladas-em-2026-27",
+   "resumo": "Projeto de etanol de milho poderá entrar em operação entre 2028 e 2029",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "10/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol",
-   "url": "https://www.novacana.com/noticias/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol",
-   "resumo": "",
+   "titulo": "Projeto de R$ 1,1 bilhão prevê construir 10 fábricas de fertilizantes verdes \"on farm” até 2031",
+   "url": "https://www.novacana.com/noticias/projeto-de-r-1-1-bilhao-preve-construir-10-fabricas-de-fertilizantes-verdes-on-farm-ate-2031",
+   "resumo": "Brasileira GWE e chinesa Horizon planejam descentralizar produção, instalando dez unidades modulares em cinco anos, com possibilidade de construir fábricas dedicadas a grandes produtores rurais, agroindústrias e cooperat",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "10/12",
-   "coletadoEm": "2026-12-10T12:59:22.334Z"
+   "coletadoEm": "2026-12-10T22:43:11.514Z"
   }
  ],
  "erros": [
