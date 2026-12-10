@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-09T22:34:14.613Z",
+ "atualizadoEm": "2026-12-10T12:59:22.336Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "09/12",
+   "data": "10/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "09/12",
+   "data": "10/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 55,
-   "data": "09/12",
+   "data": "10/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 156.5,
-   "data": "09/12",
+   "data": "10/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,17 +75,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Mercado de soja registra alta nos preços no Brasil e negócios seguem limitados à espera do USDA",
+   "titulo": "Soja registra alta nos preços no Brasil e negócios seguem limitados à espera do USDA",
    "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/mercado-de-soja-registra-alta-nos-precos-no-brasil-e-negocios-seguem-limitados-a-espera-do-usda/",
-   "resumo": "Cotações avançaram na maioria das praças brasileiras, enquanto dólar recuou 0,69% O post Mercado de soja registra alta nos preços no Brasil e negócios seguem limitados à espera do USDA apareceu primeiro em Canal Rural .",
+   "resumo": "Cotações avançaram na maioria das praças brasileiras, enquanto dólar recuou 0,69% O post Soja registra alta nos preços no Brasil e negócios seguem limitados à espera do USDA apareceu primeiro em Canal Rural .",
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "09/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "09/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "cr-soja",
@@ -105,47 +105,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "09/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Zilor lucra R$ 59,8 milhões no 2º trimestre, mas segue com prejuízo no acumulado da safra",
-   "url": "https://www.novacana.com/noticias/zilor-lucra-r-59-8-milhoes-no-2-trimestre-mas-segue-com-prejuizo-no-acumulado-da-safra",
-   "resumo": "Ebitda ajustado recuou 28,1% no trimestre e 31,8% no semestre em meio à menor produção de açúcar, etanol e bioeletricidade",
+   "titulo": "Milho em Mato Grosso deve ocupar 7,56 milhões de hectares com avanço das usinas de etanol",
+   "url": "https://www.novacana.com/noticias/milho-em-mato-grosso-deve-ocupar-7-56-milhoes-de-hectares-com-avanco-das-usinas-de-etanol",
+   "resumo": "Imea elevou em 1,12% a estimativa de área para a safra 2026/27 e projetou produção de 54,28 milhões de toneladas",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "09/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "data": "10/12",
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Tereos capta US$ 139 milhões em financiamento atrelado a metas de sustentabilidade",
-   "url": "https://www.novacana.com/noticias/tereos-capta-us-139-milhoes-em-financiamento-atrelado-a-metas-de-sustentabilidade",
-   "resumo": "Transação marca a oitava captação verde da companhia e a quinta vinculada a indicadores ESG",
+   "titulo": "[Gráficos] Quatro levantamentos mostram evolução da safra de cana-de-açúcar 2026/27",
+   "url": "https://www.novacana.com/noticias/graficos-quatro-levantamentos-mostram-evolucao-da-safra-de-cana-de-acucar-2026-27",
+   "resumo": "Oito empresas especializadas estimam 630,84 milhões de toneladas ao final do ciclo; de setembro para cá, a expectativa de moagem aumentou, enquanto as previsões para a produção de açúcar e o teor de ATR reduziram",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "09/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "data": "10/12",
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Governo da Índia espera produção de açúcar superior à prevista pela indústria, dizem fontes",
-   "url": "https://www.novacana.com/noticias/governo-da-india-espera-producao-de-acucar-superior-a-prevista-pela-industria-dizem-fontes",
+   "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
+   "url": "https://www.novacana.com/noticias/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "09/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "data": "10/12",
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "3tentos obtém certificações para óleo de milho e amplia oportunidades de exportação",
-   "url": "https://www.novacana.com/noticias/3tentos-obtem-certificacoes-para-oleo-de-milho-e-amplia-oportunidades-de-exportacao",
-   "resumo": "Segundo a companhia, certificações a habilitam a atender produtores de biocombustíveis na Europa e na cadeia de combustível sustentável de aviação; expectativa é destinar até 70% da produção ao mercado externo",
+   "titulo": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol",
+   "url": "https://www.novacana.com/noticias/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "09/12",
-   "coletadoEm": "2026-12-09T22:34:14.612Z"
+   "data": "10/12",
+   "coletadoEm": "2026-12-10T12:59:22.334Z"
   }
  ],
  "erros": [
