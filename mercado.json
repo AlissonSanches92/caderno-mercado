@@ -1,16 +1,16 @@
 {
- "atualizadoEm": "2026-12-11T12:52:10.124Z",
+ "atualizadoEm": "2026-12-11T22:34:39.551Z",
  "precos": [
   {
    "fonteId": "agrolink",
    "produto": "Feijão Carioca",
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
-   "valor": 320,
+   "valor": 390,
    "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,18 +21,18 @@
    "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
-   "valor": 55,
+   "valor": 58,
    "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,80 @@
    "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Frete pode tirar até R$ 8 por saca da soja em Mato Grosso e apertar margem do produtor na safra 2026/27",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/frete-pode-tirar-ate-r-8-por-saca-da-soja-em-mato-grosso-e-apertar-margem-do-produtor-na-safra-2026-27/",
+   "resumo": "Diferença entre Paranaguá e Sorriso chega a R$31 por saca, enquanto alta do câmbio também encarece fertilizantes e pressiona a relação de troca no campo O post Frete pode tirar até R$ 8 por saca da soja em Mato Grosso e ",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Soja: Chicago tem preços mistos com demanda americana e queda do petróleo",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-chicago-tem-precos-mistos-com-demanda-americana-e-queda-do-petroleo/",
+   "resumo": "Boa procura pela oleaginosa dos Estados Unidos sustenta as cotações, enquanto recuo do petróleo e redução das tensões geopolíticas pressionam o mercado O post Soja: Chicago tem preços mistos com demanda americana e queda",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Dólar e Chicago sobem e impulsionam negócios da soja; confira os dados de mercado",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/dolar-e-chicago-sobem-e-impulsionam-negocios-da-soja-confira-os-dados-de-mercado/",
+   "resumo": "Valorização da moeda norte-americana e alta dos contratos futuros favoreceram as cotações no mercado brasileiro, enquanto relatório do USDA trouxe ajustes nos EUA O post Dólar e Chicago sobem e impulsionam negócios da so",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "10/12",
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Inpasa mirou o controle da Rumo antes do acordo de R$ 3,4 bilhões da Cosan com a Cofco",
+   "url": "https://www.novacana.com/noticias/inpasa-mirou-o-controle-da-rumo-antes-do-acordo-de-r-3-4-bilhoes-da-cosan-com-a-cofco",
+   "resumo": "A produtora de etanol de milho avaliou a ferrovia, mas queria assumir seu comando. Depois da venda de 10% à Cofco, a Cosan ainda negocia sua saída do Porto São Luís e tem na Compass a joia da coroa",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Governo vai atuar para retirar do parecer da PEC do ajuste fiscal manobra com recursos do petróleo",
+   "url": "https://www.novacana.com/noticias/governo-vai-atuar-para-retirar-do-parecer-da-pec-do-ajuste-fiscal-manobra-com-recursos-do-petroleo",
+   "resumo": "Iniciativa sobre o petróleo tem provocado desconforto no mercado e preocupação dentro do próprio Executivo",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Potencial recebe autorização da ANP para construir dutos entre Lapa e Araucária",
+   "url": "https://www.novacana.com/noticias/potencial-recebe-autorizacao-da-anp-para-construir-dutos-entre-lapa-e-araucaria",
+   "resumo": "Dutos vão transportar biodiesel e etanol que serão produzidos no complexo industrial de Lapa",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Açúcar bruto cai na ICE com aumento de produção brasileira no curto prazo",
+   "url": "https://www.novacana.com/noticias/acucar-bruto-cai-na-ice-com-aumento-de-producao-brasileira-no-curto-prazo",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T22:34:39.550Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Kynetec vê potencial de crescimento no mercado de biodefensivos",
@@ -66,79 +136,10 @@
    "tema": "Milho",
    "data": "07/12",
    "coletadoEm": "2026-12-11T12:52:10.122Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Dólar e Chicago sobem e impulsionam negócios da soja; confira os dados de mercado",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/dolar-e-chicago-sobem-e-impulsionam-negocios-da-soja-confira-os-dados-de-mercado/",
-   "resumo": "Valorização da moeda norte-americana e alta dos contratos futuros favoreceram as cotações no mercado brasileiro, enquanto relatório do USDA trouxe ajustes nos EUA O post Dólar e Chicago sobem e impulsionam negócios da so",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "10/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "USDA mantém projeção para safra brasileira de soja 2026/27; confira os números do relatório de dezembro",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/usda-mantem-projecao-para-safra-brasileira-de-soja-2026-27-confira-os-numeros-do-relatorio-de-dezembro/",
-   "resumo": "Estimativas para produção e estoques mundiais também foram ajustadas, com possíveis reflexos no mercado brasileiro de soja O post USDA mantém projeção para safra brasileira de soja 2026/27; confira os números do relatóri",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "10/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Vai chover no Natal? Previsão alerta para calorão de ‘torrar’ com máximas de 40°C, temporais e granizo no Brasil; saiba onde",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/vai-chover-no-natal-previsao-alerta-para-calorao-de-torrar-com-maximas-de-40c-temporais-e-granizo-no-brasil-saiba-onde/",
-   "resumo": "Ondas de calor devem agravar a deficiência hídrica no Nordeste, enquanto ciclone extratropical favorece tempestades no Sul e em outras regiões do país O post Vai chover no Natal? Previsão alerta para calorão de ‘torrar’ ",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "10/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Governo vai atuar para retirar do parecer da PEC do ajuste fiscal manobra com recursos do petróleo",
-   "url": "https://www.novacana.com/noticias/governo-vai-atuar-para-retirar-do-parecer-da-pec-do-ajuste-fiscal-manobra-com-recursos-do-petroleo",
-   "resumo": "Iniciativa sobre o petróleo tem provocado desconforto no mercado e preocupação dentro do próprio Executivo",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "11/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Potencial recebe autorização da ANP para construir dutos entre Lapa e Araucária",
-   "url": "https://www.novacana.com/noticias/potencial-recebe-autorizacao-da-anp-para-construir-dutos-entre-lapa-e-araucaria",
-   "resumo": "Dutos vão transportar biodiesel e etanol que serão produzidos no complexo industrial de Lapa",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "11/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Açúcar bruto cai na ICE com aumento de produção brasileira no curto prazo",
-   "url": "https://www.novacana.com/noticias/acucar-bruto-cai-na-ice-com-aumento-de-producao-brasileira-no-curto-prazo",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "11/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Pesquisa identifica estratégias para tornar o etanol de cana menos intensivo em carbono",
-   "url": "https://www.novacana.com/noticias/pesquisa-identifica-estrategias-para-tornar-o-etanol-de-cana-menos-intensivo-em-carbono",
-   "resumo": "Pesquisa da Embrapa Meio Ambiente e da Unicamp avalia o uso de captura e armazenamento de carbono (BECCS) e de biochar, mas destaca a necessidade de incentivos financeiros para viabilizar as tecnologias",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "10/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
   }
  ],
  "erros": [
-  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403"
+  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403",
+  "Canal Rural milho: Canal Rural (Milho): nada recente no RSS"
  ]
 }
