@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-10T22:43:11.515Z",
+ "atualizadoEm": "2026-12-11T12:52:10.124Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "10/12",
+   "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "10/12",
+   "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,21 +29,21 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 55,
-   "data": "10/12",
+   "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 159,
-   "data": "10/12",
+   "valor": 160,
+   "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,17 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "07/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Preço do milho volta a cair no Brasil diante da demanda enfraquecida",
-   "url": "https://www.canalrural.com.br/agricultura/milho/preco-do-milho-volta-a-cair-no-brasil-diante-da-demanda-enfraquecida/",
-   "resumo": "Compradores permanecem afastados das negociações à espera de novas quedas nas cotações, enquanto vendedores buscam fazer caixa no curto prazo O post Preço do milho volta a cair no Brasil diante da demanda enfraquecida ap",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "07/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "10/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,7 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "10/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   },
   {
    "fonteId": "cr-soja",
@@ -105,7 +95,37 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "10/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Governo vai atuar para retirar do parecer da PEC do ajuste fiscal manobra com recursos do petróleo",
+   "url": "https://www.novacana.com/noticias/governo-vai-atuar-para-retirar-do-parecer-da-pec-do-ajuste-fiscal-manobra-com-recursos-do-petroleo",
+   "resumo": "Iniciativa sobre o petróleo tem provocado desconforto no mercado e preocupação dentro do próprio Executivo",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Potencial recebe autorização da ANP para construir dutos entre Lapa e Araucária",
+   "url": "https://www.novacana.com/noticias/potencial-recebe-autorizacao-da-anp-para-construir-dutos-entre-lapa-e-araucaria",
+   "resumo": "Dutos vão transportar biodiesel e etanol que serão produzidos no complexo industrial de Lapa",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Açúcar bruto cai na ICE com aumento de produção brasileira no curto prazo",
+   "url": "https://www.novacana.com/noticias/acucar-bruto-cai-na-ice-com-aumento-de-producao-brasileira-no-curto-prazo",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "11/12",
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   },
   {
    "fonteId": "novacana",
@@ -115,37 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "10/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Copersucar passa a usar biometano em caminhões que levam etanol a navios",
-   "url": "https://www.novacana.com/noticias/copersucar-passa-a-usar-biometano-em-caminhoes-que-levam-etanol-a-navios",
-   "resumo": "Companhia amplia a atuação da BioRota, com redução de 80% nas emissões",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "10/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Pitangueiras prevê moagem recorde de 4,1 milhões de toneladas em 2026/27",
-   "url": "https://www.novacana.com/noticias/pitangueiras-preve-moagem-recorde-de-4-1-milhoes-de-toneladas-em-2026-27",
-   "resumo": "Projeto de etanol de milho poderá entrar em operação entre 2028 e 2029",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "10/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Projeto de R$ 1,1 bilhão prevê construir 10 fábricas de fertilizantes verdes \"on farm” até 2031",
-   "url": "https://www.novacana.com/noticias/projeto-de-r-1-1-bilhao-preve-construir-10-fabricas-de-fertilizantes-verdes-on-farm-ate-2031",
-   "resumo": "Brasileira GWE e chinesa Horizon planejam descentralizar produção, instalando dez unidades modulares em cinco anos, com possibilidade de construir fábricas dedicadas a grandes produtores rurais, agroindústrias e cooperat",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "10/12",
-   "coletadoEm": "2026-12-10T22:43:11.514Z"
+   "coletadoEm": "2026-12-11T12:52:10.122Z"
   }
  ],
  "erros": [
