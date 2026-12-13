@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T12:28:35.696Z",
+ "atualizadoEm": "2026-12-13T22:32:26.858Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,30 @@
    "data": "11/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Brasil supera EUA em competitividade nos custos de produção de soja e milho, aponta estudo da USDA",
+   "url": "https://www.canalrural.com.br/agricultura/soja/brasil-supera-eua-em-competitividade-nos-custos-de-producao-de-soja-e-milho-aponta-estudo-da-usda/",
+   "resumo": "Levantamento aponta que custos menores com terras e sementes, além da adoção do cultivo de segunda safra, favorecem os produtores brasileiros O post Brasil supera EUA em competitividade nos custos de produção de soja e m",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "13/12",
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Brasil supera EUA em competitividade nos custos de produção de soja e milho, aponta estudo da USDA",
+   "url": "https://www.canalrural.com.br/agricultura/soja/brasil-supera-eua-em-competitividade-nos-custos-de-producao-de-soja-e-milho-aponta-estudo-da-usda/",
+   "resumo": "Levantamento aponta que custos menores com terras e sementes, além da adoção do cultivo de segunda safra, favorecem os produtores brasileiros O post Brasil supera EUA em competitividade nos custos de produção de soja e m",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "13/12",
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
+  },
   {
    "fonteId": "cr-soja",
    "titulo": "USDA divulga novas projeções! Como ficam a produção e a comercialização da soja no Brasil?",
@@ -55,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "12/12",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,17 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "11/12",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Soja: Chicago tem preços mistos com demanda americana e queda do petróleo",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-chicago-tem-precos-mistos-com-demanda-americana-e-queda-do-petroleo/",
-   "resumo": "Boa procura pela oleaginosa dos Estados Unidos sustenta as cotações, enquanto recuo do petróleo e redução das tensões geopolíticas pressionam o mercado O post Soja: Chicago tem preços mistos com demanda americana e queda",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "11/12",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   },
   {
    "fonteId": "novacana",
@@ -85,7 +95,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "11/12",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   },
   {
    "fonteId": "novacana",
@@ -95,7 +105,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "11/12",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   },
   {
    "fonteId": "novacana",
@@ -105,7 +115,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "11/12",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   },
   {
    "fonteId": "novacana",
@@ -115,27 +125,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "11/12",
-   "coletadoEm": "2026-12-13T12:28:35.695Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Kynetec vê potencial de crescimento no mercado de biodefensivos",
-   "url": "https://www.canalrural.com.br/sustentabilidade/kynetec-ve-potencial-de-crescimento-no-mercado-de-biodefensivos/",
-   "resumo": "Em entrevista ao Mercado & Cia, gerente de contas Lucas Alves detalhou os motores do crescimento de 30% ao ano dos biológicos e explicou o salto no uso na safrinha O post Kynetec vê potencial de crescimento no mercado de",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "07/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Indústrias de etanol e ração abastecidas com milho reduzem chances de alta do cereal em dezembro",
-   "url": "https://www.canalrural.com.br/agricultura/industrias-de-etanol-e-racao-abastecidas-com-milho-reduzem-chances-de-alta-do-cereal-em-dezembro/",
-   "resumo": "Análise da Grão Direto mostra que demanda continua firme, mas compradores domésticos contam com bons estoques do grão O post Indústrias de etanol e ração abastecidas com milho reduzem chances de alta do cereal em dezembr",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "07/12",
-   "coletadoEm": "2026-12-11T12:52:10.122Z"
+   "coletadoEm": "2026-12-13T22:32:26.857Z"
   }
  ],
  "erros": [
