@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-13T22:32:26.858Z",
+ "atualizadoEm": "2026-12-14T13:09:24.295Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 390,
-   "data": "11/12",
+   "data": "14/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "11/12",
+   "data": "14/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "11/12",
+   "data": "14/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,13 +40,23 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 160,
-   "data": "11/12",
+   "data": "14/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Preços do milho recuam com demanda fraca e compradores retraídos",
+   "url": "https://www.canalrural.com.br/agricultura/milho/precos-do-milho-recuam-com-demanda-fraca-e-compradores-retraidos/",
+   "resumo": "Produtores aguardam recuperação das cotações no início de 2027, enquanto chuvas intensas, ventos fortes e granizo preocupam no Sul do país O post Preços do milho recuam com demanda fraca e compradores retraídos apareceu ",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "14/12",
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Brasil supera EUA em competitividade nos custos de produção de soja e milho, aponta estudo da USDA",
@@ -55,7 +65,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "13/12",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Lei antidesmatamento da UE impulsiona embarques de farelo de soja",
+   "url": "https://www.canalrural.com.br/agricultura/soja/lei-antidesmatamento-da-ue-impulsiona-embarques-de-farelo-de-soja/",
+   "resumo": "Brasil embarcou 2,91 milhões de toneladas em novembro, alta de 70,9% em um ano; União Europeia respondeu por quase 67% das exportações O post Lei antidesmatamento da UE impulsiona embarques de farelo de soja apareceu pri",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "14/12",
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,7 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "13/12",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,57 +95,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "12/12",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Frete pode tirar até R$ 8 por saca da soja em Mato Grosso e apertar margem do produtor na safra 2026/27",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/frete-pode-tirar-ate-r-8-por-saca-da-soja-em-mato-grosso-e-apertar-margem-do-produtor-na-safra-2026-27/",
-   "resumo": "Diferença entre Paranaguá e Sorriso chega a R$31 por saca, enquanto alta do câmbio também encarece fertilizantes e pressiona a relação de troca no campo O post Frete pode tirar até R$ 8 por saca da soja em Mato Grosso e ",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "11/12",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Inpasa mirou o controle da Rumo antes do acordo de R$ 3,4 bilhões da Cosan com a Cofco",
-   "url": "https://www.novacana.com/noticias/inpasa-mirou-o-controle-da-rumo-antes-do-acordo-de-r-3-4-bilhoes-da-cosan-com-a-cofco",
-   "resumo": "A produtora de etanol de milho avaliou a ferrovia, mas queria assumir seu comando. Depois da venda de 10% à Cofco, a Cosan ainda negocia sua saída do Porto São Luís e tem na Compass a joia da coroa",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "11/12",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Governo vai atuar para retirar do parecer da PEC do ajuste fiscal manobra com recursos do petróleo",
-   "url": "https://www.novacana.com/noticias/governo-vai-atuar-para-retirar-do-parecer-da-pec-do-ajuste-fiscal-manobra-com-recursos-do-petroleo",
-   "resumo": "Iniciativa sobre o petróleo tem provocado desconforto no mercado e preocupação dentro do próprio Executivo",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "11/12",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Potencial recebe autorização da ANP para construir dutos entre Lapa e Araucária",
-   "url": "https://www.novacana.com/noticias/potencial-recebe-autorizacao-da-anp-para-construir-dutos-entre-lapa-e-araucaria",
-   "resumo": "Dutos vão transportar biodiesel e etanol que serão produzidos no complexo industrial de Lapa",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "11/12",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Açúcar bruto cai na ICE com aumento de produção brasileira no curto prazo",
-   "url": "https://www.novacana.com/noticias/acucar-bruto-cai-na-ice-com-aumento-de-producao-brasileira-no-curto-prazo",
+   "titulo": "Câmara dos Deputados dos EUA aprova lei agrícola com item favorável ao etanol",
+   "url": "https://www.novacana.com/noticias/camara-dos-deputados-dos-eua-aprova-lei-agricola-com-item-favoravel-ao-etanol",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "11/12",
-   "coletadoEm": "2026-12-13T22:32:26.857Z"
+   "data": "14/12",
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Petróleo se recupera de mínimas em meio ao temor de ataques dos Houthis",
+   "url": "https://www.novacana.com/noticias/petroleo-se-recupera-de-minimas-em-meio-ao-temor-de-ataques-dos-houthis",
+   "resumo": "No fechamento da última semana cotações do Brent e do WTI haviam chegado aos menores níveis desde agosto",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "14/12",
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Índia permite importação de açúcar irrestrita e isenta de impostos até julho de 2027",
+   "url": "https://www.novacana.com/noticias/india-permite-importacao-de-acucar-irrestrita-e-isenta-de-impostos-ate-julho-de-2027",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "14/12",
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Raízen detalha novas dívidas e avança em migração para o Nível 2 da B3",
+   "url": "https://www.novacana.com/noticias/raizen-detalha-novas-dividas-e-avanca-em-migracao-para-o-nivel-2-da-b3",
+   "resumo": "Plano de recuperação extrajudicial prevê operações de R$ 12,2 bilhões e US$ 4,7 bilhões, com vencimentos entre 2032 e 2035; companhia também recebeu autorização para migrar ações e Units para segmento de governança da bo",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "14/12",
+   "coletadoEm": "2026-12-14T13:09:24.294Z"
   }
  ],
  "erros": [
