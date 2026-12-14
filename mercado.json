@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-14T13:09:24.295Z",
+ "atualizadoEm": "2026-12-14T22:42:48.733Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "14/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "14/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,18 +32,18 @@
    "data": "14/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 160,
+   "valor": 161,
    "data": "14/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "14/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,27 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "13/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Como ficou o preço da soja nesta segunda? Confira as cotações pelo Brasil",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/como-ficou-o-preco-da-soja-nesta-segunda-confira-as-cotacoes-pelo-brasil/",
+   "resumo": "Queda em Chicago pressionou as cotações no mercado físico, enquanto valorização do dólar amenizou as perdas O post Como ficou o preço da soja nesta segunda? Confira as cotações pelo Brasil apareceu primeiro em Canal Rura",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "14/12",
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Soja 26/27: plantio chega a 96% da área prevista no Brasil, aponta AgRural",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-26-27-plantio-chega-a-96-da-area-prevista-no-brasil-aponta-agrural/",
+   "resumo": "Levantamento aponta avanço do plantio em uma semana, com clima favorável na maior parte do país e pontos de atenção no Matopiba e em MS O post Soja 26/27: plantio chega a 96% da área prevista no Brasil, aponta AgRural ap",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "14/12",
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,67 +95,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "14/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Brasil supera EUA em competitividade nos custos de produção de soja e milho, aponta estudo da USDA",
-   "url": "https://www.canalrural.com.br/agricultura/soja/brasil-supera-eua-em-competitividade-nos-custos-de-producao-de-soja-e-milho-aponta-estudo-da-usda/",
-   "resumo": "Levantamento aponta que custos menores com terras e sementes, além da adoção do cultivo de segunda safra, favorecem os produtores brasileiros O post Brasil supera EUA em competitividade nos custos de produção de soja e m",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "13/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "USDA divulga novas projeções! Como ficam a produção e a comercialização da soja no Brasil?",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/usda-divulga-novas-projecoes-como-ficam-a-producao-e-a-comercializacao-da-soja-no-brasil/",
-   "resumo": "Órgão norte-americano mantém estimativa de safra brasileira em 186 milhões de toneladas em 26/27, enquanto vendas antecipadas chegam a 40,3% da produção prevista. O post USDA divulga novas projeções! Como ficam a produçã",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "12/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Câmara dos Deputados dos EUA aprova lei agrícola com item favorável ao etanol",
-   "url": "https://www.novacana.com/noticias/camara-dos-deputados-dos-eua-aprova-lei-agricola-com-item-favoravel-ao-etanol",
-   "resumo": "",
+   "titulo": "Preços: Etanol segue em alta nos postos e só é vantajoso em oito estados e no DF",
+   "url": "https://www.novacana.com/noticias/precos-etanol-segue-em-alta-nos-postos-e-so-e-vantajoso-em-oito-estados-e-no-df",
+   "resumo": "A relação entre os preços dos combustíveis subiu 0,4 ponto percentual para 67,6%",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "14/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Petróleo se recupera de mínimas em meio ao temor de ataques dos Houthis",
-   "url": "https://www.novacana.com/noticias/petroleo-se-recupera-de-minimas-em-meio-ao-temor-de-ataques-dos-houthis",
-   "resumo": "No fechamento da última semana cotações do Brent e do WTI haviam chegado aos menores níveis desde agosto",
+   "titulo": "Vinhaça da cana vira combustível renovável em frota de usina em MG",
+   "url": "https://www.novacana.com/noticias/vinhaca-da-cana-vira-combustivel-renovavel-em-frota-de-usina-em-mg",
+   "resumo": "Inovação aproveita resíduos vindos da sobra da cana-de-açúcar para gerar energia limpa e realizar transporte de frota em usina de Tupaciguara, no Triângulo Mineiro",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "14/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Índia permite importação de açúcar irrestrita e isenta de impostos até julho de 2027",
-   "url": "https://www.novacana.com/noticias/india-permite-importacao-de-acucar-irrestrita-e-isenta-de-impostos-ate-julho-de-2027",
-   "resumo": "",
+   "titulo": "Quem optou por etanol em SP economizou em média R$ 500 em 2026",
+   "url": "https://www.novacana.com/noticias/quem-optou-por-etanol-em-sp-economizou-em-media-r-500-em-2026",
+   "resumo": "Cálculo da Secretaria de Meio Ambiente de São Paulo mostra ainda quanto de dióxido de carbono deixou de circular na atmosfera",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "14/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Raízen detalha novas dívidas e avança em migração para o Nível 2 da B3",
-   "url": "https://www.novacana.com/noticias/raizen-detalha-novas-dividas-e-avanca-em-migracao-para-o-nivel-2-da-b3",
-   "resumo": "Plano de recuperação extrajudicial prevê operações de R$ 12,2 bilhões e US$ 4,7 bilhões, com vencimentos entre 2032 e 2035; companhia também recebeu autorização para migrar ações e Units para segmento de governança da bo",
+   "titulo": "Brasil pode perder oportunidade de liderar mercado de carros elétricos, alerta estudo",
+   "url": "https://www.novacana.com/noticias/brasil-pode-perder-oportunidade-de-liderar-mercado-de-carros-eletricos-alerta-estudo",
+   "resumo": "Relatório da InfluenceMap aponta lacunas nas políticas públicas brasileiras e mostra que setores que representam 85% da economia pouco participam das discussões",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "14/12",
-   "coletadoEm": "2026-12-14T13:09:24.294Z"
+   "coletadoEm": "2026-12-14T22:42:48.731Z"
   }
  ],
  "erros": [
