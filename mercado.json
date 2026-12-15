@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-15T12:57:58.198Z",
+ "atualizadoEm": "2026-12-15T22:43:50.574Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "15/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "15/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,21 +32,31 @@
    "data": "15/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 161,
+   "valor": 160,
    "data": "15/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Preços do milho devem seguir pressionados até março, prevê Safras & Mercado",
+   "url": "https://www.canalrural.com.br/agricultura/milho/precos-do-milho-devem-seguir-pressionados-ate-marco-preve-safras-mercado/",
+   "resumo": "Demanda segue firme, mas compradores estão abastecidos; câmbio e clima na safrinha podem influenciar as cotações em 2027 O post Preços do milho devem seguir pressionados até março, prevê Safras & Mercado apareceu primeir",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco",
@@ -55,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "14/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,77 +85,77 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "13/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco",
-   "url": "https://www.canalrural.com.br/agricultura/novas-regras-da-ue-podem-colocar-us-154-bi-do-agro-brasileiro-em-risco/",
-   "resumo": "Estudo do IICA aponta que restrições aos resíduos de defensivos agrícolas podem afetar as exportações de soja, café, milho e frutas O post Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco apareceu",
+   "titulo": "Perdas de soja na armazenagem e no pós-colheita custam bilhões ao agro",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdas-de-soja-na-armazenagem-e-no-pos-colheita-custam-bilhoes-ao-agro/",
+   "resumo": "Desperdício pode chegar a R$ 76 bilhões na safra 25/26; pesquisador aponta falhas de gestão, déficit de estruturas e dificuldades para pequenos e médios produtores O post Perdas de soja na armazenagem e no pós-colheita c",
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Temporais atingem parte do Brasil e avançam pelo Brasil; veja como fica o tempo até o Natal",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/temporais-atingem-parte-do-brasil-e-avancam-pelo-brasil-veja-como-fica-o-tempo-ate-o-natal/",
-   "resumo": "Formação de ciclone extratropical pode provocar granizo, rajadas de vento acima de 100 km/h e volumes de chuva de até 150 mm no Sul O post Temporais atingem parte do Brasil e avançam pelo Brasil; veja como fica o tempo a",
+   "titulo": "Comercialização de soja segue fraca? Confira os preços e saiba como ficou o mercado da commodity hoje",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/comercializacao-de-soja-segue-fraca-confira-so-precos-e-saiba-como-ficou-o-mercado-da-commodity-hoje/",
+   "resumo": "Queda das cotações na Bolsa de Chicago pressionou os preços no mercado físico brasileiro; produtores seguem afastados dos negócios O post Comercialização de soja segue fraca? Confira os preços e saiba como ficou o mercad",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "14/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Como ficou o preço da soja nesta segunda? Confira as cotações pelo Brasil",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/como-ficou-o-preco-da-soja-nesta-segunda-confira-as-cotacoes-pelo-brasil/",
-   "resumo": "Queda em Chicago pressionou as cotações no mercado físico, enquanto valorização do dólar amenizou as perdas O post Como ficou o preço da soja nesta segunda? Confira as cotações pelo Brasil apareceu primeiro em Canal Rura",
+   "titulo": "Deral aponta conclusão do plantio de soja no Paraná; mais de 80% das lavouras estão em boas condições",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/deral-aponta-conclusao-do-plantio-de-soja-no-parana-mais-de-80-das-lavouras-estao-em-boas-condicoes/",
+   "resumo": "Levantamento mostra que 60% das áreas já estão entre a floração e a frutificação; produção estadual é estimada em 22,5 milhões de t O post Deral aponta conclusão do plantio de soja no Paraná; mais de 80% das lavouras est",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "14/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Usinas de etanol puxam expansão do plantio de milho em MT, que deve ocupar 7,56 milhões de ha",
-   "url": "https://www.novacana.com/noticias/usinas-de-etanol-puxam-expansao-do-plantio-de-milho-em-mt-que-deve-ocupar-7-56-milhoes-de-ha",
-   "resumo": "Imea elevou em 1,12% a previsão de área para a safra 2026/27, com perspectiva de colher 54,28 milhões de toneladas e rendimento estável",
+   "titulo": "Estoques de etanol do Centro-Sul eram de 7,76 bi L em 1º de dezembro, com quedas anual e quinzenal",
+   "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-somam-7-76-bi-l-em-1-de-dezembro-com-quedas-anual-e-quinzenal",
+   "resumo": "Volume armazenado pelas usinas ficou abaixo dos 8,67 bilhões de litros de um ano antes",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Custo médio dos produtos sucroenergéticos vendidos em 2025/26 foi de R$ 330,72/t",
-   "url": "https://www.novacana.com/noticias/custo-medio-dos-produtos-sucroenergeticos-vendidos-em-2025-26-foi-de-r-330-72-t",
-   "resumo": "Levantamento produzido pelo NovaCana com 53 empresas aponta para uma retração anual de 2,3% nos gastos por tonelada de cana-de-açúcar",
+   "titulo": "Das dez cidades que mais produziram cana em 2025, quatro são paulistas",
+   "url": "https://www.novacana.com/noticias/das-dez-cidades-que-mais-produziram-cana-em-2025-quatro-sao-paulistas",
+   "resumo": "Ranking apresenta as cem cidades brasileiras que mais produziram a matéria-prima, além das produções estaduais",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Porto do Recife bate recorde nacional com embarque de 40 mil toneladas de açúcar para a África",
-   "url": "https://www.novacana.com/noticias/porto-do-recife-bate-recorde-nacional-com-embarque-de-40-mil-toneladas-de-acucar-para-a-africa",
-   "resumo": "Navio graneleiro MV Lucent zarpou neste domingo, 13, rumo a Dacar, no Senegal, com 800 mil sacas de açúcar",
+   "titulo": "Embrapa desenvolve inventário nacional da produção de etanol de milho com dados de dez usinas",
+   "url": "https://www.novacana.com/noticias/embrapa-desenvolve-inventario-nacional-da-producao-de-etanol-de-milho-com-dados-de-dez-usinas",
+   "resumo": "Levantamento baseado em informações do RenovaBio caracteriza o desempenho industrial da produção brasileira e poderá apoiar estudos sobre pegada de carbono e sustentabilidade dos biocombustíveis",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Porto de Santos regulamenta abastecimento de navios com etanol; veja o que muda",
-   "url": "https://www.novacana.com/noticias/porto-de-santos-regulamenta-abastecimento-de-navios-com-etanol-veja-o-que-muda",
-   "resumo": "Norma estabelece critérios de credenciamento, protocolos de segurança e penalidades",
+   "titulo": "Brasil pode ampliar em 50% a área de milho 2ª safra \"sem derrubar uma árvore\", indica Abramilho",
+   "url": "https://www.novacana.com/noticias/brasil-pode-ampliar-em-50-a-area-de-milho-2-safra-sem-derrubar-uma-arvore-indica-abramilho",
+   "resumo": "Expansão do cultivo após a soja e ganhos de produtividade podem levar o país a produzir 200 milhões de toneladas do cereal em 2030",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T12:57:58.198Z"
+   "coletadoEm": "2026-12-15T22:43:50.573Z"
   }
  ],
  "erros": [
