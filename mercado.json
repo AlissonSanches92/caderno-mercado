@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-14T22:42:48.733Z",
+ "atualizadoEm": "2026-12-15T12:57:58.198Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 390,
-   "data": "14/12",
+   "data": "15/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "14/12",
+   "data": "15/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "14/12",
+   "data": "15/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,13 +40,23 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 161,
-   "data": "14/12",
+   "data": "15/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco",
+   "url": "https://www.canalrural.com.br/agricultura/novas-regras-da-ue-podem-colocar-us-154-bi-do-agro-brasileiro-em-risco/",
+   "resumo": "Estudo do IICA aponta que restrições aos resíduos de defensivos agrícolas podem afetar as exportações de soja, café, milho e frutas O post Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco apareceu",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Preços do milho recuam com demanda fraca e compradores retraídos",
@@ -55,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "14/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +75,27 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "13/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco",
+   "url": "https://www.canalrural.com.br/agricultura/novas-regras-da-ue-podem-colocar-us-154-bi-do-agro-brasileiro-em-risco/",
+   "resumo": "Estudo do IICA aponta que restrições aos resíduos de defensivos agrícolas podem afetar as exportações de soja, café, milho e frutas O post Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco apareceu",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Temporais atingem parte do Brasil e avançam pelo Brasil; veja como fica o tempo até o Natal",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/temporais-atingem-parte-do-brasil-e-avancam-pelo-brasil-veja-como-fica-o-tempo-ate-o-natal/",
+   "resumo": "Formação de ciclone extratropical pode provocar granizo, rajadas de vento acima de 100 km/h e volumes de chuva de até 150 mm no Sul O post Temporais atingem parte do Brasil e avançam pelo Brasil; veja como fica o tempo a",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "14/12",
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,67 +105,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "14/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Soja 26/27: plantio chega a 96% da área prevista no Brasil, aponta AgRural",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-26-27-plantio-chega-a-96-da-area-prevista-no-brasil-aponta-agrural/",
-   "resumo": "Levantamento aponta avanço do plantio em uma semana, com clima favorável na maior parte do país e pontos de atenção no Matopiba e em MS O post Soja 26/27: plantio chega a 96% da área prevista no Brasil, aponta AgRural ap",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "14/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Lei antidesmatamento da UE impulsiona embarques de farelo de soja",
-   "url": "https://www.canalrural.com.br/agricultura/soja/lei-antidesmatamento-da-ue-impulsiona-embarques-de-farelo-de-soja/",
-   "resumo": "Brasil embarcou 2,91 milhões de toneladas em novembro, alta de 70,9% em um ano; União Europeia respondeu por quase 67% das exportações O post Lei antidesmatamento da UE impulsiona embarques de farelo de soja apareceu pri",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "14/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Preços: Etanol segue em alta nos postos e só é vantajoso em oito estados e no DF",
-   "url": "https://www.novacana.com/noticias/precos-etanol-segue-em-alta-nos-postos-e-so-e-vantajoso-em-oito-estados-e-no-df",
-   "resumo": "A relação entre os preços dos combustíveis subiu 0,4 ponto percentual para 67,6%",
+   "titulo": "Usinas de etanol puxam expansão do plantio de milho em MT, que deve ocupar 7,56 milhões de ha",
+   "url": "https://www.novacana.com/noticias/usinas-de-etanol-puxam-expansao-do-plantio-de-milho-em-mt-que-deve-ocupar-7-56-milhoes-de-ha",
+   "resumo": "Imea elevou em 1,12% a previsão de área para a safra 2026/27, com perspectiva de colher 54,28 milhões de toneladas e rendimento estável",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "14/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Vinhaça da cana vira combustível renovável em frota de usina em MG",
-   "url": "https://www.novacana.com/noticias/vinhaca-da-cana-vira-combustivel-renovavel-em-frota-de-usina-em-mg",
-   "resumo": "Inovação aproveita resíduos vindos da sobra da cana-de-açúcar para gerar energia limpa e realizar transporte de frota em usina de Tupaciguara, no Triângulo Mineiro",
+   "titulo": "Custo médio dos produtos sucroenergéticos vendidos em 2025/26 foi de R$ 330,72/t",
+   "url": "https://www.novacana.com/noticias/custo-medio-dos-produtos-sucroenergeticos-vendidos-em-2025-26-foi-de-r-330-72-t",
+   "resumo": "Levantamento produzido pelo NovaCana com 53 empresas aponta para uma retração anual de 2,3% nos gastos por tonelada de cana-de-açúcar",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "14/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Quem optou por etanol em SP economizou em média R$ 500 em 2026",
-   "url": "https://www.novacana.com/noticias/quem-optou-por-etanol-em-sp-economizou-em-media-r-500-em-2026",
-   "resumo": "Cálculo da Secretaria de Meio Ambiente de São Paulo mostra ainda quanto de dióxido de carbono deixou de circular na atmosfera",
+   "titulo": "Porto do Recife bate recorde nacional com embarque de 40 mil toneladas de açúcar para a África",
+   "url": "https://www.novacana.com/noticias/porto-do-recife-bate-recorde-nacional-com-embarque-de-40-mil-toneladas-de-acucar-para-a-africa",
+   "resumo": "Navio graneleiro MV Lucent zarpou neste domingo, 13, rumo a Dacar, no Senegal, com 800 mil sacas de açúcar",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "14/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Brasil pode perder oportunidade de liderar mercado de carros elétricos, alerta estudo",
-   "url": "https://www.novacana.com/noticias/brasil-pode-perder-oportunidade-de-liderar-mercado-de-carros-eletricos-alerta-estudo",
-   "resumo": "Relatório da InfluenceMap aponta lacunas nas políticas públicas brasileiras e mostra que setores que representam 85% da economia pouco participam das discussões",
+   "titulo": "Porto de Santos regulamenta abastecimento de navios com etanol; veja o que muda",
+   "url": "https://www.novacana.com/noticias/porto-de-santos-regulamenta-abastecimento-de-navios-com-etanol-veja-o-que-muda",
+   "resumo": "Norma estabelece critérios de credenciamento, protocolos de segurança e penalidades",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "14/12",
-   "coletadoEm": "2026-12-14T22:42:48.731Z"
+   "data": "15/12",
+   "coletadoEm": "2026-12-15T12:57:58.198Z"
   }
  ],
  "erros": [
