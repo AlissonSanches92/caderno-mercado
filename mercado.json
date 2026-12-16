@@ -1,16 +1,16 @@
 {
- "atualizadoEm": "2026-12-16T12:07:58.914Z",
+ "atualizadoEm": "2026-12-16T22:02:08.828Z",
  "precos": [
   {
    "fonteId": "agrolink",
    "produto": "Feijão Carioca",
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
-   "valor": 390,
+   "valor": 320,
    "data": "16/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,29 +21,51 @@
    "data": "16/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
+  },
+  {
+   "fonteId": "agrolink",
+   "produto": "Milho Seco",
+   "unidade": "sc 60 kg",
+   "praca": "Batatais (SP)",
+   "valor": 57.93,
+   "data": "16/12",
+   "fonte": "Agrolink",
+   "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/batatais",
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
-   "valor": 58,
+   "valor": 55,
    "data": "16/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
+  },
+  {
+   "fonteId": "agrolink",
+   "produto": "Soja em Grão",
+   "unidade": "sc 60 kg",
+   "praca": "Batatais (SP)",
+   "valor": 130,
+   "data": "16/12",
+   "fonte": "Agrolink",
+   "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/batatais",
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 160,
+   "valor": 159,
    "data": "16/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   }
  ],
  "noticias": [
@@ -55,7 +77,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +87,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +97,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "14/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "cr-milho",
@@ -85,77 +107,77 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "13/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Perdas de soja na armazenagem e no pós-colheita custam bilhões ao agro",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdas-de-soja-na-armazenagem-e-no-pos-colheita-custam-bilhoes-ao-agro/",
-   "resumo": "Desperdício pode chegar a R$ 76 bilhões na safra 25/26; pesquisador aponta falhas de gestão, déficit de estruturas e dificuldades para pequenos e médios produtores O post Perdas de soja na armazenagem e no pós-colheita c",
+   "titulo": "‘Debaixo d’água’: lavouras de soja em MS registram perdas de até 80%; excesso de chuvas encharca áreas e compromete rodovias",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/debaixo-dagua-lavouras-de-soja-em-ms-registram-perdas-de-ate-80-excesso-de-chuvas-encharca-areas-e-compromete-rodovias/",
+   "resumo": "Produtores de Amambai e região relatam áreas alagadas, prejuízos que já chegam a 50% em algumas propriedades e dificuldades logísticas para escoar a próxima safra O post ‘Debaixo d’água’: lavouras de soja em MS registram",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "15/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "data": "16/12",
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Comercialização de soja segue fraca? Confira os preços e saiba como ficou o mercado da commodity hoje",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/comercializacao-de-soja-segue-fraca-confira-so-precos-e-saiba-como-ficou-o-mercado-da-commodity-hoje/",
-   "resumo": "Queda das cotações na Bolsa de Chicago pressionou os preços no mercado físico brasileiro; produtores seguem afastados dos negócios O post Comercialização de soja segue fraca? Confira os preços e saiba como ficou o mercad",
+   "titulo": "Chuvas de até 150 mm ameaçam o Réveillon em dois estados brasileiros; previsão acende alerta para alagamentos",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/chuvas-de-ate-150-mm-ameacam-o-reveillon-em-dois-estados-brasileiros-previsao-acende-alerta-para-alagamentos/",
+   "resumo": "Avanço de frente fria e formação de ciclone devem provocar temporais em diferentes regiões do país, com risco de alagamentos, enxurradas e transbordamento O post Chuvas de até 150 mm ameaçam o Réveillon em dois estados b",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "15/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "data": "16/12",
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Deral aponta conclusão do plantio de soja no Paraná; mais de 80% das lavouras estão em boas condições",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/deral-aponta-conclusao-do-plantio-de-soja-no-parana-mais-de-80-das-lavouras-estao-em-boas-condicoes/",
-   "resumo": "Levantamento mostra que 60% das áreas já estão entre a floração e a frutificação; produção estadual é estimada em 22,5 milhões de t O post Deral aponta conclusão do plantio de soja no Paraná; mais de 80% das lavouras est",
+   "titulo": "Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, aponta Inmet",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calorao-pode-elevar-temperaturas-em-ate-5-c-acima-da-media-em-parte-do-pais-aponta-inmet/",
+   "resumo": "Previsão indica chuvas abaixo de 10 mm em áreas produtoras; cenário provoca restrição hídrica e ameaça o desenvolvimento das plantas O post Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, ap",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "15/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "data": "16/12",
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Etanol vai responder por 93% da expansão de combustíveis leves em 2027",
-   "url": "https://www.novacana.com/noticias/etanol-vai-responder-por-93-da-expansao-de-combustiveis-leves-em-2027",
-   "resumo": "StoneX projeta alta de 4,54% na demanda pelo biocombustível, enquanto consumo de gasolina deve ficar praticamente estável diante da desaceleração da economia brasileira",
+   "titulo": "El Niño pode se estender até junho de 2027 e comprometer plantio de cana em Pernambuco",
+   "url": "https://www.novacana.com/noticias/el-nino-pode-se-estender-ate-junho-de-2027-e-comprometer-plantio-de-cana-em-pernambuco",
+   "resumo": "Fenômeno deve reduzir o volume de chuvas no período de plantio; estimativa de quebra da safra atual no estado é de 17,5%",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "16/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "[Ranking] Canaviais de cidade do Rio Grande do Norte obtêm a maior produtividade de 2025",
+   "url": "https://www.novacana.com/noticias/ranking-canaviais-de-cidade-do-rio-grande-do-norte-obtem-a-maior-produtividade-de-2025",
+   "resumo": "O plantio de cana de Goianinha rendeu 116 t/ha no último ano, com aumento de 73,1% ante 2024; cálculo foi realizado com base em dados do IBGE",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "16/12",
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "novacana",
    "titulo": "Brasil pode produzir até 3,4 bilhões de litros de SAF por ano até 2040, diz ICCT",
-   "url": "https://www.novacana.com/noticias/brasil-pode-produzir-ate-3-4-bilhoes-de-litros-de-saf-por-ano-ate-2040-diz-icct",
+   "url": "https://www.novacana.com/noticias/brasil-pode-produzir-ate-3-4-bilhoes-de-litros-de-saf-por-ano-ate-2040-diz-icct-f5ed3a",
    "resumo": "Produção brasileira teria condições de suprir até 10% da demanda por SAF da União Europeia",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "16/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Petróleo cai ao menor nível em quatro meses com temor sobre demanda superando ameaças ao transporte",
-   "url": "https://www.novacana.com/noticias/petroleo-cai-ao-menor-nivel-em-quatro-meses-com-temor-sobre-demanda-superando-ameacas-ao-transporte",
+   "titulo": "Brasil terá oferta quase três vezes superior à demanda até 2030",
+   "url": "https://www.novacana.com/noticias/brasil-tera-oferta-quase-tres-vezes-superior-a-demanda-ate-2030",
    "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "16/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Raízen tem um dos piores Ebitda por tonelada entre as sucroenergéticas na safra 2025/26",
-   "url": "https://www.novacana.com/noticias/raizen-tem-um-dos-piores-ebitda-por-tonelada-entre-as-sucroenergeticas-na-safra-2025-26",
-   "resumo": "Levantamento produzido pelo NovaCana comparou resultados que foram de R$ 296,39/t a R$ 59,16/t; gigante sucroenergética contabilizou R$ 64,40/t",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "16/12",
-   "coletadoEm": "2026-12-16T12:07:58.913Z"
+   "coletadoEm": "2026-12-16T22:02:08.827Z"
   }
  ],
  "erros": [
