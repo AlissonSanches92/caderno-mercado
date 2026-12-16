@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-15T22:43:50.574Z",
+ "atualizadoEm": "2026-12-16T12:07:58.914Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 390,
-   "data": "15/12",
+   "data": "16/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "15/12",
+   "data": "16/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "15/12",
+   "data": "16/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 160,
-   "data": "15/12",
+   "data": "16/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "14/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "cr-milho",
@@ -85,7 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "13/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "cr-soja",
@@ -105,7 +105,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "cr-soja",
@@ -115,47 +115,47 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Estoques de etanol do Centro-Sul eram de 7,76 bi L em 1º de dezembro, com quedas anual e quinzenal",
-   "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-somam-7-76-bi-l-em-1-de-dezembro-com-quedas-anual-e-quinzenal",
-   "resumo": "Volume armazenado pelas usinas ficou abaixo dos 8,67 bilhões de litros de um ano antes",
+   "titulo": "Etanol vai responder por 93% da expansão de combustíveis leves em 2027",
+   "url": "https://www.novacana.com/noticias/etanol-vai-responder-por-93-da-expansao-de-combustiveis-leves-em-2027",
+   "resumo": "StoneX projeta alta de 4,54% na demanda pelo biocombustível, enquanto consumo de gasolina deve ficar praticamente estável diante da desaceleração da economia brasileira",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "data": "16/12",
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Das dez cidades que mais produziram cana em 2025, quatro são paulistas",
-   "url": "https://www.novacana.com/noticias/das-dez-cidades-que-mais-produziram-cana-em-2025-quatro-sao-paulistas",
-   "resumo": "Ranking apresenta as cem cidades brasileiras que mais produziram a matéria-prima, além das produções estaduais",
+   "titulo": "Brasil pode produzir até 3,4 bilhões de litros de SAF por ano até 2040, diz ICCT",
+   "url": "https://www.novacana.com/noticias/brasil-pode-produzir-ate-3-4-bilhoes-de-litros-de-saf-por-ano-ate-2040-diz-icct",
+   "resumo": "Produção brasileira teria condições de suprir até 10% da demanda por SAF da União Europeia",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "data": "16/12",
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Embrapa desenvolve inventário nacional da produção de etanol de milho com dados de dez usinas",
-   "url": "https://www.novacana.com/noticias/embrapa-desenvolve-inventario-nacional-da-producao-de-etanol-de-milho-com-dados-de-dez-usinas",
-   "resumo": "Levantamento baseado em informações do RenovaBio caracteriza o desempenho industrial da produção brasileira e poderá apoiar estudos sobre pegada de carbono e sustentabilidade dos biocombustíveis",
+   "titulo": "Petróleo cai ao menor nível em quatro meses com temor sobre demanda superando ameaças ao transporte",
+   "url": "https://www.novacana.com/noticias/petroleo-cai-ao-menor-nivel-em-quatro-meses-com-temor-sobre-demanda-superando-ameacas-ao-transporte",
+   "resumo": "",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "data": "16/12",
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   },
   {
    "fonteId": "novacana",
-   "titulo": "Brasil pode ampliar em 50% a área de milho 2ª safra \"sem derrubar uma árvore\", indica Abramilho",
-   "url": "https://www.novacana.com/noticias/brasil-pode-ampliar-em-50-a-area-de-milho-2-safra-sem-derrubar-uma-arvore-indica-abramilho",
-   "resumo": "Expansão do cultivo após a soja e ganhos de produtividade podem levar o país a produzir 200 milhões de toneladas do cereal em 2030",
+   "titulo": "Raízen tem um dos piores Ebitda por tonelada entre as sucroenergéticas na safra 2025/26",
+   "url": "https://www.novacana.com/noticias/raizen-tem-um-dos-piores-ebitda-por-tonelada-entre-as-sucroenergeticas-na-safra-2025-26",
+   "resumo": "Levantamento produzido pelo NovaCana comparou resultados que foram de R$ 296,39/t a R$ 59,16/t; gigante sucroenergética contabilizou R$ 64,40/t",
    "fonte": "NovaCana",
    "tema": "Cana",
-   "data": "15/12",
-   "coletadoEm": "2026-12-15T22:43:50.573Z"
+   "data": "16/12",
+   "coletadoEm": "2026-12-16T12:07:58.913Z"
   }
  ],
  "erros": [
