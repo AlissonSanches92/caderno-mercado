@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-16T22:02:08.828Z",
+ "atualizadoEm": "2026-12-17T12:00:38.526Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "16/12",
+   "data": "17/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,21 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "16/12",
+   "data": "17/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
-  },
-  {
-   "fonteId": "agrolink",
-   "produto": "Milho Seco",
-   "unidade": "sc 60 kg",
-   "praca": "Batatais (SP)",
-   "valor": 57.93,
-   "data": "16/12",
-   "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/batatais",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,21 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 55,
-   "data": "16/12",
+   "data": "17/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
-  },
-  {
-   "fonteId": "agrolink",
-   "produto": "Soja em Grão",
-   "unidade": "sc 60 kg",
-   "praca": "Batatais (SP)",
-   "valor": 130,
-   "data": "16/12",
-   "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/batatais",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
    "fonteId": "agrolink",
@@ -62,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 159,
-   "data": "16/12",
+   "data": "17/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   }
  ],
  "noticias": [
@@ -77,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
    "fonteId": "cr-milho",
@@ -87,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
    "fonteId": "cr-milho",
@@ -97,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "14/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
    "fonteId": "cr-milho",
@@ -107,7 +85,27 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "13/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Chuvas acima da média atrasam plantio da soja e acendem alerta no Paraná",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/chuvas-acima-da-media-atrasam-plantio-da-soja-e-acendem-alerta-no-parana/",
+   "resumo": "Três cidades enfrentam dificuldades no campo após volumes elevados de precipitação; produtores relatam atrasos, problemas nas lavouras e temor de doenças O post Chuvas acima da média atrasam plantio da soja e acendem ale",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "16/12",
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Soja tem negócios limitados e preços mistos no Brasil; veja as cotações por região",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-tem-negocios-limitados-e-precos-mistos-no-brasil-veja-as-cotacoes-por-regiao/",
+   "resumo": "Escassez de ofertas restringe negociações no mercado físico, enquanto Chicago fecha com resultados mistos após sessão volátil O post Soja tem negócios limitados e preços mistos no Brasil; veja as cotações por região apar",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "16/12",
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
    "fonteId": "cr-soja",
@@ -117,27 +115,37 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "16/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
-   "fonteId": "cr-soja",
-   "titulo": "Chuvas de até 150 mm ameaçam o Réveillon em dois estados brasileiros; previsão acende alerta para alagamentos",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/chuvas-de-ate-150-mm-ameacam-o-reveillon-em-dois-estados-brasileiros-previsao-acende-alerta-para-alagamentos/",
-   "resumo": "Avanço de frente fria e formação de ciclone devem provocar temporais em diferentes regiões do país, com risco de alagamentos, enxurradas e transbordamento O post Chuvas de até 150 mm ameaçam o Réveillon em dois estados b",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "16/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "fonteId": "novacana",
+   "titulo": "Moagem de cana cresce 61% no Brasil na 2ª quinzena de novembro, aponta governo",
+   "url": "https://www.novacana.com/noticias/moagem-de-cana-cresce-61-no-brasil-na-2-quinzena-de-novembro-aponta-governo",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "17/12",
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
-   "fonteId": "cr-soja",
-   "titulo": "Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, aponta Inmet",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calorao-pode-elevar-temperaturas-em-ate-5-c-acima-da-media-em-parte-do-pais-aponta-inmet/",
-   "resumo": "Previsão indica chuvas abaixo de 10 mm em áreas produtoras; cenário provoca restrição hídrica e ameaça o desenvolvimento das plantas O post Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, ap",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "16/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "fonteId": "novacana",
+   "titulo": "Petróleo fecha em alta de 3% após queda inesperada de estoques nos EUA e ataques a petroleiros",
+   "url": "https://www.novacana.com/noticias/petroleo-fecha-em-alta-de-3-apos-queda-inesperada-de-estoques-nos-eua-e-ataques-a-petroleiros",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "17/12",
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Preço do açúcar sobe na ICE com recuperação na demanda física por açúcar",
+   "url": "https://www.novacana.com/noticias/preco-do-acucar-sobe-na-ice-com-recuperacao-na-demanda-fisica-por-acucar",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "17/12",
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   },
   {
    "fonteId": "novacana",
@@ -147,37 +155,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "16/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "[Ranking] Canaviais de cidade do Rio Grande do Norte obtêm a maior produtividade de 2025",
-   "url": "https://www.novacana.com/noticias/ranking-canaviais-de-cidade-do-rio-grande-do-norte-obtem-a-maior-produtividade-de-2025",
-   "resumo": "O plantio de cana de Goianinha rendeu 116 t/ha no último ano, com aumento de 73,1% ante 2024; cálculo foi realizado com base em dados do IBGE",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "16/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Brasil pode produzir até 3,4 bilhões de litros de SAF por ano até 2040, diz ICCT",
-   "url": "https://www.novacana.com/noticias/brasil-pode-produzir-ate-3-4-bilhoes-de-litros-de-saf-por-ano-ate-2040-diz-icct-f5ed3a",
-   "resumo": "Produção brasileira teria condições de suprir até 10% da demanda por SAF da União Europeia",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "16/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Brasil terá oferta quase três vezes superior à demanda até 2030",
-   "url": "https://www.novacana.com/noticias/brasil-tera-oferta-quase-tres-vezes-superior-a-demanda-ate-2030",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "16/12",
-   "coletadoEm": "2026-12-16T22:02:08.827Z"
+   "coletadoEm": "2026-12-17T12:00:38.525Z"
   }
  ],
  "erros": [
