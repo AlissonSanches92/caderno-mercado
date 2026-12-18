@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-17T21:58:29.786Z",
+ "atualizadoEm": "2026-12-18T12:01:57.683Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "17/12",
+   "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "17/12",
+   "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 55,
-   "data": "17/12",
+   "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 157,
-   "data": "17/12",
+   "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,17 +65,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
-   "fonteId": "cr-milho",
-   "titulo": "Preços do milho recuam com demanda fraca e compradores retraídos",
-   "url": "https://www.canalrural.com.br/agricultura/milho/precos-do-milho-recuam-com-demanda-fraca-e-compradores-retraidos/",
-   "resumo": "Produtores aguardam recuperação das cotações no início de 2027, enquanto chuvas intensas, ventos fortes e granizo preocupam no Sul do país O post Preços do milho recuam com demanda fraca e compradores retraídos apareceu ",
+   "fonteId": "cr-soja",
+   "titulo": "Alta de Chicago não reflete nos preços da soja brasileira, que cai junto com o dólar",
+   "url": "https://www.canalrural.com.br/agricultura/alta-de-chicago-nao-reflete-nos-precos-da-soja-brasileira-que-cai-junto-com-o-dolar/",
+   "resumo": "Final do ano está sendo marcado por liquidez bastante limitada; expectativa é que participantes retornem às negociações em janeiro O post Alta de Chicago não reflete nos preços da soja brasileira, que cai junto com o dól",
    "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "14/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "tema": "Soja",
+   "data": "17/12",
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "16/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,17 +95,37 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "16/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
-   "fonteId": "cr-soja",
-   "titulo": "‘Debaixo d’água’: lavouras de soja em MS registram perdas de até 80%; excesso de chuvas encharca áreas e compromete rodovias",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/debaixo-dagua-lavouras-de-soja-em-ms-registram-perdas-de-ate-80-excesso-de-chuvas-encharca-areas-e-compromete-rodovias/",
-   "resumo": "Produtores de Amambai e região relatam áreas alagadas, prejuízos que já chegam a 50% em algumas propriedades e dificuldades logísticas para escoar a próxima safra O post ‘Debaixo d’água’: lavouras de soja em MS registram",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "16/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "fonteId": "novacana",
+   "titulo": "Índia deve importar de 2 a 3 milhões de toneladas de açúcar bruto, diz governo",
+   "url": "https://www.novacana.com/noticias/india-deve-importar-de-2-a-3-milhoes-de-toneladas-de-acucar-bruto-diz-governo",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Cocal registra prejuízo de R$ 3,11 milhões no segundo trimestre da safra 2026/27",
+   "url": "https://www.novacana.com/noticias/cocal-registra-prejuizo-de-r-3-11-milhoes-no-segundo-trimestre-da-safra-2026-27",
+   "resumo": "Nos seis primeiros meses da safra, resultado foi negativo em R$ 239,64 milhões, ante lucro de R$ 56,82 milhões no mesmo período do ciclo anterior",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Preço do açúcar sobe na ICE com expectativa de importações indianas",
+   "url": "https://www.novacana.com/noticias/preco-do-acucar-sobe-na-ice-com-expectativa-de-importacoes-indianas",
+   "resumo": "",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   },
   {
    "fonteId": "novacana",
@@ -115,37 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "17/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Da cana-de-açúcar ao pó de rocha: como o Brasil pode liderar a remoção de carbono",
-   "url": "https://www.novacana.com/noticias/da-cana-de-acucar-ao-po-de-rocha-como-o-brasil-pode-liderar-a-remocao-de-carbono",
-   "resumo": "Estudo do WRI Brasil identifica três tecnologias com potencial de expansão no país capazes de contribuir para a neutralidade climática, sem substituir a descarbonização da economia",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "17/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Déficit global de açúcar aumenta e etanol ganha força na entressafra",
-   "url": "https://www.novacana.com/noticias/deficit-global-de-acucar-aumenta-e-etanol-ganha-forca-na-entressafra",
-   "resumo": "Menor oferta indiana e restrições à moagem no Brasil influenciam preços",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "17/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "[Opinião] Índia encomenda mercado altista, mas Mapa estraga a festa",
-   "url": "https://www.novacana.com/noticias/opiniao-india-encomenda-mercado-altista-mas-mapa-estraga-a-festa",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "17/12",
-   "coletadoEm": "2026-12-17T21:58:29.785Z"
+   "coletadoEm": "2026-12-18T12:01:57.682Z"
   }
  ],
  "erros": [
