@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-18T12:01:57.683Z",
+ "atualizadoEm": "2026-12-18T21:57:15.516Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,29 +21,29 @@
    "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Milho Seco",
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
-   "valor": 55,
+   "valor": 58,
    "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 157,
+   "valor": 155,
    "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,37 +65,67 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "15/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Alta de Chicago não reflete nos preços da soja brasileira, que cai junto com o dólar",
-   "url": "https://www.canalrural.com.br/agricultura/alta-de-chicago-nao-reflete-nos-precos-da-soja-brasileira-que-cai-junto-com-o-dolar/",
-   "resumo": "Final do ano está sendo marcado por liquidez bastante limitada; expectativa é que participantes retornem às negociações em janeiro O post Alta de Chicago não reflete nos preços da soja brasileira, que cai junto com o dól",
+   "titulo": "Soja sobe no Brasil, mas mercado entra em recesso para negociações; confira os preços do dia",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-sobe-no-brasil-mas-mercado-entra-em-recesso-para-negociacoes-confira-os-precos-do-dia/",
+   "resumo": "Preços da soja sobem nas principais praças brasileiras e nos portos, enquanto contratos futuros registram ganhos em Chicago O post Soja sobe no Brasil, mas mercado entra em recesso para negociações; confira os preços do ",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "17/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Chuvas acima da média atrasam plantio da soja e acendem alerta no Paraná",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/chuvas-acima-da-media-atrasam-plantio-da-soja-e-acendem-alerta-no-parana/",
-   "resumo": "Três cidades enfrentam dificuldades no campo após volumes elevados de precipitação; produtores relatam atrasos, problemas nas lavouras e temor de doenças O post Chuvas acima da média atrasam plantio da soja e acendem ale",
+   "titulo": "Semana do Natal tem previsão de chuvas que ultrapassam 150 mm; saiba onde o tempo severo ‘ataca’",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/semana-do-natal-tem-previsao-de-chuvas-que-ultrapassam-150-mm-saiba-onde-o-tempo-severo-ataca/",
+   "resumo": "Enquanto áreas do Centro-Sul podem registrar temporais, vendavais e granizo, grande parte do Norte continuará com calor de até 38°C O post Semana do Natal tem previsão de chuvas que ultrapassam 150 mm; saiba onde o tempo",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "16/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Soja tem negócios limitados e preços mistos no Brasil; veja as cotações por região",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-tem-negocios-limitados-e-precos-mistos-no-brasil-veja-as-cotacoes-por-regiao/",
-   "resumo": "Escassez de ofertas restringe negociações no mercado físico, enquanto Chicago fecha com resultados mistos após sessão volátil O post Soja tem negócios limitados e preços mistos no Brasil; veja as cotações por região apar",
+   "titulo": "Abiove eleva pela 4ª vez projeção de exportação de óleo de soja em 2026, para 2,2 milhões de t",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/abiove-eleva-pela-4a-vez-projecao-de-exportacao-de-oleo-de-soja-em-2026-para-22-milhoes-de-t/",
+   "resumo": "Revisão também aumenta estimativa de embarques de farelo de soja para 25,8 milhões de toneladas O post Abiove eleva pela 4ª vez projeção de exportação de óleo de soja em 2026, para 2,2 milhões de t apareceu primeiro em C",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "16/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "[Unica] Atualização da safra de cana-de-açúcar 2026/27 até setembro",
+   "url": "https://www.novacana.com/noticias/unica-atualizacao-da-safra-de-cana-de-acucar-2026-27-ate-setembro",
+   "resumo": "Vendas de etanol mantêm ritmo de crescimento, impulsionadas pelo hidratado, expressa a entidade",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
+   "url": "https://www.novacana.com/noticias/unidade-pauliceia-encerra-safra-2026-27-com-moagem-superior-a-2-1-milhoes-de-toneladas",
+   "resumo": "Apesar das adversidades climáticas provocadas pelo El Niño, a Unidade Paulicéia alcançou 94% da estimativa inicial de moagem e superou a eficiência industrial da safra anterior",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
+  },
+  {
+   "fonteId": "novacana",
+   "titulo": "Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026",
+   "url": "https://www.novacana.com/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026",
+   "resumo": "Edição de dezembro das Perspectivas de curto prazo projeta alta de 1,8% em 2027 e consumo recorde de querosene de aviação",
+   "fonte": "NovaCana",
+   "tema": "Cana",
+   "data": "18/12",
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   },
   {
    "fonteId": "novacana",
@@ -105,37 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Cocal registra prejuízo de R$ 3,11 milhões no segundo trimestre da safra 2026/27",
-   "url": "https://www.novacana.com/noticias/cocal-registra-prejuizo-de-r-3-11-milhoes-no-segundo-trimestre-da-safra-2026-27",
-   "resumo": "Nos seis primeiros meses da safra, resultado foi negativo em R$ 239,64 milhões, ante lucro de R$ 56,82 milhões no mesmo período do ciclo anterior",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "18/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Preço do açúcar sobe na ICE com expectativa de importações indianas",
-   "url": "https://www.novacana.com/noticias/preco-do-acucar-sobe-na-ice-com-expectativa-de-importacoes-indianas",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "18/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Entre 32 sucroenergéticas, 19 ampliaram endividamento na safra 2025/26",
-   "url": "https://www.novacana.com/noticias/entre-32-sucroenergeticas-19-ampliaram-endividamento-na-safra-2025-26",
-   "resumo": "Levantamento produzido pelo NovaCana comparou dívidas líquidas que foram de R$ 99,76 milhões a R$ 35,9 bilhões",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "17/12",
-   "coletadoEm": "2026-12-18T12:01:57.682Z"
+   "coletadoEm": "2026-12-18T21:57:15.515Z"
   }
  ],
  "erros": [
