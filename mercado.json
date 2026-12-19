@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-19T11:54:38.854Z",
+ "atualizadoEm": "2026-12-19T21:53:23.440Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,29 +43,49 @@
    "data": "18/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   }
  ],
  "noticias": [
   {
    "fonteId": "cr-milho",
-   "titulo": "Preços do milho devem seguir pressionados até março, prevê Safras & Mercado",
-   "url": "https://www.canalrural.com.br/agricultura/milho/precos-do-milho-devem-seguir-pressionados-ate-marco-preve-safras-mercado/",
-   "resumo": "Demanda segue firme, mas compradores estão abastecidos; câmbio e clima na safrinha podem influenciar as cotações em 2027 O post Preços do milho devem seguir pressionados até março, prevê Safras & Mercado apareceu primeir",
+   "titulo": "Demanda por etanol impulsiona expansão do cultivo de milho em MT",
+   "url": "https://www.canalrural.com.br/agricultura/milho/demanda-por-etanol-impulsiona-expansao-do-cultivo-de-milho-em-mt/",
+   "resumo": "Área cultivada com milho em Mato Grosso deve alcançar 7,56 milhões de hectares na safra 2026/27, com produção estimada em 54,28 milhões de toneladas O post Demanda por etanol impulsiona expansão do cultivo de milho em MT",
    "fonte": "Canal Rural",
    "tema": "Milho",
-   "data": "15/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "data": "19/12",
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "cr-milho",
-   "titulo": "Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco",
-   "url": "https://www.canalrural.com.br/agricultura/novas-regras-da-ue-podem-colocar-us-154-bi-do-agro-brasileiro-em-risco/",
-   "resumo": "Estudo do IICA aponta que restrições aos resíduos de defensivos agrícolas podem afetar as exportações de soja, café, milho e frutas O post Novas regras da UE podem colocar US$ 15,4 bi do agro brasileiro em risco apareceu",
+   "titulo": "Calor e seca elevam o risco de estresse hídrico na soja e no milho em áreas do Matopiba",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-e-seca-elevam-o-risco-de-estresse-hidrico-na-soja-e-no-milho-em-areas-do-matopiba/",
+   "resumo": "Lavouras de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí podem enfrentar restrição de água durante a semana O post Calor e seca elevam o risco de estresse hídrico na soja e no milho em áreas do Matopiba aparec",
    "fonte": "Canal Rural",
    "tema": "Milho",
-   "data": "15/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "data": "19/12",
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Produtores de Rondônia têm até este sábado para solicitar plantio excepcional de soja",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/termina-neste-sabado-prazo-para-solicitar-autorizacao-de-plantio-excepcional-de-soja-em-rondonia/",
+   "resumo": "Sojicultores devem protocolar pedido junto à Idaron; plantio excepcional poderá ser realizado até 30 de janeiro O post Produtores de Rondônia têm até este sábado para solicitar plantio excepcional de soja apareceu primei",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "19/12",
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Calor e seca elevam o risco de estresse hídrico na soja e no milho em áreas do Matopiba",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-e-seca-elevam-o-risco-de-estresse-hidrico-na-soja-e-no-milho-em-areas-do-matopiba/",
+   "resumo": "Lavouras de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí podem enfrentar restrição de água durante a semana O post Calor e seca elevam o risco de estresse hídrico na soja e no milho em áreas do Matopiba aparec",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "19/12",
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,27 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "18/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Semana do Natal tem previsão de chuvas que ultrapassam 150 mm; saiba onde o tempo severo ‘ataca’",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/semana-do-natal-tem-previsao-de-chuvas-que-ultrapassam-150-mm-saiba-onde-o-tempo-severo-ataca/",
-   "resumo": "Enquanto áreas do Centro-Sul podem registrar temporais, vendavais e granizo, grande parte do Norte continuará com calor de até 38°C O post Semana do Natal tem previsão de chuvas que ultrapassam 150 mm; saiba onde o tempo",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "18/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Abiove eleva pela 4ª vez projeção de exportação de óleo de soja em 2026, para 2,2 milhões de t",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/abiove-eleva-pela-4a-vez-projecao-de-exportacao-de-oleo-de-soja-em-2026-para-22-milhoes-de-t/",
-   "resumo": "Revisão também aumenta estimativa de embarques de farelo de soja para 25,8 milhões de toneladas O post Abiove eleva pela 4ª vez projeção de exportação de óleo de soja em 2026, para 2,2 milhões de t apareceu primeiro em C",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "18/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "novacana",
@@ -105,7 +105,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "novacana",
@@ -115,7 +115,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "novacana",
@@ -125,7 +125,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   },
   {
    "fonteId": "novacana",
@@ -135,7 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-19T11:54:38.853Z"
+   "coletadoEm": "2026-12-19T21:53:23.439Z"
   }
  ],
  "erros": [
