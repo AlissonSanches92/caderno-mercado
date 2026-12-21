@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-20T22:07:31.221Z",
+ "atualizadoEm": "2026-12-21T12:07:53.497Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "21/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "21/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "21/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,20 @@
    "data": "21/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Mercado do milho desacelera às vésperas do Natal e preços recuam",
+   "url": "https://www.canalrural.com.br/agricultura/milho/mercado-do-milho-desacelera-as-vesperas-do-natal-e-precos-recuam/",
+   "resumo": "Demanda enfraquecida pressiona as cotações do cereal, enquanto parte dos compradores deve retomar as negociações somente em janeiro O post Mercado do milho desacelera às vésperas do Natal e preços recuam apareceu primeir",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "21/12",
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Demanda por etanol impulsiona expansão do cultivo de milho em MT",
@@ -55,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "19/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +75,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "19/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Dólar em queda faz preço do soja recuar, aponta Cepea",
+   "url": "https://www.canalrural.com.br/agricultura/soja/dolar-em-queda-faz-preco-do-soja-recuar-aponta-cepea/",
+   "resumo": "A revisão para cima da estimativa de estoques finais da safra 2026/27 pela Conab também contribuiu para o movimento de baixa O post Dólar em queda faz preço do soja recuar, aponta Cepea apareceu primeiro em Canal Rural .",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "21/12",
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "19/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,17 +105,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "19/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Soja sobe no Brasil, mas mercado entra em recesso para negociações; confira os preços do dia",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-sobe-no-brasil-mas-mercado-entra-em-recesso-para-negociacoes-confira-os-precos-do-dia/",
-   "resumo": "Preços da soja sobem nas principais praças brasileiras e nos portos, enquanto contratos futuros registram ganhos em Chicago O post Soja sobe no Brasil, mas mercado entra em recesso para negociações; confira os preços do ",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "18/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "novacana",
@@ -105,7 +115,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "novacana",
@@ -115,7 +125,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "novacana",
@@ -125,7 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   },
   {
    "fonteId": "novacana",
@@ -135,7 +145,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-20T22:07:31.220Z"
+   "coletadoEm": "2026-12-21T12:07:53.496Z"
   }
  ],
  "erros": [
