@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-21T12:07:53.497Z",
+ "atualizadoEm": "2026-12-21T22:01:36.266Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "21/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "21/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "21/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,10 +43,30 @@
    "data": "21/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etanol",
+   "url": "https://www.canalrural.com.br/agricultura/precos-do-milho-em-chicago-fecham-o-dia-em-alta-com-decisao-dos-eua-sobre-o-etanol/",
+   "resumo": "Mercado reagiu à decisão do Senado norte-americano de elevar, ao longo de todo o ano, a mistura de 15% do biocombustível à gasolina O post Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etano",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "21/12",
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
+  },
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Milho: por que os EUA podem mudar o rumo dos preços em 2027",
+   "url": "https://www.canalrural.com.br/agricultura/milho/milho-por-que-os-eua-podem-mudar-o-rumo-dos-precos-em-2027/",
+   "resumo": "Projeção da AgResource aponta queda dos estoques norte-americanos e redução da área plantada, fatores que podem dar sustentação ao mercado O post Milho: por que os EUA podem mudar o rumo dos preços em 2027 apareceu prime",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "21/12",
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Mercado do milho desacelera às vésperas do Natal e preços recuam",
@@ -55,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,17 +85,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "19/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
-   "fonteId": "cr-milho",
-   "titulo": "Calor e seca elevam o risco de estresse hídrico na soja e no milho em áreas do Matopiba",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-e-seca-elevam-o-risco-de-estresse-hidrico-na-soja-e-no-milho-em-areas-do-matopiba/",
-   "resumo": "Lavouras de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí podem enfrentar restrição de água durante a semana O post Calor e seca elevam o risco de estresse hídrico na soja e no milho em áreas do Matopiba aparec",
+   "fonteId": "cr-soja",
+   "titulo": "Verão começa hoje com calorão acima de 40°C na semana do Natal; temporais, alagamentos e deslizamentos ameaçam o parte do país",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/verao-comeca-hoje-com-calorao-acima-de-40c-na-semana-do-natal-temporais-alagamentos-e-deslizamentos-ameacam-o-parte-do-pais/",
+   "resumo": "Previsão indica semana de temperaturas elevadas no Centro-Oeste, Sudeste e Matopiba, enquanto sistema de baixa pressão favorece chuva volumosa no Sul O post Verão começa hoje com calorão acima de 40°C na semana do Natal;",
    "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "19/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "tema": "Soja",
+   "data": "21/12",
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +105,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "21/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,17 +115,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "19/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Calor e seca elevam o risco de estresse hídrico na soja e no milho em áreas do Matopiba",
-   "url": "https://www.canalrural.com.br/previsao-do-tempo/calor-e-seca-elevam-o-risco-de-estresse-hidrico-na-soja-e-no-milho-em-areas-do-matopiba/",
-   "resumo": "Lavouras de sequeiro no oeste da Bahia e no sul e sudoeste do Piauí podem enfrentar restrição de água durante a semana O post Calor e seca elevam o risco de estresse hídrico na soja e no milho em áreas do Matopiba aparec",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "19/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "novacana",
@@ -115,7 +125,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "novacana",
@@ -125,7 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "novacana",
@@ -135,7 +145,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   },
   {
    "fonteId": "novacana",
@@ -145,7 +155,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-21T12:07:53.496Z"
+   "coletadoEm": "2026-12-21T22:01:36.265Z"
   }
  ],
  "erros": [
