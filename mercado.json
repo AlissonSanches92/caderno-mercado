@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-22T12:03:52.503Z",
+ "atualizadoEm": "2026-12-22T22:01:38.142Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "22/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "22/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,18 +32,18 @@
    "data": "22/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "agrolink",
    "produto": "Soja em Grão",
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
-   "valor": 155,
+   "valor": 154,
    "data": "22/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "cr-milho",
@@ -85,37 +85,37 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "19/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Fermentação do trigo com fungo juba-de-leão aumenta teores de proteínas e lipídios",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/fermentacao-do-trigo-com-fungo-juba-de-leao-aumenta-teores-de-proteinas-e-lipidios/",
-   "resumo": "Estudo da Unicamp e da Embrapa identifica potencial para produção de ingrediente enriquecido com erinacina A e aplicação na indústria de alimentos O post Fermentação do trigo com fungo juba-de-leão aumenta teores de prot",
+   "titulo": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-queda-em-chicago-pressiona-precos-no-brasil-e-negocios-devem-ser-retomados-apenas-em-janeiro/",
+   "resumo": "Realização de lucros na bolsa norte-americana e ausência de compradores no mercado físico pressionam as cotações O post Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro a",
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "22/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Verão começa hoje com calorão acima de 40°C na semana do Natal; temporais, alagamentos e deslizamentos ameaçam o parte do país",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/verao-comeca-hoje-com-calorao-acima-de-40c-na-semana-do-natal-temporais-alagamentos-e-deslizamentos-ameacam-o-parte-do-pais/",
-   "resumo": "Previsão indica semana de temperaturas elevadas no Centro-Oeste, Sudeste e Matopiba, enquanto sistema de baixa pressão favorece chuva volumosa no Sul O post Verão começa hoje com calorão acima de 40°C na semana do Natal;",
+   "titulo": "Calor vai dar trégua? Previsão aponta até 40°C, temporais e muita chuva no dia 1º de janeiro; saiba onde",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calor-vai-dar-tregua-previsao-aponta-ate-40c-temporais-e-muita-chuva-no-dia-1o-de-janeiro-saiba-onde/",
+   "resumo": "Mesmo com pancadas de chuva em algumas regiões, calorão mantém temperaturas elevadas em boa parte do país O post Calor vai dar trégua? Previsão aponta até 40°C, temporais e muita chuva no dia 1º de janeiro; saiba onde ap",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "21/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "data": "22/12",
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Dólar em queda faz preço do soja recuar, aponta Cepea",
-   "url": "https://www.canalrural.com.br/agricultura/soja/dolar-em-queda-faz-preco-do-soja-recuar-aponta-cepea/",
-   "resumo": "A revisão para cima da estimativa de estoques finais da safra 2026/27 pela Conab também contribuiu para o movimento de baixa O post Dólar em queda faz preço do soja recuar, aponta Cepea apareceu primeiro em Canal Rural .",
+   "titulo": "Seis estados já atingiram 100% do plantio de soja, mas semeadura apresenta atraso no Brasil",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/seis-estados-ja-atingiram-100-do-plantio-de-soja-mas-semeadura-apresenta-atraso-no-brasil/",
+   "resumo": "Com 95,4% da área semeada, avanço nacional fica abaixo do registrado na safra passada e da média dos últimos cinco anos O post Seis estados já atingiram 100% do plantio de soja, mas semeadura apresenta atraso no Brasil a",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "21/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "data": "22/12",
+   "coletadoEm": "2026-12-22T22:01:38.141Z"
   },
   {
    "fonteId": "novacana",
@@ -139,6 +139,7 @@
   }
  ],
  "erros": [
-  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403"
+  "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403",
+  "NovaCana: NovaCana (Cana): nada recente no RSS"
  ]
 }
