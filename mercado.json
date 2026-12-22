@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-21T22:01:36.266Z",
+ "atualizadoEm": "2026-12-22T12:03:52.503Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "21/12",
+   "data": "22/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "21/12",
+   "data": "22/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "21/12",
+   "data": "22/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 155,
-   "data": "21/12",
+   "data": "22/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "cr-milho",
@@ -85,7 +85,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "19/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Fermentação do trigo com fungo juba-de-leão aumenta teores de proteínas e lipídios",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/fermentacao-do-trigo-com-fungo-juba-de-leao-aumenta-teores-de-proteinas-e-lipidios/",
+   "resumo": "Estudo da Unicamp e da Embrapa identifica potencial para produção de ingrediente enriquecido com erinacina A e aplicação na indústria de alimentos O post Fermentação do trigo com fungo juba-de-leão aumenta teores de prot",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "22/12",
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,7 +105,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "21/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "cr-soja",
@@ -105,17 +115,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "21/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Produtores de Rondônia têm até este sábado para solicitar plantio excepcional de soja",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/termina-neste-sabado-prazo-para-solicitar-autorizacao-de-plantio-excepcional-de-soja-em-rondonia/",
-   "resumo": "Sojicultores devem protocolar pedido junto à Idaron; plantio excepcional poderá ser realizado até 30 de janeiro O post Produtores de Rondônia têm até este sábado para solicitar plantio excepcional de soja apareceu primei",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "19/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "novacana",
@@ -125,7 +125,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   },
   {
    "fonteId": "novacana",
@@ -135,27 +135,7 @@
    "fonte": "NovaCana",
    "tema": "Cana",
    "data": "18/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Estudo da EPE aponta demanda de 165,2 bilhões de litros de combustíveis em 2026",
-   "url": "https://www.novacana.com/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026",
-   "resumo": "Edição de dezembro das Perspectivas de curto prazo projeta alta de 1,8% em 2027 e consumo recorde de querosene de aviação",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "18/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Índia deve importar de 2 a 3 milhões de toneladas de açúcar bruto, diz governo",
-   "url": "https://www.novacana.com/noticias/india-deve-importar-de-2-a-3-milhoes-de-toneladas-de-acucar-bruto-diz-governo",
-   "resumo": "",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "18/12",
-   "coletadoEm": "2026-12-21T22:01:36.265Z"
+   "coletadoEm": "2026-12-22T12:03:52.501Z"
   }
  ],
  "erros": [
