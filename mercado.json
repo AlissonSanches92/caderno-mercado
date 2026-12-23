@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-23T12:03:08.606Z",
+ "atualizadoEm": "2026-12-23T22:01:50.775Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "23/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "23/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "23/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "23/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,47 +75,37 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Demanda por etanol impulsiona expansão do cultivo de milho em MT",
-   "url": "https://www.canalrural.com.br/agricultura/milho/demanda-por-etanol-impulsiona-expansao-do-cultivo-de-milho-em-mt/",
-   "resumo": "Área cultivada com milho em Mato Grosso deve alcançar 7,56 milhões de hectares na safra 2026/27, com produção estimada em 54,28 milhões de toneladas O post Demanda por etanol impulsiona expansão do cultivo de milho em MT",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "19/12",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-queda-em-chicago-pressiona-precos-no-brasil-e-negocios-devem-ser-retomados-apenas-em-janeiro/",
-   "resumo": "Realização de lucros na bolsa norte-americana e ausência de compradores no mercado físico pressionam as cotações O post Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro a",
+   "titulo": "Projeto prevê biodiesel a 20% até 2030 e pode aquecer mercado da soja",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-preve-biodiesel-a-20-ate-2030-e-pode-aquecer-mercado-da-soja/",
+   "resumo": "Proposta reduz a margem de decisão do Conselho Nacional de Política Energética e estabelece regras para o avanço da mistura obrigatória O post Projeto prevê biodiesel a 20% até 2030 e pode aquecer mercado da soja aparece",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "22/12",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "data": "23/12",
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Calor vai dar trégua? Previsão aponta até 40°C, temporais e muita chuva no dia 1º de janeiro; saiba onde",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calor-vai-dar-tregua-previsao-aponta-ate-40c-temporais-e-muita-chuva-no-dia-1o-de-janeiro-saiba-onde/",
-   "resumo": "Mesmo com pancadas de chuva em algumas regiões, calorão mantém temperaturas elevadas em boa parte do país O post Calor vai dar trégua? Previsão aponta até 40°C, temporais e muita chuva no dia 1º de janeiro; saiba onde ap",
+   "titulo": "Soja: Bahia amplia prazo de plantio após impactos do El Niño",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-bahia-amplia-prazo-de-plantio-apos-impactos-do-el-nino/",
+   "resumo": "Medida excepcional contempla produtores do oeste baiano que enfrentam dificuldades para concluir a semeadura e o replantio da safra 2026/27 O post Soja: Bahia amplia prazo de plantio após impactos do El Niño apareceu pri",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "22/12",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "data": "23/12",
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Seis estados já atingiram 100% do plantio de soja, mas semeadura apresenta atraso no Brasil",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/seis-estados-ja-atingiram-100-do-plantio-de-soja-mas-semeadura-apresenta-atraso-no-brasil/",
-   "resumo": "Com 95,4% da área semeada, avanço nacional fica abaixo do registrado na safra passada e da média dos últimos cinco anos O post Seis estados já atingiram 100% do plantio de soja, mas semeadura apresenta atraso no Brasil a",
+   "titulo": "Colheita antecipada da soja em MT esbarra em falta de chuva e crédito caro",
+   "url": "https://www.canalrural.com.br/agricultura/soja/colheita-antecipada-da-soja-em-mt-esbarra-em-falta-de-chuva-e-credito-caro/",
+   "resumo": "Produtores de Sapezal anteciparam os trabalhos para abrir espaço ao algodão, mas relatam falta de chuva, crédito caro e incertezas sobre a jornada de trabalho O post Colheita antecipada da soja em MT esbarra em falta de ",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "22/12",
-   "coletadoEm": "2026-12-23T12:03:08.605Z"
+   "data": "23/12",
+   "coletadoEm": "2026-12-23T22:01:50.774Z"
   },
   {
    "fonteId": "novacana",
