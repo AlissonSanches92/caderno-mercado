@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T21:59:34.596Z",
+ "atualizadoEm": "2026-12-25T11:59:26.670Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "24/12",
+   "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "24/12",
+   "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "24/12",
+   "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 154,
-   "data": "24/12",
+   "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "cr-milho",
@@ -75,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "21/12",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "23/12",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "23/12",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "cr-soja",
@@ -105,7 +105,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "23/12",
-   "coletadoEm": "2026-12-24T21:59:34.596Z"
+   "coletadoEm": "2026-12-25T11:59:26.669Z"
   },
   {
    "fonteId": "novacana",
