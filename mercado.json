@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-25T11:59:26.670Z",
+ "atualizadoEm": "2026-12-25T21:57:39.176Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
+   "coletadoEm": "2026-12-25T21:57:39.174Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
+   "coletadoEm": "2026-12-25T21:57:39.174Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
+   "coletadoEm": "2026-12-25T21:57:39.174Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,39 +43,29 @@
    "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
+   "coletadoEm": "2026-12-25T21:57:39.174Z"
   }
  ],
  "noticias": [
   {
    "fonteId": "cr-milho",
-   "titulo": "Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etanol",
-   "url": "https://www.canalrural.com.br/agricultura/precos-do-milho-em-chicago-fecham-o-dia-em-alta-com-decisao-dos-eua-sobre-o-etanol/",
-   "resumo": "Mercado reagiu à decisão do Senado norte-americano de elevar, ao longo de todo o ano, a mistura de 15% do biocombustível à gasolina O post Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etano",
+   "titulo": "Milho tem semana mista: cai em Chicago e avança na B3",
+   "url": "https://www.canalrural.com.br/agricultura/milho/milho-tem-semana-mista-cai-em-chicago-e-avanca-na-b3/",
+   "resumo": "Contrato março/27 recua 0,61% na bolsa americana, enquanto futuro na B3 avança 0,82% e indicador físico sobe para R$ 65,92 por saca O post Milho tem semana mista: cai em Chicago e avança na B3 apareceu primeiro em Canal ",
    "fonte": "Canal Rural",
    "tema": "Milho",
-   "data": "21/12",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
+   "data": "25/12",
+   "coletadoEm": "2026-12-25T21:57:39.174Z"
   },
   {
-   "fonteId": "cr-milho",
-   "titulo": "Milho: por que os EUA podem mudar o rumo dos preços em 2027",
-   "url": "https://www.canalrural.com.br/agricultura/milho/milho-por-que-os-eua-podem-mudar-o-rumo-dos-precos-em-2027/",
-   "resumo": "Projeção da AgResource aponta queda dos estoques norte-americanos e redução da área plantada, fatores que podem dar sustentação ao mercado O post Milho: por que os EUA podem mudar o rumo dos preços em 2027 apareceu prime",
+   "fonteId": "cr-soja",
+   "titulo": "MT fecha 2026 com recordes na produção de soja e salto na demanda da indústria de biodiesel",
+   "url": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/",
+   "resumo": "Boletim Anual do Imea mostra os principais números de 2026 e faz projeções para a próxima safra, que sofrerá com os impactos do Super El Niño O post MT fecha 2026 com recordes na produção de soja e salto na demanda da in",
    "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "21/12",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Mercado do milho desacelera às vésperas do Natal e preços recuam",
-   "url": "https://www.canalrural.com.br/agricultura/milho/mercado-do-milho-desacelera-as-vesperas-do-natal-e-precos-recuam/",
-   "resumo": "Demanda enfraquecida pressiona as cotações do cereal, enquanto parte dos compradores deve retomar as negociações somente em janeiro O post Mercado do milho desacelera às vésperas do Natal e preços recuam apareceu primeir",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "21/12",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
+   "tema": "Soja",
+   "data": "25/12",
+   "coletadoEm": "2026-12-25T21:57:39.174Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "23/12",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
+   "coletadoEm": "2026-12-25T21:57:39.174Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,37 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "23/12",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Soja: Bahia amplia prazo de plantio após impactos do El Niño",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-bahia-amplia-prazo-de-plantio-apos-impactos-do-el-nino/",
-   "resumo": "Medida excepcional contempla produtores do oeste baiano que enfrentam dificuldades para concluir a semeadura e o replantio da safra 2026/27 O post Soja: Bahia amplia prazo de plantio após impactos do El Niño apareceu pri",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "23/12",
-   "coletadoEm": "2026-12-25T11:59:26.669Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "[Unica] Atualização da safra de cana-de-açúcar 2026/27 até setembro",
-   "url": "https://www.novacana.com/noticias/unica-atualizacao-da-safra-de-cana-de-acucar-2026-27-ate-setembro",
-   "resumo": "Vendas de etanol mantêm ritmo de crescimento, impulsionadas pelo hidratado, expressa a entidade",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "18/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
-  },
-  {
-   "fonteId": "novacana",
-   "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
-   "url": "https://www.novacana.com/noticias/unidade-pauliceia-encerra-safra-2026-27-com-moagem-superior-a-2-1-milhoes-de-toneladas",
-   "resumo": "Apesar das adversidades climáticas provocadas pelo El Niño, a Unidade Paulicéia alcançou 94% da estimativa inicial de moagem e superou a eficiência industrial da safra anterior",
-   "fonte": "NovaCana",
-   "tema": "Cana",
-   "data": "18/12",
-   "coletadoEm": "2026-12-22T12:03:52.501Z"
+   "coletadoEm": "2026-12-25T21:57:39.174Z"
   }
  ],
  "erros": [
