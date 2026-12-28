@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-28T01:26:30.091Z",
+ "atualizadoEm": "2026-12-28T21:37:30.776Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "25/12",
+   "data": "28/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-28T01:26:30.091Z"
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "25/12",
+   "data": "28/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-28T01:26:30.091Z"
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "25/12",
+   "data": "28/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-28T01:26:30.091Z"
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,13 +40,23 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 154,
-   "data": "25/12",
+   "data": "28/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-28T01:26:30.091Z"
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
   }
  ],
  "noticias": [
+  {
+   "fonteId": "cr-milho",
+   "titulo": "Etanol limita queda dos preços do milho no ano, aponta Cepea",
+   "url": "https://www.canalrural.com.br/agricultura/milho/etanol-limita-queda-dos-precos-do-milho-no-ano-aponta-cepea/",
+   "resumo": "A oferta recorde de milho pressionou os preços do cereal em 2026, mantendo as cotações abaixo dos patamares registrados em 2025 durante boa parte do ano O post Etanol limita queda dos preços do milho no ano, aponta Cepea",
+   "fonte": "Canal Rural",
+   "tema": "Milho",
+   "data": "28/12",
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
+  },
   {
    "fonteId": "cr-milho",
    "titulo": "Indústria de biocombustíveis absorveu boa parte do milho de MT em 2026",
@@ -55,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "26/12",
-   "coletadoEm": "2026-12-28T01:26:30.091Z"
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +75,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "25/12",
-   "coletadoEm": "2026-12-28T01:26:30.091Z"
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Soja encerra 2026 com recuperação dos preços, aponta Cepea",
+   "url": "https://www.canalrural.com.br/agricultura/soja/soja-encerra-2026-com-recuperacao-dos-precos-aponta-cepea/",
+   "resumo": "Após pressão provocada pela safra recorde e pela desvalorização do dólar, mercado brasileiro ganhou sustentação no segundo semestre O post Soja encerra 2026 com recuperação dos preços, aponta Cepea apareceu primeiro em C",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "28/12",
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,7 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "25/12",
-   "coletadoEm": "2026-12-28T01:26:30.091Z"
+   "coletadoEm": "2026-12-28T21:37:30.775Z"
   }
  ],
  "erros": [
