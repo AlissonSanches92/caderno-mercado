@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T11:57:17.409Z",
+ "atualizadoEm": "2026-12-28T01:26:30.091Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
+   "coletadoEm": "2026-12-28T01:26:30.091Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
+   "coletadoEm": "2026-12-28T01:26:30.091Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
+   "coletadoEm": "2026-12-28T01:26:30.091Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "25/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
+   "coletadoEm": "2026-12-28T01:26:30.091Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "26/12",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
+   "coletadoEm": "2026-12-28T01:26:30.091Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "25/12",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
+   "coletadoEm": "2026-12-28T01:26:30.091Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,27 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "25/12",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/onda-de-calor-no-brasil-impulsiona-precos-da-soja-em-chicago-veja-cotacoes/",
-   "resumo": "Previsão de tempo quente e seco em importantes regiões produtoras brasileiras e demanda pelo grão norte-americano sustentam as cotações O post Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações a",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "23/12",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Projeto prevê biodiesel a 20% até 2030 e pode aquecer mercado da soja",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-preve-biodiesel-a-20-ate-2030-e-pode-aquecer-mercado-da-soja/",
-   "resumo": "Proposta reduz a margem de decisão do Conselho Nacional de Política Energética e estabelece regras para o avanço da mistura obrigatória O post Projeto prevê biodiesel a 20% até 2030 e pode aquecer mercado da soja aparece",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "23/12",
-   "coletadoEm": "2026-12-27T11:57:17.408Z"
+   "coletadoEm": "2026-12-28T01:26:30.091Z"
   }
  ],
  "erros": [
