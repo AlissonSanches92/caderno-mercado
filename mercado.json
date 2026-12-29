@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-28T21:37:30.776Z",
+ "atualizadoEm": "2026-12-29T18:58:23.920Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "28/12",
+   "data": "29/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "28/12",
+   "data": "29/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "28/12",
+   "data": "29/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 154,
-   "data": "28/12",
+   "data": "29/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "28/12",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,37 +65,37 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "26/12",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Milho tem semana mista: cai em Chicago e avança na B3",
-   "url": "https://www.canalrural.com.br/agricultura/milho/milho-tem-semana-mista-cai-em-chicago-e-avanca-na-b3/",
-   "resumo": "Contrato março/27 recua 0,61% na bolsa americana, enquanto futuro na B3 avança 0,82% e indicador físico sobe para R$ 65,92 por saca O post Milho tem semana mista: cai em Chicago e avança na B3 apareceu primeiro em Canal ",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "25/12",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "Soja encerra 2026 com recuperação dos preços, aponta Cepea",
-   "url": "https://www.canalrural.com.br/agricultura/soja/soja-encerra-2026-com-recuperacao-dos-precos-aponta-cepea/",
-   "resumo": "Após pressão provocada pela safra recorde e pela desvalorização do dólar, mercado brasileiro ganhou sustentação no segundo semestre O post Soja encerra 2026 com recuperação dos preços, aponta Cepea apareceu primeiro em C",
+   "titulo": "Temporais chegam e temperaturas ‘explodem’ aos 44 °C; previsão aponta calor extremo e chuva na última semana do ano",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/temporais-e-temperaturas-explodem-aos-44-c-previsao-aponta-calor-extremo-e-chuva-na-ultima-semana-do-ano/",
+   "resumo": "Bloqueio atmosférico mantém temperaturas próximas dos 40 °C em quatro estados, enquanto temporais isolados podem provocar granizo O post Temporais chegam e temperaturas ‘explodem’ aos 44 °C; previsão aponta calor extremo",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "28/12",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
+   "data": "29/12",
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
   },
   {
    "fonteId": "cr-soja",
-   "titulo": "MT fecha 2026 com recordes na produção de soja e salto na demanda da indústria de biodiesel",
-   "url": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/",
-   "resumo": "Boletim Anual do Imea mostra os principais números de 2026 e faz projeções para a próxima safra, que sofrerá com os impactos do Super El Niño O post MT fecha 2026 com recordes na produção de soja e salto na demanda da in",
+   "titulo": "Plantio de soja chega a 96% no Brasil, mas avanço ainda é desigual; veja estados que lideram",
+   "url": "https://www.canalrural.com.br/agricultura/plantio-de-soja-chega-a-96-no-brasil-mas-avanco-ainda-e-desigual-veja-estados-que-lideram/",
+   "resumo": "Oito estados já concluíram a semeadura, enquanto Pará e Maranhão seguem com os menores índices de plantio, segundo a Conab O post Plantio de soja chega a 96% no Brasil, mas avanço ainda é desigual; veja estados que lider",
    "fonte": "Canal Rural",
    "tema": "Soja",
-   "data": "25/12",
-   "coletadoEm": "2026-12-28T21:37:30.775Z"
+   "data": "29/12",
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Safra brasileira de soja cai para 176,7 milhões de toneladas, diz AgResource",
+   "url": "https://www.canalrural.com.br/agricultura/soja/safra-brasileira-de-soja-cai-para-1767-milhoes-de-toneladas-diz-agresource/",
+   "resumo": "Nova estimativa fica abaixo das projeções da Conab e do USDA; consultoria mantém cautela sobre o potencial produtivo da Argentina O post Safra brasileira de soja cai para 176,7 milhões de toneladas, diz AgResource aparec",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "29/12",
+   "coletadoEm": "2026-12-29T18:58:23.919Z"
   }
  ],
  "erros": [
