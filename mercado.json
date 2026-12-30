@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-29T18:58:23.920Z",
+ "atualizadoEm": "2026-12-30T02:00:21.458Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "29/12",
+   "data": "30/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "29/12",
+   "data": "30/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "29/12",
+   "data": "30/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 154,
-   "data": "29/12",
+   "data": "30/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "28/12",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
   },
   {
    "fonteId": "cr-milho",
@@ -65,7 +65,27 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "26/12",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Soja sobe em Chicago com compras da China, mas mercado brasileiro tem pouca movimentação",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-sobe-em-chicago-com-compras-da-china-mas-mercado-brasileiro-tem-pouca-movimentacao/",
+   "resumo": "Compras de mais de 700 mil toneladas de soja norte-americana sustentaram as cotações na Bolsa de Chicago; no Brasil, participantes seguem afastados das negociações e preços apresentam pequenas oscilações O post Soja sobe",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "29/12",
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "‘Perdi 100% da soja’: produtor do RS relata drama após enchentes que alagaram lavouras",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdi-100-da-soja-produtor-do-rs-relata-drama-apos-enchentes-que-alagaram-lavouras/",
+   "resumo": "Chuvas acumuladas de até 400 mm provocaram alagamentos em áreas rurais do Rio Grande do Sul; produtores enfrentam prejuízos e incertezas sobre a safra 26/27 O post ‘Perdi 100% da soja’: produtor do RS relata drama após e",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "29/12",
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,27 +95,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "29/12",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Plantio de soja chega a 96% no Brasil, mas avanço ainda é desigual; veja estados que lideram",
-   "url": "https://www.canalrural.com.br/agricultura/plantio-de-soja-chega-a-96-no-brasil-mas-avanco-ainda-e-desigual-veja-estados-que-lideram/",
-   "resumo": "Oito estados já concluíram a semeadura, enquanto Pará e Maranhão seguem com os menores índices de plantio, segundo a Conab O post Plantio de soja chega a 96% no Brasil, mas avanço ainda é desigual; veja estados que lider",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "29/12",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Safra brasileira de soja cai para 176,7 milhões de toneladas, diz AgResource",
-   "url": "https://www.canalrural.com.br/agricultura/soja/safra-brasileira-de-soja-cai-para-1767-milhoes-de-toneladas-diz-agresource/",
-   "resumo": "Nova estimativa fica abaixo das projeções da Conab e do USDA; consultoria mantém cautela sobre o potencial produtivo da Argentina O post Safra brasileira de soja cai para 176,7 milhões de toneladas, diz AgResource aparec",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "29/12",
-   "coletadoEm": "2026-12-29T18:58:23.919Z"
+   "coletadoEm": "2026-12-30T02:00:21.458Z"
   }
  ],
  "erros": [
