@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T02:00:21.458Z",
+ "atualizadoEm": "2026-12-30T18:37:09.832Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "30/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
+   "coletadoEm": "2026-12-30T18:37:09.832Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "30/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
+   "coletadoEm": "2026-12-30T18:37:09.832Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "30/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
+   "coletadoEm": "2026-12-30T18:37:09.832Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "30/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
+   "coletadoEm": "2026-12-30T18:37:09.832Z"
   }
  ],
  "noticias": [
@@ -55,17 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "28/12",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
-  },
-  {
-   "fonteId": "cr-milho",
-   "titulo": "Indústria de biocombustíveis absorveu boa parte do milho de MT em 2026",
-   "url": "https://www.canalrural.com.br/agricultura/milho/industria-de-biocombustiveis-absorveu-boa-parte-do-milho-do-mt-em-2026/",
-   "resumo": "O Boletim Anual do Imea traz recorde histórico de produção na safra, mas queda nos preços enquanto o etanol consolida-se como o principal motor da demanda. O post Indústria de biocombustíveis absorveu boa parte do milho ",
-   "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "26/12",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
+   "coletadoEm": "2026-12-30T18:37:09.832Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "29/12",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
+   "coletadoEm": "2026-12-30T18:37:09.832Z"
   },
   {
    "fonteId": "cr-soja",
@@ -85,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "29/12",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
+   "coletadoEm": "2026-12-30T18:37:09.832Z"
   },
   {
    "fonteId": "cr-soja",
@@ -95,7 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "29/12",
-   "coletadoEm": "2026-12-30T02:00:21.458Z"
+   "coletadoEm": "2026-12-30T18:37:09.832Z"
   }
  ],
  "erros": [
