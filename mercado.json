@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-30T18:37:09.832Z",
+ "atualizadoEm": "2026-12-31T01:48:42.344Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "30/12",
+   "data": "31/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-30T18:37:09.832Z"
+   "coletadoEm": "2026-12-31T01:48:42.343Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "30/12",
+   "data": "31/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-30T18:37:09.832Z"
+   "coletadoEm": "2026-12-31T01:48:42.343Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "30/12",
+   "data": "31/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-30T18:37:09.832Z"
+   "coletadoEm": "2026-12-31T01:48:42.343Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,10 +40,10 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 154,
-   "data": "30/12",
+   "data": "31/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-30T18:37:09.832Z"
+   "coletadoEm": "2026-12-31T01:48:42.343Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "28/12",
-   "coletadoEm": "2026-12-30T18:37:09.832Z"
+   "coletadoEm": "2026-12-31T01:48:42.343Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Adeus ao recorde? Onda de calor e falta de chuva motivam cortes na produção de soja",
+   "url": "https://www.canalrural.com.br/agricultura/adeus-ao-recorde-onda-de-calor-e-falta-de-chuva-motivam-cortes-na-producao-de-soja/",
+   "resumo": "Consultorias apontam para safra abaixo de 180 milhões de toneladas; chuvas de janeiro tendem a amenizar perdas, sem recuperar lavouras já atingidas pela seca O post Adeus ao recorde? Onda de calor e falta de chuva motiva",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "30/12",
+   "coletadoEm": "2026-12-31T01:48:42.343Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "29/12",
-   "coletadoEm": "2026-12-30T18:37:09.832Z"
+   "coletadoEm": "2026-12-31T01:48:42.343Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,17 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "29/12",
-   "coletadoEm": "2026-12-30T18:37:09.832Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "Temporais chegam e temperaturas ‘explodem’ aos 44 °C; previsão aponta calor extremo e chuva na última semana do ano",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/temporais-e-temperaturas-explodem-aos-44-c-previsao-aponta-calor-extremo-e-chuva-na-ultima-semana-do-ano/",
-   "resumo": "Bloqueio atmosférico mantém temperaturas próximas dos 40 °C em quatro estados, enquanto temporais isolados podem provocar granizo O post Temporais chegam e temperaturas ‘explodem’ aos 44 °C; previsão aponta calor extremo",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "29/12",
-   "coletadoEm": "2026-12-30T18:37:09.832Z"
+   "coletadoEm": "2026-12-31T01:48:42.343Z"
   }
  ],
  "erros": [
