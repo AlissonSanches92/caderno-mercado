@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-31T01:48:42.344Z",
+ "atualizadoEm": "2026-12-31T18:54:53.164Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "31/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2026-12-31T01:48:42.343Z"
+   "coletadoEm": "2026-12-31T18:54:53.163Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "31/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2026-12-31T01:48:42.343Z"
+   "coletadoEm": "2026-12-31T18:54:53.163Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "31/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2026-12-31T01:48:42.343Z"
+   "coletadoEm": "2026-12-31T18:54:53.163Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "31/12",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2026-12-31T01:48:42.343Z"
+   "coletadoEm": "2026-12-31T18:54:53.163Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,17 @@
    "fonte": "Canal Rural",
    "tema": "Milho",
    "data": "28/12",
-   "coletadoEm": "2026-12-31T01:48:42.343Z"
+   "coletadoEm": "2026-12-31T18:54:53.163Z"
+  },
+  {
+   "fonteId": "cr-soja",
+   "titulo": "Em meio a prejuízos no campo, chuvas no RS deixam mortos e 500 mil estabelecimentos sem energia",
+   "url": "https://www.canalrural.com.br/previsao-do-tempo/em-meio-a-prejuizos-no-campo-chuvas-no-rs-deixam-mortos-e-500-mil-estabelecimentos-sem-energia/",
+   "resumo": "Excesso de precipitação também provoca alagamentos em áreas rurais de Dom Pedrito (RS), com lavouras de soja submersas e prejuízos aos produtores O post Em meio a prejuízos no campo, chuvas no RS deixam mortos e 500 mil ",
+   "fonte": "Canal Rural",
+   "tema": "Soja",
+   "data": "31/12",
+   "coletadoEm": "2026-12-31T18:54:53.163Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "30/12",
-   "coletadoEm": "2026-12-31T01:48:42.343Z"
+   "coletadoEm": "2026-12-31T18:54:53.163Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,17 +85,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "29/12",
-   "coletadoEm": "2026-12-31T01:48:42.343Z"
-  },
-  {
-   "fonteId": "cr-soja",
-   "titulo": "‘Perdi 100% da soja’: produtor do RS relata drama após enchentes que alagaram lavouras",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdi-100-da-soja-produtor-do-rs-relata-drama-apos-enchentes-que-alagaram-lavouras/",
-   "resumo": "Chuvas acumuladas de até 400 mm provocaram alagamentos em áreas rurais do Rio Grande do Sul; produtores enfrentam prejuízos e incertezas sobre a safra 26/27 O post ‘Perdi 100% da soja’: produtor do RS relata drama após e",
-   "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "29/12",
-   "coletadoEm": "2026-12-31T01:48:42.343Z"
+   "coletadoEm": "2026-12-31T18:54:53.163Z"
   }
  ],
  "erros": [
