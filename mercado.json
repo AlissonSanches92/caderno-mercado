@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T01:58:12.843Z",
+ "atualizadoEm": "2027-01-01T18:57:12.150Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -7,10 +7,10 @@
    "unidade": "sc 60 kg",
    "praca": "Barretos (SP)",
    "valor": 320,
-   "data": "31/12",
+   "data": "01/01",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2027-01-01T01:58:12.842Z"
+   "coletadoEm": "2027-01-01T18:57:12.149Z"
   },
   {
    "fonteId": "agrolink",
@@ -18,10 +18,10 @@
    "unidade": "sc 60 kg",
    "praca": "Altinópolis (SP)",
    "valor": 57.93,
-   "data": "31/12",
+   "data": "01/01",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2027-01-01T01:58:12.842Z"
+   "coletadoEm": "2027-01-01T18:57:12.149Z"
   },
   {
    "fonteId": "agrolink",
@@ -29,10 +29,10 @@
    "unidade": "sc 60 kg",
    "praca": "São Joaquim da Barra (SP)",
    "valor": 58,
-   "data": "31/12",
+   "data": "01/01",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2027-01-01T01:58:12.842Z"
+   "coletadoEm": "2027-01-01T18:57:12.149Z"
   },
   {
    "fonteId": "agrolink",
@@ -40,22 +40,22 @@
    "unidade": "sc 60 kg",
    "praca": "Orlândia (SP)",
    "valor": 154,
-   "data": "31/12",
+   "data": "01/01",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2027-01-01T01:58:12.842Z"
+   "coletadoEm": "2027-01-01T18:57:12.149Z"
   }
  ],
  "noticias": [
   {
-   "fonteId": "cr-milho",
-   "titulo": "Etanol limita queda dos preços do milho no ano, aponta Cepea",
-   "url": "https://www.canalrural.com.br/agricultura/milho/etanol-limita-queda-dos-precos-do-milho-no-ano-aponta-cepea/",
-   "resumo": "A oferta recorde de milho pressionou os preços do cereal em 2026, mantendo as cotações abaixo dos patamares registrados em 2025 durante boa parte do ano O post Etanol limita queda dos preços do milho no ano, aponta Cepea",
+   "fonteId": "cr-soja",
+   "titulo": "El Niño ameaça safra de soja e pode impulsionar preços em 2027",
+   "url": "https://www.canalrural.com.br/agricultura/soja/el-nino-ameaca-safra-de-soja-e-pode-impulsionar-precos-em-2027/",
+   "resumo": "Irregularidade das chuvas e temperaturas elevadas preocupam produtores em meio à expectativa de forte demanda O post El Niño ameaça safra de soja e pode impulsionar preços em 2027 apareceu primeiro em Canal Rural .",
    "fonte": "Canal Rural",
-   "tema": "Milho",
-   "data": "28/12",
-   "coletadoEm": "2027-01-01T01:58:12.842Z"
+   "tema": "Soja",
+   "data": "01/01",
+   "coletadoEm": "2027-01-01T18:57:12.149Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "31/12",
-   "coletadoEm": "2027-01-01T01:58:12.842Z"
+   "coletadoEm": "2027-01-01T18:57:12.149Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,21 +75,22 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "30/12",
-   "coletadoEm": "2027-01-01T01:58:12.842Z"
+   "coletadoEm": "2027-01-01T18:57:12.149Z"
   },
   {
-   "fonteId": "cr-soja",
-   "titulo": "Soja sobe em Chicago com compras da China, mas mercado brasileiro tem pouca movimentação",
-   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-sobe-em-chicago-com-compras-da-china-mas-mercado-brasileiro-tem-pouca-movimentacao/",
-   "resumo": "Compras de mais de 700 mil toneladas de soja norte-americana sustentaram as cotações na Bolsa de Chicago; no Brasil, participantes seguem afastados das negociações e preços apresentam pequenas oscilações O post Soja sobe",
+   "fonteId": "cr-milho",
+   "titulo": "Etanol limita queda dos preços do milho no ano, aponta Cepea",
+   "url": "https://www.canalrural.com.br/agricultura/milho/etanol-limita-queda-dos-precos-do-milho-no-ano-aponta-cepea/",
+   "resumo": "A oferta recorde de milho pressionou os preços do cereal em 2026, mantendo as cotações abaixo dos patamares registrados em 2025 durante boa parte do ano O post Etanol limita queda dos preços do milho no ano, aponta Cepea",
    "fonte": "Canal Rural",
-   "tema": "Soja",
-   "data": "29/12",
+   "tema": "Milho",
+   "data": "28/12",
    "coletadoEm": "2027-01-01T01:58:12.842Z"
   }
  ],
  "erros": [
   "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403",
+  "Canal Rural milho: Canal Rural (Milho): nada recente no RSS",
   "NovaCana: NovaCana (Cana): nada recente no RSS"
  ]
 }
