@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T18:57:12.150Z",
+ "atualizadoEm": "2027-01-02T02:06:15.598Z",
  "precos": [
   {
    "fonteId": "agrolink",
@@ -10,7 +10,7 @@
    "data": "01/01",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/feijao-carioca-sc-60kg/sp/barretos",
-   "coletadoEm": "2027-01-01T18:57:12.149Z"
+   "coletadoEm": "2027-01-02T02:06:15.598Z"
   },
   {
    "fonteId": "agrolink",
@@ -21,7 +21,7 @@
    "data": "01/01",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/altinopolis",
-   "coletadoEm": "2027-01-01T18:57:12.149Z"
+   "coletadoEm": "2027-01-02T02:06:15.598Z"
   },
   {
    "fonteId": "agrolink",
@@ -32,7 +32,7 @@
    "data": "01/01",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/milho-seco-sc-60kg/sp/sao-joaquim-da-barra",
-   "coletadoEm": "2027-01-01T18:57:12.149Z"
+   "coletadoEm": "2027-01-02T02:06:15.598Z"
   },
   {
    "fonteId": "agrolink",
@@ -43,7 +43,7 @@
    "data": "01/01",
    "fonte": "Agrolink",
    "url": "https://www.agrolink.com.br/cotacoes/soja-em-grao-sc-60kg/sp/orlandia",
-   "coletadoEm": "2027-01-01T18:57:12.149Z"
+   "coletadoEm": "2027-01-02T02:06:15.598Z"
   }
  ],
  "noticias": [
@@ -55,7 +55,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "01/01",
-   "coletadoEm": "2027-01-01T18:57:12.149Z"
+   "coletadoEm": "2027-01-02T02:06:15.598Z"
   },
   {
    "fonteId": "cr-soja",
@@ -65,7 +65,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "31/12",
-   "coletadoEm": "2027-01-01T18:57:12.149Z"
+   "coletadoEm": "2027-01-02T02:06:15.598Z"
   },
   {
    "fonteId": "cr-soja",
@@ -75,7 +75,7 @@
    "fonte": "Canal Rural",
    "tema": "Soja",
    "data": "30/12",
-   "coletadoEm": "2027-01-01T18:57:12.149Z"
+   "coletadoEm": "2027-01-02T02:06:15.598Z"
   },
   {
    "fonteId": "cr-milho",
@@ -90,7 +90,7 @@
  ],
  "erros": [
   "Notícias Agrícolas: https://www.noticiasagricolas.com.br/cotacoes/milho respondeu 403",
-  "Canal Rural milho: Canal Rural (Milho): nada recente no RSS",
-  "NovaCana: NovaCana (Cana): nada recente no RSS"
+  "NovaCana: NovaCana (Cana): nada recente no RSS",
+  "Canal Rural milho: Canal Rural (Milho): nada recente no RSS"
  ]
 }
